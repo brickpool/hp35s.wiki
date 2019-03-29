@@ -16,8 +16,14 @@ Decimal point `,`       | `RADIX,`
 Thousand separator `,`  | `1,000`
 Thousand separator `.`  | `1.000`
 Complex Cartesian form  | `xiy`
-Complex Polar Notation  | `x@y`
+Complex Polar Notation  | `xFy`
 Complex Algebraic form  | `x+yi`
+Greek alphabet _pi_     | `p`
+Greek alphabet _Sigma_  | `Z`
+Greek alphabet _sigma_  | `z`
+Greek alphabet _Phi_    | `F`
+Greek alphabet _phi_    | `f`
+Integral `~FN d`        | F(x)
 
 ## Key-Mapping
 Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted (`Shift`).
@@ -52,7 +58,7 @@ Function      | Keyboard (DE-Layout)
 `<=`          | `BackSpace`
 `EQN`         | q
 `7`...`9`     | 7...9
-`/`, `:`           | `NumLock`+`/`
+`/`, `:`      | `NumLock`+`/`
 `<-.`         | `Shift`
 `4`...`6`     | 7...9
 `*`, `x`      | `NumLock`+`*`
@@ -62,8 +68,9 @@ Function      | Keyboard (DE-Layout)
 `C`           | `Delete`
 `0`           | 0
 `.`           | `.`
-`$+` (Sigma)  | `F2`
+`Z+` _Sigma_  | `F2`
 `+`           | `NumLock`+`+`
+`A`...`Z`     | a...z
 
 
 ### Yellow Key-Mapping
@@ -78,14 +85,14 @@ Function      | Keyboard (DE-Layout)
 `x<=y?`       | `Shift`+`d`+`2`
 `x<y?`        | `Shift`+`d`+`3`
 `x>y?`        | `Shift`+`d`+`4`
-`x>=y?        | `Shift`+`d`+`5`
+`x>=y?`       | `Shift`+`d`+`5`
 `x=y?`        | `Shift`+`d`+`6`
 `x<>`         | `Ö`
 `VIEW`        | E
 `INPUT`       | F
 `ARG`         | G
 `HYP`         | H
-`p` (pi)      | I
+`p` _pi_      | I
 `INTG`        | J
 `SGN`         | `Shift`+`j`+`1`
 `IDIV`        | `Shift`+`j`+`2`
@@ -97,10 +104,10 @@ Function      | Keyboard (DE-Layout)
 `LOG`         | L
 `ALOG`        | M
 `=`           | N
-`<-ENG'       | O
-`ENG->'       | P
+`<-ENG`       | O
+`ENG->`       | P
 `UNDO`        | `Shift`+`BackSpace`
-`~FN d`       | Q
+`F(x)`        | Q
 `->°F`        | R
 `HMS->`       | S
 `->RAD`       | T
@@ -126,30 +133,30 @@ Function      | Keyboard (DE-Layout)
 `b`           | `NumLock`+`Shift`+`-`+`5`
 `,`           | `NumLock`+`Shift`+`,`
 `/c`          | `:`
-`$-` (Sigma)  | `Shift`+`F2`
+`Z-` _Sigma_  | `Shift`+`F2`
 `!x,!y`       | `NumLock`+`Shift`+`+`
 `!x`          | `NumLock`+`Shift`+`+`+`1`
 `!y`          | `NumLock`+`Shift`+`+`+`2`
 `!xw`         | `NumLock`+`Shift`+`+`+`3`
 
-Cursor    | Keyboard (DE-Layout)
---------- | -----------------------------
-`FLAGS`   | `Shift`+`up`
-`DISPLAY` | `Shift`+`left`
-`FIX`     | `Shift`+`left`+`1`
-`SCI`     | `Shift`+`left`+`2`
-`ENG`     | `Shift`+`left`+`3`
-`ALL`     | `Shift`+`left`+`4`
-`RADIX.`  | `Shift`+`left`+`5`
-`RADIX,`  | `Shift`+`left`+`6`
-`1,000`   | `Shift`+`left`+`7`
-`1.000`   | `Shift`+`left`+`8`
-`xiy`     | `Shift`+`left`+`9`
-`rFa` (Phi) | `Shift`+`left`+`left`+`Enter`
-`CONST`   | `Shift`+`right`+...
-`FLAGS`   | `Shift`+`down`
-`1VAR`    | `Shift`+`down`+`1`
-`2PGM`    | `Shift`+`down`+`2`
+Cursor      | Keyboard (DE-Layout)
+----------- | -----------------------------
+`FLAGS`     | `Shift`+`up`
+`DISPLAY`   | `Shift`+`left`
+`FIX`       | `Shift`+`left`+`1`
+`SCI`       | `Shift`+`left`+`2`
+`ENG`       | `Shift`+`left`+`3`
+`ALL`       | `Shift`+`left`+`4`
+`RADIX.`    | `Shift`+`left`+`5`
+`RADIX,`    | `Shift`+`left`+`6`
+`1,000`     | `Shift`+`left`+`7`
+`1.000`     | `Shift`+`left`+`8`
+`xiy`       | `Shift`+`left`+`9`
+`rFa` _Phi_ | `Shift`+`left`+`left`+`Enter`
+`CONST`     | `Shift`+`right`+...
+`FLAGS`     | `Shift`+`down`
+`1VAR`      | `Shift`+`down`+`1`
+`2PGM`      | `Shift`+`down`+`2`
 
 ### Blue Key-Mapping
 
@@ -163,12 +170,12 @@ Function      | Keyboard (DE-Layout)
 `x<=0?`       | `Ctrl`+`d`+`2`
 `x<0?`        | `Ctrl`+`d`+`3`
 `x>0?`        | `Ctrl`+`d`+`4`
-`x>=0?        | `Ctrl`+`d`+`5`
+`x>=0?`       | `Ctrl`+`d`+`5`
 `x=0?`        | `Ctrl`+`d`+`6`
 `STO`         | `Ctrl`+`ö`
 `R^`          | `Ctrl`+`e`
 `PSE`         | `Ctrl`+`f`
-`f` (phi)     | `Ctrl`+`g`
+`f` _phi_     | `Ctrl`+`g`
 `ASIN`        | `Ctrl`+`h`
 `ACOS`        | `Ctrl`+`i`
 `ATAN`        | `Ctrl`+`j`
@@ -206,16 +213,16 @@ Function      | Keyboard (DE-Layout)
 `RAND`        | `Ctrl`+`z`
 `SUMS`        | `NumLock`+`Ctrl`+`-`
 `n`           | `NumLock`+`Ctrl`+`-`+`1`
-`$x` (Sigma)  | `NumLock`+`Ctrl`+`-`+`2`
-`$y` (Sigma)  | `NumLock`+`Ctrl`+`-`+`3`
-`$x^2` (Sigma)| `NumLock`+`Ctrl`+`-`+`4`
-`$y^2` (Sigma)| `NumLock`+`Ctrl`+`-`+`5`
-`$xy` (Sigma) | `NumLock`+`Ctrl`+`-`+`6`
+`Zx` _Sigma_  | `NumLock`+`Ctrl`+`-`+`2`
+`Zy` _Sigma_  | `NumLock`+`Ctrl`+`-`+`3`
+`Zx^2` _Sigma_| `NumLock`+`Ctrl`+`-`+`4`
+`Zy^2` _Sigma_| `NumLock`+`Ctrl`+`-`+`5`
+`Zxy` _Sigma_ | `NumLock`+`Ctrl`+`-`+`6`
 `_`  (Space)  | `NumLock`+`Ctrl`+`,`
 `FDISP`       | `Ctrl`+`:`
 `!`           | `Ctrl`+`F2`
-`S,z` (sigma) | `NumLock`+`Ctrl`+`+`
+`S,z` _sigma_ | `NumLock`+`Ctrl`+`+`
 `sx`          | `NumLock`+`Ctrl`+`+`+`1`
 `sy`          | `NumLock`+`Ctrl`+`+`+`2`
-`zx` (sigma)  | `NumLock`+`Ctrl`+`+`+`3`
-`zy` (sigma)  | `NumLock`+`Ctrl`+`+`+`4`
+`zx` _sigma_  | `NumLock`+`Ctrl`+`+`+`3`
+`zy` _sigma_  | `NumLock`+`Ctrl`+`+`+`4`
