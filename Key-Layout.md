@@ -60,7 +60,7 @@ Function  | Display Equation
 `R↑`      | `R^`, `R&uarr;`
 `←ENG`    | `<-ENG`
 `ENG→`    | `ENG->`
-`R↓`      | `Rv`, `R&uarr;`
+`R↓`      | `Rv`, `R&darr;`
 `⮢`       | `<-.`, `&lsh;`
 `⮣`       | `.->`, `&rsh;`
 `<═`      | `<=`
@@ -71,47 +71,51 @@ Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted 
 
 ### White Key-Mapping
 
-Function      | Keyboard (DE-Layout)
-------------- | --------------------
-`R/S`         | a
-`GTO`         | b
-`XEQ`         | c
-`MODE`        | d
-`DEG`         | `d`+`1`
-`RAD`         | `d`+`2`
-`GRD`         | `d`+`3`
-`ALG`         | `d`+`4`
-`RPN`         | `d`+`5`
-`RCL`         | `ö`
-`R↓`, `Rv`    | e
-`x<>y`        | f
-`𝒾`, `i`      | g
-`SIN`         | h
-`COS`         | i
-`TAN`         | j
-`SQRT`        | k
-`y˟`, `y^x`   | l
-`1/x`         | m
-`ENTER`       | `Enter`
-`+/-`         | n
-`ENG`         | o
-`()`          | p
-`<═`, _BkSp_  | `BackSpace`
-`EQN`         | q
-`7`..`9`      | 7..9
-`÷`, `/`      | `NumLock`+`/`
-`⮢`, `<-.`    | `Shift`
-`4`..`6`      | 7..9
-`×`, `*`      | `NumLock`+`*`
-`⮣`, `.->`    | `Ctrl`
-`1`..`3`      | 1..3
-`-`           | `NumLock`+`-`
-`𝒞`, _Esc_    | `Delete`
-`0`           | 0
-`.`           | `.`
-`∑+`, `Z+`    | `F2`
-`+`           | `NumLock`+`+`
-`A`..`Z`      | a..z
+Function        | Keyboard (DE-Layout)
+--------------- | --------------------
+`R/S`           | a
+`GTO`           | b
+`XEQ`           | c
+`MODE`          | d
+`DEG`           | `d`+`1`
+`RAD`           | `d`+`2`
+`GRD`           | `d`+`3`
+`ALG`           | `d`+`4`
+`RPN`           | `d`+`5`
+`RCL`           | `ö`
+`RCL+`          | `ö`+`NumLock`+`+`
+`RCL-`          | `ö`+`NumLock`+`+`
+`RCL×`, `RCL*`  | `ö`+`NumLock`+`*`
+`RCL÷`, `RCL/`  | `ö`+`NumLock`+`/`
+`R↓`, `Rv`      | e
+`x<>y`          | f
+`𝒾`, `i`        | g
+`SIN`           | h
+`COS`           | i
+`TAN`           | j
+`SQRT`          | k
+`y˟`, `y^x`     | l
+`1/x`           | m
+`ENTER`         | `Enter`
+`+/-`           | n
+`ENG`           | o
+`()`            | p
+`<═`, _BkSp_    | `BackSpace`
+`EQN`           | q
+`7`..`9`        | 7..9
+`÷`, `/`        | `NumLock`+`/`
+`⮢`, `<-.`      | `Shift`
+`4`..`6`        | 7..9
+`×`, `*`        | `NumLock`+`*`
+`⮣`, `.->`      | `Ctrl`
+`1`..`3`        | 1..3
+`-`             | `NumLock`+`-`
+`𝒞`, _Esc_      | `Delete`
+`0`             | 0
+`.`             | `.`
+`∑+`, `Z+`      | `F2`
+`+`             | `NumLock`+`+`
+`A`..`Z`        | a..z
 
 Cursor         | Keyboard
 -------------- | ------------
@@ -189,6 +193,20 @@ Function          | Keyboard (DE-Layout)
 Cursor        | Keyboard
 --------------| -----------------------
 `FLAGS`       | `Shift`+`↑`
+`SF`          | `Shift`+`↑`+`1`
+`SF 1`        | `Shift`+`↑`+`1`+`1`
+`SF 2`        | `Shift`+`↑`+`1`+`2`
+`SF 3`        | `Shift`+`↑`+`1`+`3`
+`SF 4`        | `Shift`+`↑`+`1`+`4`
+`SF 5`        | `Shift`+`↑`+`1`+`5`
+`SF 6`        | `Shift`+`↑`+`1`+`6`
+`SF 7`        | `Shift`+`↑`+`1`+`7`
+`SF 8`        | `Shift`+`↑`+`1`+`8`
+`SF 9`        | `Shift`+`↑`+`1`+`9`
+`SF 10`       | `Shift`+`↑`+`1`+`.`+`0`
+`SF 11`       | `Shift`+`↑`+`1`+`.`+`1`
+`CF`          | `Shift`+`↑`+`2`
+`FS?`         | `Shift`+`↑`+`3`
 `DISPLAY`     | `Shift`+`←`
 `FIX`         | `Shift`+`←`+`1`
 `SCI`         | `Shift`+`←`+`2`
@@ -205,6 +223,7 @@ Cursor        | Keyboard
 `1VAR`        | `Shift`+`↓`+`1`
 `2PGM`        | `Shift`+`↓`+`2`
 
+
 ### Blue Key-Mapping
 
 Function        | Keyboard (DE-Layout)
@@ -212,7 +231,7 @@ Function        | Keyboard (DE-Layout)
 `PRGM`          | `Ctrl`+`a`
 `DSE`           | `Ctrl`+`b`
 `LBL`           | `Ctrl`+`c`
-`MODE`          | `Ctrl`+`d`
+`x?0`           | `Ctrl`+`d`
 `x≠0?`, `x<>0?` | `Ctrl`+`d`+`1`
 `x≤0?`, `x<=0?` | `Ctrl`+`d`+`2`
 `x<0?`          | `Ctrl`+`d`+`3`
@@ -232,7 +251,7 @@ Function        | Keyboard (DE-Layout)
 `RND`           | `Ctrl`+`o`
 `[]`            | `Ctrl`+`p`
 `CLEAR`         | `Ctrl`+`BackSpace`
-`1X`            | `Ctrl`+`BackSpace`+`1`
+`1x`            | `Ctrl`+`BackSpace`+`1`
 `2VARS`         | `Ctrl`+`BackSpace`+`2`
 `3ALL`          | `Ctrl`+`BackSpace`+`3`
 `4SUM`          | `Ctrl`+`BackSpace`+`4`
