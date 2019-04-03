@@ -13,6 +13,7 @@ Function                | Equation Function
 `x√y`                   | `XROOT`
 `y˟`                    | `^`
 `INT÷`                  | `IDIV`
+`R/S`                   | `STOP`
 Decimal point `.`       | `RADIX.`
 Decimal point `,`       | `RADIX,`
 Thousand separator `,`  | `1,000`
