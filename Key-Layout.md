@@ -14,6 +14,10 @@ Function                | Equation Function
 `y˟`                    | `^`
 `INT÷`                  | `IDIV`
 `R/S`                   | `STOP`
+`1X`                    | `CLx`
+`2VARS`                 | `CLVARS`
+`4∑`                    | `CL∑`
+`5STK`                  | `CLSTK`
 Decimal point `.`       | `RADIX.`
 Decimal point `,`       | `RADIX,`
 Thousand separator `,`  | `1,000`
@@ -43,6 +47,7 @@ Function  | Display Equation
 `π`       | `p`, `&pi;`
 `∑+`      | `Z+`, `&Sigma;+`
 `∑-`      | `Z-`, `&Sigma;-`
+`CL∑`     | `CLZ`, `CL&Sigma;`
 `σ`       | `z`, `&sigma;`
 `σx`      | `zx`, `&sigma;x`
 `σy`      | `zy`, `&sigma;y`
@@ -168,16 +173,16 @@ Function          | Keyboard (DE-Layout)
 `→MILE`, `->MILE` | V
 `→in`, `->IN`     | W
 `nCr`             | `NumLock`+`Shift`+`*`
-`LOGIC`           | X 
-`AND`             | `Shift`+`x`+`1`
-`XOR`             | `Shift`+`x`+`2`
-`OR`              | `Shift`+`x`+`3`
-`NOT`             | `Shift`+`x`+`4`
-`NAND`            | `Shift`+`x`+`5`
-`NOR`             | `Shift`+`x`+`6`
+`LOGIC`           | `Shift`+`x`+
+`1AND`, `AND`     | `Shift`+`x`+`1`
+`2XOR`, `XOR`     | `Shift`+`x`+`2`
+`3OR`, `OR`       | `Shift`+`x`+`3`
+`4NOT`, `NOT`     | `Shift`+`x`+`4`
+`5NAND`, `NAND`   | `Shift`+`x`+`5`
+`6NOR`, `NOR`     | `Shift`+`x`+`6`
 `→gal`, `->GAL`   | Y
 `SEED`            | Z
-`L.R.`            | `NumLock`+`Shift`+`-`
+`L.R.`            | `NumLock`+`Shift`+`-`+
 `x̂`, `\^x`       | `NumLock`+`Shift`+`-`+`1`
 `ŷ`, `\^y`        | `NumLock`+`Shift`+`-`+`2`
 `r`               | `NumLock`+`Shift`+`-`+`3`
@@ -186,110 +191,135 @@ Function          | Keyboard (DE-Layout)
 `,`               | `NumLock`+`Shift`+`,`
 `/c`              | `:`
 `∑-`, `Z-`        | `Shift`+`F2`
-`x̄,ȳ`, `\=x,\=y` | `NumLock`+`Shift`+`+`
+`x̄,ȳ`, `\=x,\=y` | `NumLock`+`Shift`+`+`+
 `x̄`, `\=x`       | `NumLock`+`Shift`+`+`+`1`
 `ȳ`, `\=y`        | `NumLock`+`Shift`+`+`+`2`
 `x̄w`, `\=xw`     | `NumLock`+`Shift`+`+`+`3`
 
-Cursor        | Keyboard
---------------| -----------------------
-`FLAGS`       | `Shift`+`↑`
-`SF`          | `Shift`+`↑`+`1`
-`SF 1`        | `Shift`+`↑`+`1`+`1`
-`SF 2`        | `Shift`+`↑`+`1`+`2`
-`SF 3`        | `Shift`+`↑`+`1`+`3`
-`SF 4`        | `Shift`+`↑`+`1`+`4`
-`SF 5`        | `Shift`+`↑`+`1`+`5`
-`SF 6`        | `Shift`+`↑`+`1`+`6`
-`SF 7`        | `Shift`+`↑`+`1`+`7`
-`SF 8`        | `Shift`+`↑`+`1`+`8`
-`SF 9`        | `Shift`+`↑`+`1`+`9`
-`SF 10`       | `Shift`+`↑`+`1`+`.`+`0`
-`SF 11`       | `Shift`+`↑`+`1`+`.`+`1`
-`CF`          | `Shift`+`↑`+`2`
-`FS?`         | `Shift`+`↑`+`3`
-`DISPLAY`     | `Shift`+`←`
-`FIX`         | `Shift`+`←`+`1`
-`SCI`         | `Shift`+`←`+`2`
-`ENG`         | `Shift`+`←`+`3`
-`ALL`         | `Shift`+`←`+`4`
-`RADIX.`      | `Shift`+`←`+`5`
-`RADIX,`      | `Shift`+`←`+`6`
-`1,000`       | `Shift`+`←`+`7`
-`1.000`       | `Shift`+`←`+`8`
-`x𝒾y`, `xiy`  | `Shift`+`←`+`9`
-`rθa`, `rta`  | `Shift`+`←`+`←`+`Enter`
-`CONST`       | `Shift`+`→`+...
-`FLAGS`       | `Shift`+`↓`
-`1VAR`        | `Shift`+`↓`+`1`
-`2PGM`        | `Shift`+`↓`+`2`
+Cursor            | Keyboard
+----------------- | -----------------------
+`FLAGS`           | `Shift`+`↑`+
+`SF`              | `Shift`+`↑`+`1`+
+`SF 0`            | `Shift`+`↑`+`1`+`0`
+`SF 1`            | `Shift`+`↑`+`1`+`1`
+`SF 2`            | `Shift`+`↑`+`1`+`2`
+`SF 3`            | `Shift`+`↑`+`1`+`3`
+`SF 4`            | `Shift`+`↑`+`1`+`4`
+`SF 5`            | `Shift`+`↑`+`1`+`5`
+`SF 6`            | `Shift`+`↑`+`1`+`6`
+`SF 7`            | `Shift`+`↑`+`1`+`7`
+`SF 8`            | `Shift`+`↑`+`1`+`8`
+`SF 9`            | `Shift`+`↑`+`1`+`9`
+`SF 10`           | `Shift`+`↑`+`1`+`.`+`0`
+`SF 11`           | `Shift`+`↑`+`1`+`.`+`1`
+`CF`              | `Shift`+`↑`+`2`+
+`CF 0`            | `Shift`+`↑`+`2`+`0`
+`CF 1`            | `Shift`+`↑`+`2`+`1`
+`CF 2`            | `Shift`+`↑`+`2`+`2`
+`CF 3`            | `Shift`+`↑`+`2`+`3`
+`CF 4`            | `Shift`+`↑`+`2`+`4`
+`CF 5`            | `Shift`+`↑`+`2`+`5`
+`CF 6`            | `Shift`+`↑`+`2`+`6`
+`CF 7`            | `Shift`+`↑`+`2`+`7`
+`CF 8`            | `Shift`+`↑`+`2`+`8`
+`CF 9`            | `Shift`+`↑`+`2`+`9`
+`CF 10`           | `Shift`+`↑`+`2`+`.`+`0`
+`CF 11`           | `Shift`+`↑`+`2`+`.`+`1`
+`FS?`             | `Shift`+`↑`+`3`+
+`FS? 0`           | `Shift`+`↑`+`3`+`0`
+`FS? 1`           | `Shift`+`↑`+`3`+`1`
+`FS? 2`           | `Shift`+`↑`+`3`+`2`
+`FS? 3`           | `Shift`+`↑`+`3`+`3`
+`FS? 4`           | `Shift`+`↑`+`3`+`4`
+`FS? 5`           | `Shift`+`↑`+`3`+`5`
+`FS? 6`           | `Shift`+`↑`+`3`+`6`
+`FS? 7`           | `Shift`+`↑`+`3`+`7`
+`FS? 8`           | `Shift`+`↑`+`3`+`8`
+`FS? 9`           | `Shift`+`↑`+`3`+`9`
+`FS? 10`          | `Shift`+`↑`+`3`+`.`+`0`
+`FS? 11`          | `Shift`+`↑`+`3`+`.`+`1`
+`DISPLAY`         | `Shift`+`←`+
+`1FIX`, `FIX`     | `Shift`+`←`+`1`
+`2SCI`, `SCI`     | `Shift`+`←`+`2`
+`3ENG`, `ENG`     | `Shift`+`←`+`3`
+`4ALL`, `ALL`     | `Shift`+`←`+`4`
+`5.`, `RADIX.`    | `Shift`+`←`+`5`
+`6,`, `RADIX,`    | `Shift`+`←`+`6`
+`71,000`, `1,000` | `Shift`+`←`+`7`
+`81000`, `1.000`  | `Shift`+`←`+`8`
+`9x𝒾y`, `xiy`     | `Shift`+`←`+`9`
+`10rθa`, `rta`    | `Shift`+`←`+`←`+`Enter`
+`CONST`           | `Shift`+`→`+
+`MEM`             | `Shift`+`↓`
+`1VAR`            | `Shift`+`↓`+`1`
+`2PGM`            | `Shift`+`↓`+`2`
 
 
 ### Blue Key-Mapping
 
-Function        | Keyboard (DE-Layout)
---------------- | ------------------------
-`PRGM`          | `Ctrl`+`a`
-`DSE`           | `Ctrl`+`b`
-`LBL`           | `Ctrl`+`c`
-`x?0`           | `Ctrl`+`d`
-`x≠0?`, `x<>0?` | `Ctrl`+`d`+`1`
-`x≤0?`, `x<=0?` | `Ctrl`+`d`+`2`
-`x<0?`          | `Ctrl`+`d`+`3`
-`x>0?`          | `Ctrl`+`d`+`4`
-`x≥0?`, `x>=0?` | `Ctrl`+`d`+`5`
-`x=0?`          | `Ctrl`+`d`+`6`
-`STO`           | `Ctrl`+`ö`
-`R↑`, `R^`      | `Ctrl`+`e`
-`PSE`           | `Ctrl`+`f`
-`θ`, `t`        | `Ctrl`+`g`
-`ASIN`          | `Ctrl`+`h`
-`ACOS`          | `Ctrl`+`i`
-`ATAN`          | `Ctrl`+`j`
-`x²`, `SQ`      | `Ctrl`+`k`
-`LASTx`         | `Ctrl`+`Enter`
-`ABS`           | `Ctrl`+`n`
-`RND`           | `Ctrl`+`o`
-`[]`            | `Ctrl`+`p`
-`CLEAR`         | `Ctrl`+`BackSpace`
-`1x`            | `Ctrl`+`BackSpace`+`1`
-`2VARS`         | `Ctrl`+`BackSpace`+`2`
-`3ALL`          | `Ctrl`+`BackSpace`+`3`
-`4SUM`          | `Ctrl`+`BackSpace`+`4`
-`5STK`          | `Ctrl`+`BackSpace`+`5`
-`6CLVAR%`       | `Ctrl`+`BackSpace`+`6`
-`SOLVE`         | `Ctrl`+`q`
-`→°C`, `->°C`   | `Ctrl`+`r`
-`→HMS`, `->HMS` | `Ctrl`+`s`
-`→DEG`, `->DEG` | `Ctrl`+`t`
-`%`             | `NumLock`+`Ctrl`+`/`
-`→kg`, `->KG`   | `Ctrl`+`u`
-`→KM`, `->KM`   | `Ctrl`+`v`
-`→cm`, `->CM`   | `Ctrl`+`w`
-`nPr`           | `NumLock`+`Ctrl`+`*`
-`BASE`          | `Ctrl`+`x`
-`DEC`           | `Ctrl`+`x`+`1`
-`HEX`           | `Ctrl`+`x`+`2`
-`OCT`           | `Ctrl`+`x`+`3`
-`BIN`           | `Ctrl`+`x`+`4`
-`d`             | `Ctrl`+`x`+`5`
-`h`             | `Ctrl`+`x`+`6`
-`o`             | `Ctrl`+`x`+`7`
-`b`             | `Ctrl`+`x`+`8`
-`→I`, `->I`     | `Ctrl`+`y`
-`RAND`          | `Ctrl`+`z`
-`SUMS`          | `NumLock`+`Ctrl`+`-`
-`n`             | `NumLock`+`Ctrl`+`-`+`1`
-`∑x`, `Zx`      | `NumLock`+`Ctrl`+`-`+`2`
-`∑y`, `Zy`      | `NumLock`+`Ctrl`+`-`+`3`
-`∑x²`, `Zx^2`   | `NumLock`+`Ctrl`+`-`+`4`
-`∑y²`, `Zy^2`   | `NumLock`+`Ctrl`+`-`+`5`
-`∑xy`, `Zxy`    | `NumLock`+`Ctrl`+`-`+`6`
-` `, `_`        | `NumLock`+`Ctrl`+`,`
-`FDISP`         | `Ctrl`+`:`
-`!`             | `Ctrl`+`F2`
-`S,σ` `S,z`     | `NumLock`+`Ctrl`+`+`
-`sx`            | `NumLock`+`Ctrl`+`+`+`1`
-`sy`            | `NumLock`+`Ctrl`+`+`+`2`
-`σx`, `zx`      | `NumLock`+`Ctrl`+`+`+`3`
-`σy`, `zy`      | `NumLock`+`Ctrl`+`+`+`4`
+Function          | Keyboard (DE-Layout)
+----------------- | ------------------------
+`PRGM`            | `Ctrl`+`a`
+`DSE`             | `Ctrl`+`b`
+`LBL`             | `Ctrl`+`c`
+`x?0`             | `Ctrl`+`d`+
+`x≠0?`, `x<>0?`   | `Ctrl`+`d`+`1`
+`x≤0?`, `x<=0?`   | `Ctrl`+`d`+`2`
+`x<0?`            | `Ctrl`+`d`+`3`
+`x>0?`            | `Ctrl`+`d`+`4`
+`x≥0?`, `x>=0?`   | `Ctrl`+`d`+`5`
+`x=0?`            | `Ctrl`+`d`+`6`
+`STO`             | `Ctrl`+`ö`
+`R↑`, `R^`        | `Ctrl`+`e`
+`PSE`             | `Ctrl`+`f`
+`θ`, `t`          | `Ctrl`+`g`
+`ASIN`            | `Ctrl`+`h`
+`ACOS`            | `Ctrl`+`i`
+`ATAN`            | `Ctrl`+`j`
+`x²`, `SQ`        | `Ctrl`+`k`
+`LASTx`           | `Ctrl`+`Enter`
+`ABS`             | `Ctrl`+`n`
+`RND`             | `Ctrl`+`o`
+`[]`              | `Ctrl`+`p`
+`CLEAR`           | `Ctrl`+`BackSpace`+
+`1X`, `CLx`       | `Ctrl`+`BackSpace`+`1`
+`2VARS`, `CLVARS` | `Ctrl`+`BackSpace`+`2`
+`3ALL`            | `Ctrl`+`BackSpace`+`3`
+`4∑`, `CLZ`       | `Ctrl`+`BackSpace`+`4`
+`5STK`, `CLSTK`   | `Ctrl`+`BackSpace`+`5`
+`6CLVARx`         | `Ctrl`+`BackSpace`+`6`
+`SOLVE`           | `Ctrl`+`q`
+`→°C`, `->°C`     | `Ctrl`+`r`
+`→HMS`, `->HMS`   | `Ctrl`+`s`
+`→DEG`, `->DEG`   | `Ctrl`+`t`
+`%`               | `NumLock`+`Ctrl`+`/`
+`→kg`, `->KG`     | `Ctrl`+`u`
+`→KM`, `->KM`     | `Ctrl`+`v`
+`→cm`, `->CM`     | `Ctrl`+`w`
+`nPr`             | `NumLock`+`Ctrl`+`*`
+`BASE`            | `Ctrl`+`x`
+`DEC`             | `Ctrl`+`x`+`1`
+`HEX`             | `Ctrl`+`x`+`2`
+`OCT`             | `Ctrl`+`x`+`3`
+`BIN`             | `Ctrl`+`x`+`4`
+`d`               | `Ctrl`+`x`+`5`
+`h`               | `Ctrl`+`x`+`6`
+`o`               | `Ctrl`+`x`+`7`
+`b`               | `Ctrl`+`x`+`8`
+`→I`, `->I`       | `Ctrl`+`y`
+`RAND`            | `Ctrl`+`z`
+`SUMS`            | `NumLock`+`Ctrl`+`-`+
+`n`               | `NumLock`+`Ctrl`+`-`+`1`
+`∑x`, `Zx`        | `NumLock`+`Ctrl`+`-`+`2`
+`∑y`, `Zy`        | `NumLock`+`Ctrl`+`-`+`3`
+`∑x²`, `Zx^2`     | `NumLock`+`Ctrl`+`-`+`4`
+`∑y²`, `Zy^2`     | `NumLock`+`Ctrl`+`-`+`5`
+`∑xy`, `Zxy`      | `NumLock`+`Ctrl`+`-`+`6`
+` `, `_`          | `NumLock`+`Ctrl`+`,`
+`FDISP`           | `Ctrl`+`:`
+`!`               | `Ctrl`+`F2`
+`S,σ` `S,z`       | `NumLock`+`Ctrl`+`+`+
+`sx`              | `NumLock`+`Ctrl`+`+`+`1`
+`sy`              | `NumLock`+`Ctrl`+`+`+`2`
+`σx`, `zx`        | `NumLock`+`Ctrl`+`+`+`3`
+`σy`, `zy`        | `NumLock`+`Ctrl`+`+`+`4`
