@@ -25,52 +25,53 @@ Thousand separator `.`  | `1.000`
 Integral `ʃ`            | `ʃFN d`
 
 ### Display Equation
-Function  | Display Equation
---------- | --------------------
-`x≠0?`    | `x<>0?`
-`x≤0?`    | `x<=0?`
-`x≥0?`    | `x>=0?`
-`x̂`      | `\^x`
-`ŷ`       | `\^y`, `&ycirc;`
-`x̄`      | `\=x`, `x&macr;`
-`ȳ`       | `\=y`, `y&macr;`
-`x̄w`     | `\=xw`, `x&macr;w`
-`x²`      | `x^2, `x&sup2;`
-`√x`      | `&radic;x`
-`e˟`      | `e^x`
-`10˟`     | `10^x`
-`x√y`     | `x&radic;y`
-`y˟`      | `y^x`
-`×`       | `*`, `&times;`
-`÷`       | `/`, `&divide;`
-`INT÷`    | `INT/`, `INT&divide;`
-`π`       | `p`, `&pi;`
-`∑+`      | `Z+`, `&Sigma;+`
-`∑-`      | `Z-`, `&Sigma;-`
-`CL∑`     | `CLZ`, `CL&Sigma;`
-`σ`       | `z`, `&sigma;`
-`σx`      | `zx`, `&sigma;x`
-`σy`      | `zy`, `&sigma;y`
-`θ`       | `t`, `&theta;`
-`rθa`     | `rta`, `r&theta;a`
-`𝒾`       | `i`, `&iscr;`
-`x𝒾y`     | `xiy`, `x&iscr;y`
-`x+y𝒾`    | `x+yi`, `x+y&iscr;`
-`ʃ`       | `$`, `&int;`
-`ʃFN d`   | `$FN d`, `&int;FN d`
-`𝒞`       | `C`, _Esc_, `&Cscr;`
-`↑`       | `^`, `&uarr;`
-`←`       | `<`, `&larr;`
-`→`       | `>`, `&rarr;`
-`↓`       | `v`, `&darr;`
-`R↑`      | `R^`, `R&uarr;`
-`←ENG`    | `<-ENG`
-`ENG→`    | `ENG->`
-`R↓`      | `Rv`, `R&darr;`
-`⮢`       | `<-.`, `&lsh;`
-`⮣`       | `.->`, `&rsh;`
-`<═`      | `<=`
-` `       | `_`, `&nbsp;`
+Function  | Display Equation  | HTML          | LaTeX
+--------- | ----------------- | ------------- | -----
+`x≠0?`    | `x<>0?`           |               | `x\not=0?`
+`x≤0?`    | `x<=0?`           |               | `x\leq=0?`
+`x≥0?`    | `x>=0?`           |               | `x\qeq=0?`
+`x̂`      | `\^x`             |               | `\^x`
+`ŷ`       | `\^y`             | `&ycirc;`     | `\^y`
+`x̄`      | `\=x`             | `x&macr;`     | `\=x`
+`ȳ`       | `\=y`             | `y&macr;`     | `\=y`
+`x̄w`     | `\=xw`            | `x&macr;w`    | `\={x}w`
+`x²`      | `x^2              | `x&sup2;`     | `x^{2}`
+`√x`      | `\sqrt{x}`        | `&radic;x`    | `\sqrt{x}`
+`e˟`      | `e^x`             |               | `e^{x}`
+`10˟`     | `10^x`            |               | `10^{x}`
+`x√y`     | `\sqrt[x]{y}`     | `x&radic;y`   | `\sqrt[x]{y}`
+`y˟`      | `y^x`             |               | `y^{x}`
+`×`       | `*`               | `&times;`     | `\times`
+`÷`       | `/`               | `&divide;`    | `\div`
+`INT÷`    | `INT/`            | `INT&divide;` | `INT\div`
+`π`       | `p`               | `&pi;`        | `\pi`
+`∑+`      | `Z+`              | `&Sigma;+`    | `\sum{+}`
+`∑-`      | `Z-`              | `&Sigma;-`    | `\sum{-}`
+`CL∑`     | `CLZ`             | `CL&Sigma;`   | `CL\Sigma`
+`σ`       | `z`               | `&sigma;`     | `\sigma`
+`σx`      | `zx`              | `&sigma;x`    | `\sigma{x}`
+`σy`      | `zy`              | `&sigma;y`    | `\sigma{y}`
+`θ`       | `t`               | `&theta;`     | `\theta`
+`rθa`     | `rta`             | `r&theta;a`   | `r\theta{a}`
+`𝒾`       | `i`               | `&iscr;`      | `\imath`
+`x𝒾y`     | `xiy`             | `x&iscr;y`    | `x\imath{y}`
+`x+y𝒾`    | `x+yi`            | `x+y&iscr;`   | `x+y\imath`
+`ʃ`       | `$`               | `&int;`       | `\int`
+`ʃFN d`   | `$FN d`           | `&int;FN d`   | `\int{FN d}`
+`𝒞`       | `C`, _Esc_        | `&Cscr;`      | `\C`
+`↑`       | `^`               | `&uarr;`      | `\wedge`
+`←`       | `<`               | `&larr;`      | `<`
+`→`       | `>`               | `&rarr;`      | `>`
+`↓`       | `v`               | `&darr;`      | `\vee`
+`R↑`      | `R^`              | `R&uarr;`     | `R\uparrow`
+`←ENG`    | `<-ENG`           | `&larr;ENG`   | `\leftarrow{ENG}`
+`ENG→`    | `ENG->`           | `ENG&rarr;`   | `ENG\rightarrow`
+`→in`     | `->IN`            | `&rarr;IN`    | `\to{IN}`
+`R↓`      | `Rv`              | `R&darr;`     | `R\downarrow`
+`⮢`       | `<-.`             | `&lsh;`       | `\Lsh`
+`⮣`       | `.->`             | `&rsh;`       | `\Rsh`
+`<═`      | `<=`              |               | `\Leftarrow`
+` `       | `_`               | `&nbsp;`      | `\ `
 
 ## Emulation Key-Mapping
 Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted (`Shift`).
@@ -123,12 +124,12 @@ Function        | Keyboard (DE-Layout)
 `+`             | `NumLock`+`+`
 `A`..`Z`        | a..z
 
-Cursor         | Keyboard
--------------- | ------------
-`↑`, `&uarr;`  | `↑`, `Up`
-`←`, `&larr;`  | `←`, `Left`
-`→`, `&rarr;`  | `→`, `Right`
-`↓`, `&darr;`  | `↓`, `Down`
+Cursor        | Keyboard
+------------- | ------------
+`↑`, `\wedge` | `↑`, `Up`
+`←`, `<`      | `←`, `Left`
+`→`, `>`      | `→`, `Right`
+`↓`, `\vee`   | `↓`, `Down`
 
 ### Yellow Key-Mapping
 
