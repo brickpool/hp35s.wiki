@@ -27,9 +27,9 @@ Integral `ʃ`            | `ʃFN d`
 ### Display Equation
 Function  | Display Equation  | HTML          | LaTeX
 --------- | ----------------- | ------------- | -----
-`x≠0?`    | `x<>0?`           |               | `x\not=0?`
-`x≤0?`    | `x<=0?`           |               | `x\leq=0?`
-`x≥0?`    | `x>=0?`           |               | `x\qeq=0?`
+`x≠0?`    | `x!=0?`, `x<>0?`  | `x&ne;y`      | `x\not=0?`
+`x≤0?`    | `x<=0?`           | `x&le;y`      | `x\leq=0?`
+`x≥0?`    | `x>=0?`           | `x&ge;y`      | `x\qeq=0?`
 `x̂`      | `\^x`             |               | `\^x`
 `ŷ`       | `\^y`             | `&ycirc;`     | `\^y`
 `x̄`      | `\=x`             | `x&macr;`     | `\=x`
@@ -59,19 +59,20 @@ Function  | Display Equation  | HTML          | LaTeX
 `ʃ`       | `$`               | `&int;`       | `\int`
 `ʃFN d`   | `$FN d`           | `&int;FN d`   | `\int{FN d}`
 `𝒞`       | `C`, _Esc_        | `&Cscr;`      | `\C`
-`↑`       | `^`               | `&uarr;`      | `\wedge`
-`←`       | `<`               | `&larr;`      | `<`
-`→`       | `>`               | `&rarr;`      | `>`
-`↓`       | `v`               | `&darr;`      | `\vee`
+`↑`       | `^`               | `&uarr;`      | `\uparrow`
+`←`       | `<-`              | `&larr;`      | `\leftarrow`
+`→`       | `->`              | `&rarr;`      | `\rightarrow`
+`↓`       | `v`               | `&darr;`      | `\downarrow`
 `R↑`      | `R^`              | `R&uarr;`     | `R\uparrow`
 `←ENG`    | `<-ENG`           | `&larr;ENG`   | `\leftarrow{ENG}`
 `ENG→`    | `ENG->`           | `ENG&rarr;`   | `ENG\rightarrow`
 `→in`     | `->IN`            | `&rarr;IN`    | `\to{IN}`
+`x↔y`     | `x<>y`            | `x&harr;y`    | `x\leftrightarrow{y}`
 `R↓`      | `Rv`              | `R&darr;`     | `R\downarrow`
 `⮢`       | `<-.`             | `&lsh;`       | `\Lsh`
 `⮣`       | `.->`             | `&rsh;`       | `\Rsh`
-`<═`      | `<=`              |               | `\Leftarrow`
-` `       | `_`               | `&nbsp;`      | `\ `
+`<═`      | `<=`              | `&lArr;`      | `\Leftarrow`
+` `       | `_`               | `&nbsp;`      | `\enspace`
 
 ## Emulation Key-Mapping
 Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted (`Shift`).
@@ -124,12 +125,12 @@ Function        | Keyboard (DE-Layout)
 `+`             | `NumLock`+`+`
 `A`..`Z`        | a..z
 
-Cursor        | Keyboard
-------------- | ------------
-`↑`, `\wedge` | `↑`, `Up`
-`←`, `<`      | `←`, `Left`
-`→`, `>`      | `→`, `Right`
-`↓`, `\vee`   | `↓`, `Down`
+Cursor  | Keyboard      | HTML                  | LaTeX
+------- | ------------- | --------------------- | --------------------------
+`↑`     | `↑`, `Up`     | `&xutri;`, `&wedge;`  | `\bigtriangleup`, `\wedge`
+`←`     | `←`, `Left`   | `&vltri;`, `&lt;`     | `\lhd`, `<`
+`→`     | `→`, `Right`  | `&vrtri;`, `&gt;`     | `\rhd`, `>`
+`↓`     | `↓`, `Down`   | `&xdtri;`, `&vee;`    | `\bigtriangledown`, `\vee`
 
 ### Yellow Key-Mapping
 
@@ -139,7 +140,7 @@ Function          | Keyboard (DE-Layout)
 `ISG`             | B
 `RTN`             | C
 `x?y`             | D
-`x≠y?`, `x<>y?`   | `Shift`+`d`+`1`
+`x≠y?`, `x!=y?`   | `Shift`+`d`+`1`
 `x≤y?`, `x<=y?`   | `Shift`+`d`+`2`
 `x<y?`            | `Shift`+`d`+`3`
 `x>y?`            | `Shift`+`d`+`4`
@@ -264,7 +265,7 @@ Function          | Keyboard (DE-Layout)
 `DSE`             | `Ctrl`+`b`
 `LBL`             | `Ctrl`+`c`
 `x?0`             | `Ctrl`+`d`+
-`x≠0?`, `x<>0?`   | `Ctrl`+`d`+`1`
+`x≠0?`, `x!=0?`   | `Ctrl`+`d`+`1`
 `x≤0?`, `x<=0?`   | `Ctrl`+`d`+`2`
 `x<0?`            | `Ctrl`+`d`+`3`
 `x>0?`            | `Ctrl`+`d`+`4`
