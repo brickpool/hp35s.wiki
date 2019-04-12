@@ -18,6 +18,7 @@ Function                | Equation Function
 `2VARS`                 | `CLVARS`
 `4∑`                    | `CL∑`
 `5STK`                  | `CLSTK`
+`RAND`                  | `RANDOM`
 Decimal point `.`       | `RADIX.`
 Decimal point `,`       | `RADIX,`
 Thousand separator `,`  | `1,000`
@@ -57,7 +58,7 @@ Function  | Display Equation  | HTML          | LaTeX
 `x𝒾y`     | `xiy`             | `x&iscr;y`    | `x\imath{y}`
 `x+y𝒾`    | `x+yi`            | `x+y&iscr;`   | `x+y\imath`
 `ʃ`       | `$`               | `&int;`       | `\int`
-`ʃFN d`   | `$FN d`           | `&int;FN d`   | `\int{FN d}`
+`ʃFN d`   | `$FNd`            | `&int;FNd`    | `\int{FNd}`
 `𝒞`       | `C`, _Esc_        | `&Cscr;`      | `\C`
 `↑`       | `^`               | `&uarr;`      | `\uparrow`
 `←`       | `<-`              | `&larr;`      | `\leftarrow`
