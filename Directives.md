@@ -11,14 +11,14 @@ name EQU expression
 ```
 where name is assigned the  _expression_. _name_ must be a new symbol name that you haven't previously defined in a different manner.
 
-### Assigning values to stack symbols
-The Assembler provides the **=** directives that let you assign a values to a registers. The **=** directive defines only a numeric equate. To use it, specify
+### SET
+The Assembler provides the **SET** directives that let you assign a values to a registers. The **SET** directive defines only a numeric equate. To use it, specify
 
 ```assembler
-name = expression
+name SET expression
 ```
 
-Where _name_ is assigned the result of evaluating expression, which must evaluate a register within a stack segment. _name_ can either be a new symbol name, or a symbol that you previously defined with **=**. 
+Where _name_ is assigned the result of evaluating expression, which must evaluate a register within a stack segment. _name_ can either be a new symbol name, or a symbol that you previously defined with **SET**. 
 
 ### END
 Use the **END** directive to mark the end of your source file. The syntax looks like this:
@@ -32,9 +32,10 @@ _startaddress_ is an optional symbol or expression that specifies the address in
 Example:
 ```assembler
 MODEL HP35s
-CODESEG
+SEGMENT CODE
 start:
-; Body of program goes here END START
+; Body of program goes here
+ENDS
 END start   ; program entry point is 'start'
 this line is ignored
 ```
@@ -110,3 +111,12 @@ The **%SUBTTL** directive sets the subtitle in the listing file. **%SUBTTL** has
 ```
 
 The subtitle appears at the top of eachpage, after the name of the source file, and after any title set with **%TITLE**. You can place as many **%SUBTTL** directives in your program as you wish. Each directive changes the subtitle that will appear at the top of the next listing page.
+
+### DISPLAY
+The Assembler provides the **DISPLAY** directives that let you display a string on the console during assembly. You can use these directive to report on the progress of an assembly, either to let you know how far the assembly has progressed, or to let you know that a certain part of the code has been reached. The syntax for **DISPLAY** is
+
+```assembler
+DISPLAY "text"
+```
+
+where _text_ is a quoted string, that display a message on screen.
