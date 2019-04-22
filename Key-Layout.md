@@ -58,7 +58,7 @@ Function  | Display Equation  | HTML          | LaTeX
 `x𝒾y`     | `xiy`             | `x&iscr;y`    | `x\imath{y}`
 `x+y𝒾`    | `x+yi`            | `x+y&iscr;`   | `x+y\imath`
 `ʃ`       | `$`               | `&int;`       | `\int`
-`ʃFN d`   | `$FNd`            | `&int;FNd`    | `\int{FNd}`
+`ʃFN d`   | `$FN_d`           | `&int;FN_d`   | `\int{FN_d}`
 `𝒞`       | `C`, _Esc_        | `&Cscr;`      | `\C`
 `↑`       | `^`               | `&uarr;`      | `\uparrow`
 `←`       | `<-`              | `&larr;`      | `\leftarrow`
