@@ -28,7 +28,7 @@ Integral `ʃ`            | `ʃFN d`
 ### Display Equation
 Function  | Display Equation  | HTML          | LaTeX
 --------- | ----------------- | ------------- | -----
-`x≠0?`    | `x!=0?`, `x<>0?`  | `x&ne;y`      | `x\not=0?`
+`x≠0?`    | `x!=0?`           | `x&ne;y`      | `x\not=0?`
 `x≤0?`    | `x<=0?`           | `x&le;y`      | `x\leq=0?`
 `x≥0?`    | `x>=0?`           | `x&ge;y`      | `x\qeq=0?`
 `x̂`      | `\^x`             |               | `\^x`
@@ -37,10 +37,10 @@ Function  | Display Equation  | HTML          | LaTeX
 `ȳ`       | `\=y`             | `y&macr;`     | `\=y`
 `x̄w`     | `\=xw`            | `x&macr;w`    | `\={x}w`
 `x²`      | `x^2              | `x&sup2;`     | `x^{2}`
-`√x`      | `\sqrt{x}`        | `&radic;x`    | `\sqrt{x}`
+`√x`      | `sqrt`            | `&radic;x`    | `\sqrt{x}`
 `e˟`      | `e^x`             |               | `e^{x}`
 `10˟`     | `10^x`            |               | `10^{x}`
-`x√y`     | `\sqrt[x]{y}`     | `x&radic;y`   | `\sqrt[x]{y}`
+`x√y`     | `xroot`           | `x&radic;y`   | `\sqrt[x]{y}`
 `y˟`      | `y^x`             |               | `y^{x}`
 `×`       | `*`               | `&times;`     | `\times`
 `÷`       | `/`               | `&divide;`    | `\div`
@@ -102,7 +102,7 @@ Function        | Keyboard (DE-Layout)
 `SIN`           | h
 `COS`           | i
 `TAN`           | j
-`SQRT`          | k
+`√x`, `SQRT`    | k
 `y˟`, `y^x`     | l
 `1/x`           | m
 `ENTER`         | `Enter`
