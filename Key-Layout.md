@@ -59,7 +59,7 @@ Function  | Display Equation  | HTML          | LaTeX
 `x+y𝒾`    | `x+yi`            | `x+y&iscr;`   | `x+y\imath`
 `ʃ`       | `$`               | `&int;`       | `\int`
 `ʃFN d`   | `$FN_d`           | `&int;FN_d`   | `\int{FN_d}`
-`𝒞`       | `C`, _Esc_        | `&Cscr;`      | `\C`
+`𝒞`       | _Esc_             | `&Cscr;`      | `\C`
 `↑`       | `^`               | `&uarr;`      | `\uparrow`
 `←`       | `<-`              | `&larr;`      | `\leftarrow`
 `→`       | `->`              | `&rarr;`      | `\rightarrow`
@@ -70,10 +70,11 @@ Function  | Display Equation  | HTML          | LaTeX
 `→in`     | `->IN`            | `&rarr;IN`    | `\to{IN}`
 `x↔y`     | `x<>y`            | `x&harr;y`    | `x\leftrightarrow{y}`
 `R↓`      | `Rv`              | `R&darr;`     | `R\downarrow`
-`⮢`       | `<-.`             | `&lsh;`       | `\Lsh`
-`⮣`       | `.->`             | `&rsh;`       | `\Rsh`
+`⮢`       | `<-\`             | `&lsh;`       | `\Lsh`
+`⮣`       | `/->`             | `&rsh;`       | `\Rsh`
 `<═`      | `<=`              | `&lArr;`      | `\Leftarrow`
 ` `       | `_`               | `&nbsp;`      | `\enspace`
+`▶`       | `|>`              |               | `\blacktriangleright`
 
 ## Emulation Key-Mapping
 Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted (`Shift`).
@@ -113,10 +114,10 @@ Function        | Keyboard (DE-Layout)
 `EQN`           | q
 `7`..`9`        | 7..9
 `÷`, `/`        | `NumLock`+`/`
-`⮢`, `<-.`      | `Shift`
+`⮢`, `<-\`      | `Shift`
 `4`..`6`        | 7..9
 `×`, `*`        | `NumLock`+`*`
-`⮣`, `.->`      | `Ctrl`
+`⮣`, `/->`      | `Ctrl`
 `1`..`3`        | 1..3
 `-`             | `NumLock`+`-`
 `𝒞`, _Esc_      | `Delete`
@@ -128,10 +129,10 @@ Function        | Keyboard (DE-Layout)
 
 Cursor  | Keyboard      | HTML                  | LaTeX
 ------- | ------------- | --------------------- | --------------------------
-`↑`     | `↑`, `Up`     | `&xutri;`, `&wedge;`  | `\bigtriangleup`, `\wedge`
-`←`     | `←`, `Left`   | `&vltri;`, `&lt;`     | `\lhd`, `<`
-`→`     | `→`, `Right`  | `&vrtri;`, `&gt;`     | `\rhd`, `>`
-`↓`     | `↓`, `Down`   | `&xdtri;`, `&vee;`    | `\bigtriangledown`, `\vee`
+`△`     | `↑`, `Up`     | `&xutri;`, `&wedge;`  | `\bigtriangleup`, `\wedge`
+`◁`     | `←`, `Left`   | `&vltri;`, `&lt;`     | `\lhd`, `<`
+`▷`     | `→`, `Right`  | `&vrtri;`, `&gt;`     | `\rhd`, `>`
+`▽`     | `↓`, `Down`   | `&xdtri;`, `&vee;`    | `\bigtriangledown`, `\vee`
 
 ### Yellow Key-Mapping
 
@@ -309,7 +310,7 @@ Function          | Keyboard (DE-Layout)
 `h`               | `Ctrl`+`x`+`6`
 `o`               | `Ctrl`+`x`+`7`
 `b`               | `Ctrl`+`x`+`8`
-`→I`, `->I`       | `Ctrl`+`y`
+`→l`, `->L`       | `Ctrl`+`y`
 `RAND`            | `Ctrl`+`z`
 `SUMS`            | `NumLock`+`Ctrl`+`-`+
 `n`               | `NumLock`+`Ctrl`+`-`+`1`
