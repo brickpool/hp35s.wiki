@@ -36,7 +36,7 @@ Function  | Display Equation  | HTML          | LaTeX
 `x̄`      | `\=x`             | `x&macr;`     | `\=x`
 `ȳ`       | `\=y`             | `y&macr;`     | `\=y`
 `x̄w`     | `\=xw`            | `x&macr;w`    | `\={x}w`
-`x²`      | `x^2              | `x&sup2;`     | `x^{2}`
+`x²`      | `x^2`             | `x&sup2;`     | `x^{2}`
 `√x`      | `sqrt`            | `&radic;x`    | `\sqrt{x}`
 `e˟`      | `e^x`             |               | `e^{x}`
 `10˟`     | `10^x`            |               | `10^{x}`
@@ -74,7 +74,7 @@ Function  | Display Equation  | HTML          | LaTeX
 `⮣`       | `/->`             | `&rsh;`       | `\Rsh`
 `<═`      | `<=`              | `&lArr;`      | `\Leftarrow`
 ` `       | `_`               | `&nbsp;`      | `\enspace`
-`▶`       | `|>`              |               | `\blacktriangleright`
+`▶`       | `\>`              |               | `\blacktriangleright`
 
 ## Emulation Key-Mapping
 Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted (`Shift`).
