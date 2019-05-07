@@ -72,9 +72,10 @@ Function  | Display Equation  | HTML          | LaTeX
 `R↓`      | `Rv`              | `R&darr;`     | `R\downarrow`
 `⮢`       | `<-\`             | `&lsh;`       | `\Lsh`
 `⮣`       | `/->`             | `&rsh;`       | `\Rsh`
-`<═`      | `<=`              | `&lArr;`      | `\Leftarrow`
+`⇐`       | `<=`              | `&lArr;`      | `\Leftarrow`
 ` `       | `_`               | `&nbsp;`      | `\enspace`
 `▶`       | `\>`              |               | `\blacktriangleright`
+
 
 ## Emulation Key-Mapping
 Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted (`Shift`).
@@ -148,7 +149,7 @@ Function          | Keyboard (DE-Layout)
 `x>y?`            | `Shift`+`d`+`4`
 `x≥y?`, `x>=y?`   | `Shift`+`d`+`5`
 `x=y?`            | `Shift`+`d`+`6`
-`x<>`             | `Ö`
+`x⮀`, `x<>`       | `Ö`
 `VIEW`            | E
 `INPUT`           | F
 `ARG`             | G
