@@ -71,8 +71,8 @@ You have entered a symbol that is neither a valid number nor a valid symbol name
 An statement is missing the expression after the type specifier. For example:
 
     SEGMENT CODE
-      A EQU 'a'
-      B EQU         ; error, B has no expression after EQU
+      AA EQU 'a'
+      BB EQU        ; error, BB has no expression after EQU
     ENDS
 
 ## Open segment
@@ -88,21 +88,29 @@ This usually happens when you forgot **ENDS** or type **END** instead of **ENDS*
 
 The indicated symbol has previously been declared with the same type. For example:
 
-    A EQU 1
-    A EQU           ; error, A already defined
+    AA EQU 1
+    AA EQU          ; error, A already defined
 
 ## Symbol already different kind
 
 The indicated symbol has already been declared before with a different type. For example:
 
     SEGMENT DATA
-      R EQU 1
+      ret EQU 1
       ...
     ENDS
     SEGMENT CODE
       ...
-    R:              ; error, R already defined
-      RET
+    ret:              ; error, ret already defined
+      RTN
+    ENDS
+
+## Unknown character
+The current source line contains a character that is not part of the set of characters that make up the Assembler symbol names or expressions. For example:
+
+    SEGMENT DATA
+      AA EQU 'A?'     ; error, question mark is illegal character
+      ...
     ENDS
 
 ## Unexpected end of file (no END directive)
