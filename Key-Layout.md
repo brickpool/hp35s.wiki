@@ -20,66 +20,60 @@ Thousand separator `,`  | `1,000`
 Thousand separator `.`  | `1.000`
 Integral `ʃ`            | `ʃFN d`
 
+
 ### Display Equation
-Function  | Trigraphs      | HTML          | LaTeX
---------- | -------------- | ------------- | ---------------------
-`x≠0?`    | `x\=/0?`       | `x&ne;y`      | `x\neq0?`
-`x≤0?`    | `x\<=0?`       | `x&le;y`      | `x\leq0?`
-`x≥0?`    | `x\>=0?`       | `x&ge;y`      | `x\geq0?`
-`x̂`      | `\x^`          |               | `\^x`
-`ŷ`       | `\y^`          | `&ycirc;`     | `\^y`
-`x̄`      | `\x-`          | `x&macr;`     | `\=x`
-`ȳ`       | `\y-`          | `y&macr;`     | `\=y`
-`x̄w`     | `\x-w`         | `x&macr;w`    | `\={x}w`
-`x²`      | `x^2`          | `x&sup2;`     | `x^{2}`
-`√x`      | `\v/x`         | `&radic;x`    | `\sqrt{x}`
-`e˟`      | `e^x`          |               | `e^{x}`
-`10˟`     | `10^x`         |               | `10^{x}`
-`x√y`     | `x\v/y`        | `x&radic;y`   | `\sqrt[x]{y}`
-`y˟`      | `y^x`          |               | `y^{x}`
-`×`       | `\.x`          | `&times;`     | `\times`
-`÷`       | `\:-`          | `&divide;`    | `\div`
-`INT÷`    | `INT\:-`       | `INT&divide;` | `INT\div`
-`π`       | `\pi`          | `&pi;`        | `\pi`
-`∑+`      | `\GS+`         | `&Sigma;+`    | `\sum{+}`
-`∑-`      | `\GS-`         | `&Sigma;-`    | `\sum{-}`
-`CL∑`     | `CL\GS`        | `CL&Sigma;`   | `CL\Sigma`
-`σ`       | `\Gs`          | `&sigma;`     | `\sigma`
-`σx`      | `\Gsx`         | `&sigma;x`    | `\sigma{x}`
-`σy`      | `\Gsy`         | `&sigma;y`    | `\sigma{y}`
-`θ`       | `\Gh`          | `&theta;`     | `\theta`
-`rθa`     | `r\Gha`        | `r&theta;a`   | `r\theta{a}`
-`𝒾`       |                | `&iscr;`      | `\imath`
-`x𝒾y`     |                | `x&iscr;y`    | `x\imath{y}`
-`x+y𝒾`    |                | `x+y&iscr;`   | `x+y\imath`
-`ʃ`       | `\.s`          | `&int;`       | `\int`
-`𝒞`       |                | `&Cscr;`      | `\C`
-`↑`       | `\&#124;^`     | `&uarr;`      | `\uparrow`
-`←`       | `\<-`          | `&larr;`      | `\leftarrow`
-`→`       | `\->`          | `&rarr;`      | `\rightarrow`
-`↓`       | `\&#124;v`     | `&darr;`      | `\downarrow`
-`R↑`      | `R\&#124;^`    | `R&uarr;`     | `R\uparrow`
-`←ENG`    | `\<-ENG`       | `&larr;ENG`   | `\leftarrow{ENG}`
-`ENG→`    | `ENG\->`       | `ENG&rarr;`   | `ENG\rightarrow`
-`→in`     | `\->IN`        | `&rarr;IN`    | `\to{IN}`
-`R↓`      | `R\&#124;v`    | `R&darr;`     | `R\downarrow`
-`⮢`       |                | `&lsh;`       | `\Lsh`
-`⮣`       |                | `&rsh;`       | `\Rsh`
-`⇐`       |                | `&lArr;`      | `\Leftarrow`
-` `       |                | `&nbsp;`      | `\enspace`
-`▶`       | `\&#124;>`     |               | `\blacktriangleright`
+Display   | RPL char  | Unicode       | HTML        | LaTeX
+--------- | --------- | ------------- | ----------- | ---------------------
+`^`       | `^`       | `&#x005E;`    | `&circ;     | `\^`
+` `       | ` `       | `&#x00A0;`    | `&nbsp;`    | `\enspace`
+`x̄`      | `\x-`     | `x&#x00AF;`   | `x&macr;`   | `\=x`
+`ȳ`       |           | `y&#x00AF;`   | `y&macr;`   | `\=y`
+`°`       | `\^o`     | `&#x00B0;`    | `&deg;`     | `\degree`
+`x²`      | `x\178`   | `x&#x00B2;`   | `x&sup2;`   | `x^2`
+`×`       | `\.x`     | `&#x00D7;`    | `&times;`   | `\times`
+`÷`       | `\:-`     | `&#x00F7;`    | `&divide;`  | `\div`
+`ŷ`       |           | `&#x0177;`    | `&ycirc;`   | `\^y`
+`10˟`     |           | `10&#x02E3;`  |             | `10^{x}`
+`e˟`      |           | `e&#x02E3;`   |             | `e^{x}`
+`y˟`      |           | `y&#x02E3;`   |             | `y^{x}`
+`x̂`      |           | `x&#x0302;`   |             | `\^x`
+`∑`       | `\GS`     | `&#x03A3;`    | `&Sigma;`   | `\Sigma`
+`θ`       | `\Gh`     | `&#x03B8;`    | `&theta;`   | `\theta`
+`π`       | `\pi`     | `&#x03C0;`    | `&pi;`      | `\pi`
+`σ`       | `\Gs`     | `&#x03C3;`    | `&sigma;`   | `\sigma`
+`←`       | `\<-`     | `&#x2190;`    | `&larr;`    | `\leftarrow`
+`↑`       | `\∣^`     | `&#x2191;`    | `&uarr;`    | `\uparrow`
+`→`       | `\->`     | `&#x2192;`    | `&rarr;`    | `\rightarrow`
+`↓`       | `\∣v`     | `&#x2193;`    | `&darr;`    | `\downarrow`
+`⮢`       |           | `&#x21B0;`    | `&lsh;`     | `\Lsh`
+`⮣`       |           | `&#x21B1;`    | `&rsh;`     | `\Rsh`
+`⇦`       |           | `&#x21E6;`    |             |
+`≠`       | `\=/`     | `&#x2260;`    | `&ne;`      | `\neq`
+`≤`       | `\<=`     | `&#x2264;`    | `&le;`      | `\leq`
+`≥`       | `\>=`     | `&#x2265;`    | `&ge;`      | `\geq`
+`√x`      | `\v/x`    | `&#x221A;x`   | `&radic;x`  | `\sqrt{x}`
+`x√y`     | `x\v/y`   | `x&#x221A;y`  | `x&radic;y` | `\sqrt[x]{y}`
+`ʃ`       | `\.S`     | `&#x222B;`    | `&int;`     | `\int`
+`▶`       | `\∣>`     | `&#x25B6;`    |             | `\blacktriangleright`
+`Ⅽ`       | `C`       | `&#x8557;`    |             |
+`𝒾`       | `i`       | `&#x1D4BE;`   | `&iscr;`    | `\imath`
 
+## Assembler 
 
-### Assembler Equation
+### Assembler Functions
 Function  | Assembler
---------- | --------------
+--------- | ---------
 `x≠0?`    | `x!=0?`
+`x≠y?`    | `x!=y?`
 `x≤0?`    | `x<=0?`
+`x≤y?`    | `x<=y?`
 `x≥0?`    | `x>=0?`
+`x≥y?`    | `x>=y?`
 `x̂`      | `\^x`
 `ŷ`       | `\^y`
 `x̄`      | `\=x`
 `ȳ`       | `\=y`
+`x̄,ȳ`    | `\=x,\=y`
 `x̄w`     | `\=xw`
 `x²`      | `x^2`
 `√x`      | `sqrt`
@@ -88,36 +82,93 @@ Function  | Assembler
 `x√y`     | `xroot`
 `y˟`      | `y^x`
 `×`       | `*`
+`RCL×`    | `RCL*`
+`STO×`    | `STO*`
 `÷`       | `/`
+`RCL÷`    | `RCL/`
+`STO÷`    | `STO/`
 `INT÷`    | `INT/`
 `π`       | `pi`
 `∑+`      | `Z+`
 `∑-`      | `Z-`
+`∑x`      | `Zx`
+`∑x²`     | `Zx^2`
+`∑y`      | `Zy`
+`∑y²`     | `Zy^2`
+`∑xy`     | `Zxy`
 `CL∑`     | `CLZ`
-`σ`       | `s`
-`σx`      | `sx`
-`σy`      | `sy`
+`σ`       | `z`
+`σx`      | `zx`
+`σy`      | `zy`
 `θ`       | `t`
 `rθa`     | `rta`
 `𝒾`       | `i`
 `x𝒾y`     | `xiy`
 `x+y𝒾`    | `x+yi`
 `ʃ`       | `$`
-`ʃFN d`   | `$FN_d`
-`𝒞`       | `cancel`
-`↑`       | `^`
-`R↑`      | `R^`
-`←`       | `<-`
-`←ENG`    | `<-ENG`
-`→`       | `->`
-`ENG→`    | `ENG->`
-`R↓`      | `Rv`
-`↓`       | `v`
-`⮢`       | `<-\`
-`⮣`       | `/->`
-`⇐`       | `<=`
 ` `       | `_`
-`▶`       | `\>`
+`ʃFN d`   | `$FN_d`
+`R↑`      | `R^`
+`←ENG`    | `<-ENG`
+`→°C`     | `->°C`
+`→°F`     | `->°F`
+`→CM`     | `->CM`
+`→DEG`    | `->DEG`
+`→GAL`    | `->GAL`
+`→HMS`    | `->HMS`
+`→IN`     | `->IN`
+`→KG`     | `->KG`
+`→KM`     | `->KM`
+`→L`      | `->L`
+`→LB`     | `->LB`
+`→MILE`   | `->MILE`
+`→RAD`    | `->RAD`
+`ENG→`    | `ENG->`
+`HMS→`    | `HMS->`
+`R↓`      | `Rv`
+
+### Assembler Trigraphs
+Display   | Trigraph  | Description
+--------- | --------- | -----------
+`⇦`       | `\BS`     | BackSpace
+`Ⅽ`       | `\CC`     | Cancel Char
+`\`       | `\\`      | Backslash
+`x̄`      | `\x-`     | x-bar
+`√`       | `\v/`     | Square Root
+`ʃ`       | `\.S`     | Integration
+`∑`       | `\GS`     | Sigma
+`▶`       | `\∣>`     | Solid Triangle
+`π`       | `\pi`     | pi
+`≤`       | `\<=`     | Less Equal
+`≥`       | `\>=`     | Greater Equal
+`≠`       | `\=/`     | Not Equal
+`α`       | `\Ga`     | alpha
+`→`       | `\->`     | Right Arrow
+`←`       | `\<-`     | Left Arrow
+`↓`       | `\∣v`     | Down Arrow
+`↑`       | `\∣^`     | Up Arrow
+`γ`       | `\Gg`     | gamma
+`ε`       | `\Ge`     | epsilon
+`θ`       | `\Gh`     | theta
+`λ`       | `\Gl`     | lambda
+`σ`       | `\Gs`     | sigma
+`∞`       | `\oo`     | infinity
+`°`       | `\^o`     | Degree
+`µ`       | `\Gm`     | micro
+`²`       | `\^2`     | square
+`×`       | `\.x`     | Multiplication
+`Φ`       | `\O/`     | Phi
+`÷`       | `\:-`     | Division
+`◁`       | `\.>`     | Cursor Right
+`▷`       | `\.<`     | Cursor Left
+`▽`       | `\.v`     | Cursor Down
+`△`       | `\.^`     | Cursor Up
+`⮢`       | `\<+`     | Shift Right
+`⮣`       | `\+>`     | Shift Left
+`ℏ`       | `\h-`     | h-bar
+`x̂`      | `\x^`     | x-circ
+`ŷ`       | `\y^`     | y-circ
+`ȳ`       | `\y-`     | y-bar 
 
 
 ## Emulation Key-Mapping
@@ -125,8 +176,8 @@ Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted 
 
 ### White Key-Mapping
 
-Function        | Keyboard (DE-Layout)
---------------- | --------------------
+Function        | Win-Keyboard (DE-Layout)
+--------------- | ------------------------
 `R/S`           | a
 `GTO`           | b
 `XEQ`           | c
@@ -154,17 +205,17 @@ Function        | Keyboard (DE-Layout)
 `+/-`           | n
 `ENG`           | o
 `()`            | p
-`▶`             | `BackSpace`
+`⇦`             | `BackSpace`
 `EQN`           | q
 `7`..`9`        | 7..9
 `÷`             | `NumLock` `/`
 `⮢`             | `Shift`
-`4`..`6`        | 7..9
+`4`..`6`        | 4..6
 `×`             | `NumLock` `*`
 `⮣`             | `Ctrl`
 `1`..`3`        | 1..3
 `-`             | `NumLock` `-`
-`𝒞`             | `Delete`
+`Ⅽ`             | `Delete`
 `0`             | 0
 `.`             | `.`
 `∑+`            | `F2`
@@ -180,7 +231,7 @@ Cursor  | Keyboard      | HTML                  | LaTeX
 
 ### Yellow Key-Mapping
 
-Function          | Keyboard (DE-Layout)
+Function          | Win-Keyboard (DE-Layout)
 ----------------- | -------------------------
 `FN=`             | A
 `ISG`             | B
@@ -244,7 +295,7 @@ Function          | Keyboard (DE-Layout)
 `ȳ`               | `NumLock` `Shift` `+` `2`
 `x̄w`             | `NumLock` `Shift` `+` `3`
 
-Cursor            | Keyboard
+Cursor            | Win-Keyboard
 ----------------- | -----------------------
 `FLAGS`           | `Shift` `↑`
 `SF`              | `Shift` `↑` `1`
@@ -305,7 +356,7 @@ Cursor            | Keyboard
 
 ### Blue Key-Mapping
 
-Function          | Keyboard (DE-Layout)
+Function          | Win-Keyboard (DE-Layout)
 ----------------- | ------------------------
 `PRGM`            | `Ctrl` `a`
 `DSE`             | `Ctrl` `b`
@@ -371,3 +422,11 @@ Function          | Keyboard (DE-Layout)
 `sy`              | `NumLock` `Ctrl` `+` `2`
 `σx`              | `NumLock` `Ctrl` `+` `3`
 `σy`              | `NumLock` `Ctrl` `+` `4`
+
+
+## Links (Wikipedia)
+- [Mathematical operators and symbols in Unicode](https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode)
+- [RPL character set](https://en.wikipedia.org/wiki/RPL_character_set)
+- [List of XML and HTML character entity references](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references)
+- [Help:Displaying a formula](https://en.wikipedia.org/wiki/Help:Displaying_a_formula) with Tex
+- [Physical constant](https://en.wikipedia.org/wiki/Physical_constant)
