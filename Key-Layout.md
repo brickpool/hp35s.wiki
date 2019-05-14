@@ -2,186 +2,94 @@
 
 ## Equations
 
-### Equation Function 
-Function                | Equation Function 
+### Equation Function
+
+Operation | Equation Function
+--------- | -----------------
+`x²`      | `SQ`
+`√x`      | `SQRT`
+`e˟`      | `EXP`
+`10˟`     | `ALOG`
+`1/x`     | `INV`
+`x√y`     | `XROOT`
+`y˟`      | `^`
+`INT÷`    | `IDIV`
+`R/S`     | `STOP`
+`ʃ`       | `ʃFN d`
+
+### Display Function
+
+Operation               | Display Function
 ----------------------- | -----------------
-`x²`                    | `SQ`
-`√x`                    | `SQRT`
-`e˟`                    | `EXP`
-`10˟`                   | `ALOG`
-`1/x`                   | `INV`
-`x√y`                   | `XROOT`
-`y˟`                    | `^`
-`INT÷`                  | `IDIV`
-`R/S`                   | `STOP`
 Decimal point `.`       | `RADIX.`
 Decimal point `,`       | `RADIX,`
 Thousand separator `,`  | `1,000`
 Thousand separator `.`  | `1.000`
-Integral `ʃ`            | `ʃFN d`
 
 
-### Display Equation
-Display   | RPL char  | Unicode       | HTML        | LaTeX
---------- | --------- | ------------- | ----------- | ---------------------
-`^`       | `^`       | `&#x005E;`    | `&circ;     | `\^`
-` `       | ` `       | `&#x00A0;`    | `&nbsp;`    | `\enspace`
-`x̄`      | `\x-`     | `x&#x00AF;`   | `x&macr;`   | `\=x`
-`ȳ`       |           | `y&#x00AF;`   | `y&macr;`   | `\=y`
-`°`       | `\^o`     | `&#x00B0;`    | `&deg;`     | `\degree`
-`x²`      | `x\178`   | `x&#x00B2;`   | `x&sup2;`   | `x^2`
-`×`       | `\.x`     | `&#x00D7;`    | `&times;`   | `\times`
-`÷`       | `\:-`     | `&#x00F7;`    | `&divide;`  | `\div`
-`ŷ`       |           | `&#x0177;`    | `&ycirc;`   | `\^y`
-`10˟`     |           | `10&#x02E3;`  |             | `10^{x}`
-`e˟`      |           | `e&#x02E3;`   |             | `e^{x}`
-`y˟`      |           | `y&#x02E3;`   |             | `y^{x}`
-`x̂`      |           | `x&#x0302;`   |             | `\^x`
-`∑`       | `\GS`     | `&#x03A3;`    | `&Sigma;`   | `\Sigma`
-`θ`       | `\Gh`     | `&#x03B8;`    | `&theta;`   | `\theta`
-`π`       | `\pi`     | `&#x03C0;`    | `&pi;`      | `\pi`
-`σ`       | `\Gs`     | `&#x03C3;`    | `&sigma;`   | `\sigma`
-`←`       | `\<-`     | `&#x2190;`    | `&larr;`    | `\leftarrow`
-`↑`       | `\∣^`     | `&#x2191;`    | `&uarr;`    | `\uparrow`
-`→`       | `\->`     | `&#x2192;`    | `&rarr;`    | `\rightarrow`
-`↓`       | `\∣v`     | `&#x2193;`    | `&darr;`    | `\downarrow`
-`⮢`       |           | `&#x21B0;`    | `&lsh;`     | `\Lsh`
-`⮣`       |           | `&#x21B1;`    | `&rsh;`     | `\Rsh`
-`⇦`       |           | `&#x21E6;`    |             |
-`≠`       | `\=/`     | `&#x2260;`    | `&ne;`      | `\neq`
-`≤`       | `\<=`     | `&#x2264;`    | `&le;`      | `\leq`
-`≥`       | `\>=`     | `&#x2265;`    | `&ge;`      | `\geq`
-`√x`      | `\v/x`    | `&#x221A;x`   | `&radic;x`  | `\sqrt{x}`
-`x√y`     | `x\v/y`   | `x&#x221A;y`  | `x&radic;y` | `\sqrt[x]{y}`
-`ʃ`       | `\.S`     | `&#x222B;`    | `&int;`     | `\int`
-`▶`       | `\∣>`     | `&#x25B6;`    |             | `\blacktriangleright`
-`Ⅽ`       | `C`       | `&#x8557;`    |             |
-`𝒾`       | `i`       | `&#x1D4BE;`   | `&iscr;`    | `\imath`
+## Translations
 
-## Assembler 
-
-### Assembler Functions
-Function  | Assembler
---------- | ---------
-`x≠0?`    | `x!=0?`
-`x≠y?`    | `x!=y?`
-`x≤0?`    | `x<=0?`
-`x≤y?`    | `x<=y?`
-`x≥0?`    | `x>=0?`
-`x≥y?`    | `x>=y?`
-`x̂`      | `\^x`
-`ŷ`       | `\^y`
-`x̄`      | `\=x`
-`ȳ`       | `\=y`
-`x̄,ȳ`    | `\=x,\=y`
-`x̄w`     | `\=xw`
-`x²`      | `x^2`
-`√x`      | `sqrt`
-`e˟`      | `e^x`
-`10˟`     | `10^x`
-`x√y`     | `xroot`
-`y˟`      | `y^x`
-`×`       | `*`
-`RCL×`    | `RCL*`
-`STO×`    | `STO*`
-`÷`       | `/`
-`RCL÷`    | `RCL/`
-`STO÷`    | `STO/`
-`INT÷`    | `INT/`
-`π`       | `pi`
-`∑+`      | `Z+`
-`∑-`      | `Z-`
-`∑x`      | `Zx`
-`∑x²`     | `Zx^2`
-`∑y`      | `Zy`
-`∑y²`     | `Zy^2`
-`∑xy`     | `Zxy`
-`CL∑`     | `CLZ`
-`σ`       | `z`
-`σx`      | `zx`
-`σy`      | `zy`
-`θ`       | `t`
-`rθa`     | `rta`
-`𝒾`       | `i`
-`x𝒾y`     | `xiy`
-`x+y𝒾`    | `x+yi`
-`ʃ`       | `$`
-` `       | `_`
-`ʃFN d`   | `$FN_d`
-`R↑`      | `R^`
-`←ENG`    | `<-ENG`
-`→°C`     | `->°C`
-`→°F`     | `->°F`
-`→CM`     | `->CM`
-`→DEG`    | `->DEG`
-`→GAL`    | `->GAL`
-`→HMS`    | `->HMS`
-`→IN`     | `->IN`
-`→KG`     | `->KG`
-`→KM`     | `->KM`
-`→L`      | `->L`
-`→LB`     | `->LB`
-`→MILE`   | `->MILE`
-`→RAD`    | `->RAD`
-`ENG→`    | `ENG->`
-`HMS→`    | `HMS->`
-`R↓`      | `Rv`
-
-### Assembler Trigraphs
-Display   | Trigraph  | Description
---------- | --------- | -----------
-`⇦`       | `\BS`     | BackSpace
-`Ⅽ`       | `\CC`     | Cancel Char
-`\`       | `\\`      | Backslash
-`x̄`      | `\x-`     | x-bar
-`√`       | `\v/`     | Square Root
-`ʃ`       | `\.S`     | Integration
-`∑`       | `\GS`     | Sigma
-`▶`       | `\∣>`     | Solid Triangle
-`π`       | `\pi`     | pi
-`≤`       | `\<=`     | Less Equal
-`≥`       | `\>=`     | Greater Equal
-`≠`       | `\=/`     | Not Equal
-`α`       | `\Ga`     | alpha
-`→`       | `\->`     | Right Arrow
-`←`       | `\<-`     | Left Arrow
-`↓`       | `\∣v`     | Down Arrow
-`↑`       | `\∣^`     | Up Arrow
-`γ`       | `\Gg`     | gamma
-`ε`       | `\Ge`     | epsilon
-`θ`       | `\Gh`     | theta
-`λ`       | `\Gl`     | lambda
-`σ`       | `\Gs`     | sigma
-`∞`       | `\oo`     | infinity
-`°`       | `\^o`     | Degree
-`µ`       | `\Gm`     | micro
-`²`       | `\^2`     | square
-`×`       | `\.x`     | Multiplication
-`Φ`       | `\O/`     | Phi
-`÷`       | `\:-`     | Division
-`◁`       | `\.>`     | Cursor Right
-`▷`       | `\.<`     | Cursor Left
-`▽`       | `\.v`     | Cursor Down
-`△`       | `\.^`     | Cursor Up
-`⮢`       | `\<+`     | Shift Right
-`⮣`       | `\+>`     | Shift Left
-`ℏ`       | `\h-`     | h-bar
-`x̂`      | `\x^`     | x-circ
-`ŷ`       | `\y^`     | y-circ
-`ȳ`       | `\y-`     | y-bar 
+### Display or Key Translation
+Display   | RPL       | Unicode       | HTML              | LaTeX
+--------- | --------- | ------------- | ----------------- | ---------------------
+`<`       |           | `&#x003C;`    | `&lt;`            | `<`
+`>`       |           | `&#x003E;`    | `&gt;`            | `>`
+`^`       | `^`       | `&#x005E;`    | `&circ;`          | `\^`
+` `       | ` `       | `&#x00A0;`    | `&nbsp;`          | `\ `
+`h̄`      |           | `h&#x00AF;`   | `h&macr;`         | `\=h`
+`x̄`      | `\x-`     | `x&#x00AF;`   | `x&macr;`         | `\=x`
+`ȳ`       |           | `y&#x00AF;`   | `y&macr;`         | `\=y`
+`°`       | `\^o`     | `&#x00B0;`    | `&deg;`           | `^\circ`
+`x²`      | `x\178`   | `x&#x00B2;`   | `x&sup2;`         | `x^2`
+`×`       | `\.x`     | `&#x00D7;`    | `&times;`         | `\times`
+`÷`       | `\:-`     | `&#x00F7;`    | `&divide;`        | `\div`
+`ŷ`       |           | `&#x0177;`    | `&ycirc;`         | `\^y`
+`10˟`     |           | `10&#x02E3;`  | `10<sup>x<\sup>`  | `10^{x}`
+`e˟`      |           | `e&#x02E3;`   | `e<sup>x<\sup>`   | `e^{x}`
+`y˟`      |           | `y&#x02E3;`   | `y<sup>x<\sup>`   | `y^{x}`
+`x̂`      |           | `x&#x0302;`   |                   | `\^x`
+`∑`       | `\GS`     | `&#x03A3;`    | `&Sigma;`         | `\Sigma`
+`ϕ`       | `\O/`     | `&#x03A6;`    | `&Phi;`           | `\Phi`
+`α`       | `\Ga`     | `&#x03B1;`    | `&alpha;`         | `\alpha`
+`γ`       | `\Gg`     | `&#x03B3;`    | `&gamma;`         | `\gamma`
+`ε`       | `\Ge`     | `&#x03B5;`    | `&epsilon;`       | `\epsilon`
+`θ`       | `\Gh`     | `&#x03B8;`    | `&theta;`         | `\theta`
+`λ`       | `\Gl`     | `&#x03BB;`    | `&lambda;`        | `\lambda`
+`µ`       | `\Gm`     | `&#x03BC;`    | `&micro;`         | `\mu`
+`π`       | `\pi`     | `&#x03C0;`    | `&pi;`            | `\pi`
+`σ`       | `\Gs`     | `&#x03C3;`    | `&sigma;`         | `\sigma`
+`←`       | `\<-`     | `&#x2190;`    | `&larr;`          | `\leftarrow`
+`↑`       | `\∣^`     | `&#x2191;`    | `&uarr;`          | `\uparrow`
+`→`       | `\->`     | `&#x2192;`    | `&rarr;`          | `\rightarrow`
+`↓`       | `\∣v`     | `&#x2193;`    | `&darr;`          | `\downarrow`
+`⮢`       |           | `&#x21B0;`    | `&lsh;`           | `\Lsh`
+`⮣`       |           | `&#x21B1;`    | `&rsh;`           | `\Rsh`
+`⇦`       |           | `&#x21E6;`    |                   |
+`∞`       | `\oo`     | `&#x221E;`    | `&infin;`         | `\infty`
+`∧`       |           | `&#x2227;`    | `&wedge;`         | `\wedge`
+`∨`       |           | `&#x2228;`    | `&vee;`           | `\vee`
+`≠`       | `\=/`     | `&#x2260;`    | `&ne;`            | `\neq`
+`≤`       | `\<=`     | `&#x2264;`    | `&le;`            | `\leq`
+`≥`       | `\>=`     | `&#x2265;`    | `&ge;`            | `\geq`
+`√x`      | `\v/x`    | `&#x221A;x`   | `&radic;x`        | `\sqrt{x}`
+`x√y`     | `x\v/y`   | `x&#x221A;y`  | `x&radic;y`       | `\sqrt[x]{y}`
+`ʃ`       | `\.S`     | `&#x222B;`    | `&int;`           | `\int`
+`▶`       | `\∣>`     | `&#x25B6;`    |                   | `\blacktriangleright`
+`𝐂`       | `C`       | `&#x1D402;`   |                   | `\mathsf{C}`
+`𝒾`       | `i`       | `&#x1D4BE;`   | `&iscr;`          | `\imath`
 
 
-## Emulation Key-Mapping
+## Emulatior Key-Mapping
 Generally Yellow Keys are Right-shifted (`Ctrl`) and Blue Keys are Left-shifted (`Shift`).
 
 ### White Key-Mapping
 
-Function        | Win-Keyboard (DE-Layout)
+Operation       | Win-Keyboard (DE-Layout)
 --------------- | ------------------------
-`R/S`           | a
-`GTO`           | b
-`XEQ`           | c
-`MODE`          | d
+`R/S`           | `a`
+`GTO`           | `b`
+`XEQ`           | `c`
+`MODE`          | `d`
 `DEG`           | `d` `1`
 `RAD`           | `d` `2`
 `GRD`           | `d` `3`
@@ -192,51 +100,52 @@ Function        | Win-Keyboard (DE-Layout)
 `RCL-`          | `ö` `NumLock` `+`
 `RCL×`          | `ö` `NumLock` `*`
 `RCL÷`          | `ö` `NumLock` `/`
-`R↓`            | e
-`x<>y`          | f
-`𝒾`             | g
-`SIN`           | h
-`COS`           | i
-`TAN`           | j
-`√x`, `SQRT`    | k
-`y˟`, `y^x`     | l
-`1/x`           | m
+`R↓`            | `e`
+`x<>y`          | `f`
+`𝒾`             | `g`
+`SIN`           | `h`
+`COS`           | `i`
+`TAN`           | `j`
+`√x`, `SQRT`    | `k`
+`y˟`, `y^x`     | `l`
+`1/x`           | `m`
 `ENTER`         | `Enter`
-`+/-`           | n
-`ENG`           | o
-`()`            | p
+`+/-`           | `n`
+`ENG`           | `o`
+`()`            | `p`
 `⇦`             | `BackSpace`
-`EQN`           | q
-`7`..`9`        | 7..9
+`EQN`           | `q`
+`7`..`9`        | `7`..`9`
 `÷`             | `NumLock` `/`
 `⮢`             | `Shift`
-`4`..`6`        | 4..6
+`4`..`6`        | `4`..`6`
 `×`             | `NumLock` `*`
 `⮣`             | `Ctrl`
-`1`..`3`        | 1..3
+`1`..`3`        | `1`..`3`
 `-`             | `NumLock` `-`
-`Ⅽ`             | `Delete`
-`0`             | 0
+`𝐂`             | `Delete`
+`0`             | `0`
 `.`             | `.`
 `∑+`            | `F2`
 `+`             | `NumLock` `+`
-`A`..`Z`        | a..z
+`A`..`Z`        | `a`..`z`
 
-Cursor  | Keyboard      | HTML                  | LaTeX
-------- | ------------- | --------------------- | --------------------------
-`△`     | `↑`, `Up`     | `&xutri;`, `&wedge;`  | `\bigtriangleup`, `\wedge`
-`◁`     | `←`, `Left`   | `&vltri;`, `&lt;`     | `\lhd`, `<`
-`▷`     | `→`, `Right`  | `&vrtri;`, `&gt;`     | `\rhd`, `>`
-`▽`     | `↓`, `Down`   | `&xdtri;`, `&vee;`    | `\bigtriangledown`, `\vee`
+Cursor  | Keyboard
+------- | ------------
+`∧`     | `↑`, `Up`
+`<`     | `←`, `Left`
+`>`     | `→`, `Right`
+`∨`     | `↓`, `Down`
+
 
 ### Yellow Key-Mapping
 
-Function          | Win-Keyboard (DE-Layout)
+Operation         | Win-Keyboard (DE-Layout)
 ----------------- | -------------------------
-`FN=`             | A
-`ISG`             | B
-`RTN`             | C
-`x?y`             | D
+`FN=`             | `A`
+`ISG`             | `B`
+`RTN`             | `C`
+`x?y`             | `D`
 `x≠y?`            | `Shift` `d` `1`
 `x≤y?`            | `Shift` `d` `2`
 `x<y?`            | `Shift` `d` `3`
@@ -244,33 +153,33 @@ Function          | Win-Keyboard (DE-Layout)
 `x≥y?`            | `Shift` `d` `5`
 `x=y?`            | `Shift` `d` `6`
 `x<>`             | `Ö`
-`VIEW`            | E
-`INPUT`           | F
-`ARG`             | G
-`HYP`             | H
-`π`               | I
-`INTG`            | J
+`VIEW`            | `E`
+`INPUT`           | `F`
+`ARG`             | `G`
+`HYP`             | `H`
+`π`               | `I`
+`INTG`            | `J`
 `SGN`             | `Shift` `j` `1`
 `INT÷`, `IDIV`    | `Shift` `j` `2`
 `Rmdr`, `RMDR`    | `Shift` `j` `3`
 `INTG`            | `Shift` `j` `4`
 `FP`              | `Shift` `j` `5`
 `IP`              | `Shift` `j` `6`
-`x√y`, `XROOT`    | K
-`LOG`             | L
-`10˟`, `ALOG`     | M
-`=`               | N
-`←ENG`            | O
-`ENG→`            | P
+`x√y`, `XROOT`    | `K`
+`LOG`             | `L`
+`10˟`, `ALOG`     | `M`
+`=`               | `N`
+`←ENG`            | `O`
+`ENG→`            | `P`
 `UNDO`            | `Shift` `BackSpace`
-`ʃ`, `ʃFN d`      | Q
-`→°F`             | R
-`HMS→`            | S
-`→RAD`            | T
+`ʃ`, `ʃFN d`      | `Q`
+`→°F`             | `R`
+`HMS→`            | `S`
+`→RAD`            | `T`
 `%CHG`            | `NumLock` `Shift` `/`
-`→lb`, `→LB`      | U
-`→MILE`           | V
-`→in`, `→IN`      | W
+`→lb`, `→LB`      | `U`
+`→MILE`           | `V`
+`→in`, `→IN`      | `W`
 `nCr`             | `NumLock` `Shift` `*`
 `LOGIC`           | `Shift` `x`
 `1AND`, `AND`     | `Shift` `x` `1`
@@ -279,8 +188,8 @@ Function          | Win-Keyboard (DE-Layout)
 `4NOT`, `NOT`     | `Shift` `x` `4`
 `5NAND`, `NAND`   | `Shift` `x` `5`
 `6NOR`, `NOR`     | `Shift` `x` `6`
-`→gal`, `→GAL`    | Y
-`SEED`            | Z
+`→gal`, `→GAL`    | `Y`
+`SEED`            | `Z`
 `L.R.`            | `NumLock` `Shift` `-`
 `x̂`              | `NumLock` `Shift` `-` `1`
 `ŷ`               | `NumLock` `Shift` `-` `2`
@@ -295,7 +204,7 @@ Function          | Win-Keyboard (DE-Layout)
 `ȳ`               | `NumLock` `Shift` `+` `2`
 `x̄w`             | `NumLock` `Shift` `+` `3`
 
-Cursor            | Win-Keyboard
+Operation         | Win-Keyboard
 ----------------- | -----------------------
 `FLAGS`           | `Shift` `↑`
 `SF`              | `Shift` `↑` `1`
@@ -356,7 +265,7 @@ Cursor            | Win-Keyboard
 
 ### Blue Key-Mapping
 
-Function          | Win-Keyboard (DE-Layout)
+Operation         | Win-Keyboard (DE-Layout)
 ----------------- | ------------------------
 `PRGM`            | `Ctrl` `a`
 `DSE`             | `Ctrl` `b`
@@ -422,6 +331,121 @@ Function          | Win-Keyboard (DE-Layout)
 `sy`              | `NumLock` `Ctrl` `+` `2`
 `σx`              | `NumLock` `Ctrl` `+` `3`
 `σy`              | `NumLock` `Ctrl` `+` `4`
+
+
+## Assembler 
+
+### Operation Translations
+Operation | Instruction | Description
+--------- | ----------- | -------------------------------------------
+`×`       | `*`         | Multiplication
+`÷`       | `/`         | Division
+`10˟`     | `10^x`      | Common exponential
+`π`       | `pi`        | Greek _pi_
+`∑+`      | `Z+`        | Accumulates (y,x) into statistics registers
+`∑-`      | `Z-`        | Removes (y,x) from statistics registers
+`∑x`      | `Zx`        | Sum of x–values
+`∑x²`     | `Zx^2`      | Sum of square x–values
+`∑xy`     | `Zxy`       | Sum of products of x and y
+`∑y`      | `Zy`        | Sum of y–values
+`∑y²`     | `Zy^2`      | Sum of square y–values
+`σx`      | `zx`        | standard deviation of x–values
+`σy`      | `zy`        | standard deviation of y–values
+`ʃFN d`   | `$FN_d`     | Integrates the program selected by FN=
+`θ`       | `t`         | Used for entering complex numbers
+`→°C`     | `->°C`      | Converts °F to °C
+`CL∑`     | `CLZ`       | Clears statistics registers
+`→CM`     | `->CM`      | Converts inches to centimeters
+`→DEG`    | `->DEG`     | Radians to degrees
+`←ENG`    | `<-ENG`     | Causes the exponent in multiple of +3
+`ENG→`    | `ENG->`     | Causes the exponent in multiple of -3
+`e˟`      | `e^x`       | Natural exponential
+`→°F`     | `->°F`      | Converts °C to °F
+`→GAL`    | `->GAL`     | Converts liters to gallons
+`→HMS`    | `->HMS`     | Converts x to hours–minutes–seconds
+`HMS→`    | `HMS->`     | Converts hours–minutes–seconds to x
+`𝒾`       | `i`         | Used for entering complex numbers
+`→IN`     | `->IN`      | Converts centimeters to inches
+`INT÷`    | `INT/`      | Integer division
+`→KG`     | `->KG`      | Converts pounds to kilograms
+`→KM`     | `->KM`      | Converts miles to kilometers
+`→L`      | `->L`       | Converts gallons to liters
+`→LB`     | `->LB`      | Converts kilograms to pounds
+`→MILE`   | `->MILE`    | Converts kilometers to miles
+`rθa`     | `rta`       | Changes the display of complex numbers
+`→RAD`    | `->RAD`     | Degrees to radians
+`RCL×`    | `RCL*`      | Returns x × _variable_
+`RCL÷`    | `RCL/`      | Returns x ÷ _variable_
+`R↓`      | `Rv`        | Roll down
+`R↑`      | `R^`        | Roll up
+`STO×`    | `STO*`      | Stores variable × x into _variable_
+`STO÷`    | `STO/`      | Stores variable ÷ x into _variable_
+`x²`      | `x^2`       | Square of x
+`√x`      | `sqrt`      | Square root of x
+`x√y`     | `xroot`     | The x-th root of y
+`x̄`      | `\x-`       | Returns the mean of x
+`x̂`      | `\x^`       | Returns the x–estimate
+`x̄w`     | `\x-w`      | Returns weighted mean of x
+`x≠y?`    | `x!=y?`     | If x not equal y, executes next line
+`x≤y?`    | `x<=y?`     | If x less equal y, executes next line
+`x≥y?`    | `x>=y?`     | If x greater equal y, executes next line
+`x≠0?`    | `x!=0?`     | If x not 0, executes next line
+`x≤0?`    | `x<=0?`     | If x less equal 0, executes next line
+`x≥0?`    | `x>=0?`     | If x greater equal 0, executes next line
+`x𝒾y`     | `xiy`       | Changes display of complex numbers
+`x+y𝒾`    | `x+yi`      | Changes display of complex numbers
+`ȳ`       | `\y-`       | Returns the mean of y
+`ŷ`       | `\y^`       | returns the y–estimate
+`y˟`      | `y^x`       | Returns y raised to the x-th power
+
+
+### Assembler Trigraphs
+
+Assembler Trigraphs for ASCII output
+
+Display   | Trigraph  | Description
+--------- | --------- | ---------------
+`⇦`       | `\BS`     | BackSpace \*
+`𝐂`       | `\CC`     | Cancel Char \*
+`\`       | `\\`      | Backslash
+`x̄`      | `\x-`     | x-bar
+`√`       | `\v/`     | Square Root
+`ʃ`       | `\.S`     | Integration
+`∑`       | `\GS`     | Sigma
+`▶`       | `\∣>`     | Solid Triangle
+`π`       | `\pi`     | pi
+`≤`       | `\<=`     | Less Equal
+`≥`       | `\>=`     | Greater Equal
+`≠`       | `\=/`     | Not Equal
+`α`       | `\Ga`     | alpha
+`→`       | `\->`     | Right Arrow
+`←`       | `\<-`     | Left Arrow
+`↓`       | `\∣v`     | Down Arrow
+`↑`       | `\∣^`     | Up Arrow
+`γ`       | `\Gg`     | gamma
+`ε`       | `\Ge`     | epsilon
+`θ`       | `\Gh`     | theta
+`λ`       | `\Gl`     | lambda
+`σ`       | `\Gs`     | sigma
+`∞`       | `\oo`     | infinity
+`°`       | `\^o`     | Degree
+`µ`       | `\Gm`     | micro
+`²`       | `\^2`     | square \*
+`×`       | `\.x`     | Multiplication
+`ϕ`       | `\O/`     | Phi
+`÷`       | `\:-`     | Division
+`>`       | `\.>`     | Cursor Right \*
+`<`       | `\.<`     | Cursor Left \*
+`∨`       | `\.v`     | Cursor Down \*
+`∧`       | `\.^`     | Cursor Up \*
+`⮢`       | `\<+`     | Shift Right \*
+`⮣`       | `\+>`     | Shift Left \*
+`ℏ`       | `\h-`     | h-bar \*
+`˟`       | `\^x`     | sup-x \*
+`x̂`      | `\x^`     | x-circ \*
+`ŷ`       | `\y^`     | y-circ \*
+`ȳ`       | `\y-`     | y-bar \*
+>\* non official HP trigraph sequence
 
 
 ## Links (Wikipedia)
