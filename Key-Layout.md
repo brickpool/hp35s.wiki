@@ -24,7 +24,7 @@ Operation               | Display Function
 Decimal point `.`       | `RADIX.`
 Decimal point `,`       | `RADIX,`
 Thousand separator `,`  | `1,000`
-Thousand separator `.`  | `1.000`
+No thousand separator   | `1000`
 
 
 ## Translations
@@ -92,7 +92,7 @@ Operation       | Win-Keyboard (DE-Layout)
 `MODE`          | `d`
 `DEG`           | `d` `1`
 `RAD`           | `d` `2`
-`GRD`           | `d` `3`
+`GRD` `GRAD`    | `d` `3`
 `ALG`           | `d` `4`
 `RPN`           | `d` `5`
 `RCL`           | `ö`
@@ -106,8 +106,8 @@ Operation       | Win-Keyboard (DE-Layout)
 `SIN`           | `h`
 `COS`           | `i`
 `TAN`           | `j`
-`√x`, `SQRT`    | `k`
-`y˟`, `y^x`     | `l`
+`√x` `SQRT`     | `k`
+`y˟` `^`        | `l`
 `1/x`           | `m`
 `ENTER`         | `Enter`
 `+/-`           | `n`
@@ -160,35 +160,35 @@ Operation         | Win-Keyboard (DE-Layout)
 `π`               | `I`
 `INTG`            | `J`
 `SGN`             | `Shift` `j` `1`
-`INT÷`, `IDIV`    | `Shift` `j` `2`
-`Rmdr`, `RMDR`    | `Shift` `j` `3`
+`INT÷` `IDIV`     | `Shift` `j` `2`
+`Rmdr` `RMDR`     | `Shift` `j` `3`
 `INTG`            | `Shift` `j` `4`
 `FP`              | `Shift` `j` `5`
 `IP`              | `Shift` `j` `6`
-`x√y`, `XROOT`    | `K`
+`x√y` `XROOT`     | `K`
 `LOG`             | `L`
-`10˟`, `ALOG`     | `M`
+`10˟` `ALOG`      | `M`
 `=`               | `N`
 `←ENG`            | `O`
 `ENG→`            | `P`
 `UNDO`            | `Shift` `BackSpace`
-`ʃ`, `ʃFN d`      | `Q`
+`ʃ` `ʃFN d`       | `Q`
 `→°F`             | `R`
 `HMS→`            | `S`
 `→RAD`            | `T`
 `%CHG`            | `NumLock` `Shift` `/`
-`→lb`, `→LB`      | `U`
+`→lb` `→LB`       | `U`
 `→MILE`           | `V`
-`→in`, `→IN`      | `W`
+`→in` `→IN`       | `W`
 `nCr`             | `NumLock` `Shift` `*`
 `LOGIC`           | `Shift` `x`
-`1AND`, `AND`     | `Shift` `x` `1`
-`2XOR`, `XOR`     | `Shift` `x` `2`
-`3OR`, `OR`       | `Shift` `x` `3`
-`4NOT`, `NOT`     | `Shift` `x` `4`
-`5NAND`, `NAND`   | `Shift` `x` `5`
-`6NOR`, `NOR`     | `Shift` `x` `6`
-`→gal`, `→GAL`    | `Y`
+`1AND` `AND`      | `Shift` `x` `1`
+`2XOR` `XOR`      | `Shift` `x` `2`
+`3OR` `OR`        | `Shift` `x` `3`
+`4NOT` `NOT`      | `Shift` `x` `4`
+`5NAND` `NAND`    | `Shift` `x` `5`
+`6NOR` `NOR`      | `Shift` `x` `6`
+`→gal` `→GAL`     | `Y`
 `SEED`            | `Z`
 `L.R.`            | `NumLock` `Shift` `-`
 `x̂`              | `NumLock` `Shift` `-` `1`
@@ -196,7 +196,7 @@ Operation         | Win-Keyboard (DE-Layout)
 `r`               | `NumLock` `Shift` `-` `3`
 `m`               | `NumLock` `Shift` `-` `4`
 `b`               | `NumLock` `Shift` `-` `5`
-`,`               | `NumLock` `Shift` `,`
+`,`               | `;`
 `/c`              | `:`
 `∑-`              | `Shift` `F2`
 `x̄,ȳ`            | `NumLock` `Shift` `+`
@@ -247,16 +247,16 @@ Operation         | Win-Keyboard
 `FS? 10`          | `Shift` `↑` `3` `.` `0`
 `FS? 11`          | `Shift` `↑` `3` `.` `1`
 `DISPLAY`         | `Shift` `←`
-`1FIX`, `FIX`     | `Shift` `←` `1`
-`2SCI`, `SCI`     | `Shift` `←` `2`
-`3ENG`, `ENG`     | `Shift` `←` `3`
-`4ALL`, `ALL`     | `Shift` `←` `4`
-`5.`, `RADIX.`    | `Shift` `←` `5`
-`6,`, `RADIX,`    | `Shift` `←` `6`
-`71,000`, `1,000` | `Shift` `←` `7`
-`81000`, `1.000`  | `Shift` `←` `8`
-`9x𝒾y`, `x𝒾y`     | `Shift` `←` `9`
-`10rθa`, `rθa`    | `Shift` `←` `←` `Enter`
+`1FIX` `FIX`      | `Shift` `←` `1`
+`2SCI` `SCI`      | `Shift` `←` `2`
+`3ENG` `ENG`      | `Shift` `←` `3`
+`4ALL` `ALL`      | `Shift` `←` `4`
+`5.` `RADIX.`     | `Shift` `←` `5`
+`6,` `RADIX,`     | `Shift` `←` `6`
+`71,000` `1,000`  | `Shift` `←` `7`
+`81000` `1000`    | `Shift` `←` `8`
+`9x𝒾y` `x𝒾y`      | `Shift` `←` `9`
+`10rθa` `rθa`     | `Shift` `←` `←` `Enter`
 `CONST`           | `Shift` `→`
 `MEM`             | `Shift` `↓`
 `1VAR`            | `Shift` `↓` `1`
@@ -284,26 +284,26 @@ Operation         | Win-Keyboard (DE-Layout)
 `ASIN`            | `Ctrl` `h`
 `ACOS`            | `Ctrl` `i`
 `ATAN`            | `Ctrl` `j`
-`x²`, `SQ`        | `Ctrl` `k`
+`x²` `SQ`         | `Ctrl` `k`
 `LASTx`           | `Ctrl` `Enter`
 `ABS`             | `Ctrl` `n`
 `RND`             | `Ctrl` `o`
 `[]`              | `Ctrl` `p`
 `CLEAR`           | `Ctrl` `BackSpace`
-`1X`, `CLx`       | `Ctrl` `BackSpace` `1`
-`2VARS`, `CLVARS` | `Ctrl` `BackSpace` `2`
+`1X` `CLx`        | `Ctrl` `BackSpace` `1`
+`2VARS` `CLVARS`  | `Ctrl` `BackSpace` `2`
 `3ALL`            | `Ctrl` `BackSpace` `3`
-`4∑`, `CL∑`       | `Ctrl` `BackSpace` `4`
-`5STK`, `CLSTK`   | `Ctrl` `BackSpace` `5`
+`4∑` `CL∑`        | `Ctrl` `BackSpace` `4`
+`5STK` `CLSTK`    | `Ctrl` `BackSpace` `5`
 `6CLVARx`         | `Ctrl` `BackSpace` `6`
 `SOLVE`           | `Ctrl` `q`
 `→°C`             | `Ctrl` `r`
 `→HMS`            | `Ctrl` `s`
 `→DEG`            | `Ctrl` `t`
 `%`               | `NumLock` `Ctrl` `/`
-`→kg`, `→KG`      | `Ctrl` `u`
+`→kg` `→KG`       | `Ctrl` `u`
 `→KM`             | `Ctrl` `v`
-`→cm`, `→CM`      | `Ctrl` `w`
+`→cm` `→CM`       | `Ctrl` `w`
 `nPr`             | `NumLock` `Ctrl` `*`
 `BASE`            | `Ctrl` `x`
 `DEC`             | `Ctrl` `x` `1`
@@ -314,7 +314,7 @@ Operation         | Win-Keyboard (DE-Layout)
 `h`               | `Ctrl` `x` `6`
 `o`               | `Ctrl` `x` `7`
 `b`               | `Ctrl` `x` `8`
-`→l`, `→L`        | `Ctrl` `y`
+`→l` `→L`         | `Ctrl` `y`
 `RAND`            | `Ctrl` `z`
 `SUMS`            | `NumLock` `Ctrl` `-`
 `n`               | `NumLock` `Ctrl` `-` `1`
@@ -440,7 +440,8 @@ Display   | Trigraph  | Description
 `∧`       | `\.^`     | Cursor Up \*
 `⮢`       | `\<+`     | Shift Right \*
 `⮣`       | `\+>`     | Shift Left \*
-`ℏ`       | `\h-`     | h-bar \*
+`h̄`      | `\h-`     | h-bar \*
+`𝒾`       | `\Mi`     | Mathematical i \*
 `˟`       | `\^x`     | sup-x \*
 `x̂`      | `\x^`     | x-circ \*
 `ŷ`       | `\y^`     | y-circ \*
