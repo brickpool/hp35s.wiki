@@ -4,115 +4,318 @@ Opcodes used by the Emulation software.
 
 ## Instruction `01`
 
+### Single Instructions
+
+```
+01 00 op
+
+01: instruction
+00: zero byte
+op: operation
+```
+
 Instruction | Opcode (hex)
------------ | -----------
-`+/-`       | 2f
-`+`         | 32
-`-`         | 33
-`*`         | 34
-`/`         | 35
-`1/x`       | 3b
-`10^x`      | 37
-`%`         | 41
-`%CHG`      | 55
-`pi`        | 2d
-`Z+`        | 5b
-`Z-`        | 5c
-`Zx`        | 28
-`Zx^2`      | 2a
-`Zxy`       | 2c
-`Zy`        | 29
-`Zy^2`      | 2b
-`zx`        | 25
-`zy`        | 26
-`ALG`       | 04
-`ALL`       | 13
-`AND`       | a6
-`b`         | 1f
-`BIN`       | 08
-`/c`        | 31
-`CLZ`       | 19
-`CLx`       | 17
-`CLVARS`    | 18
-`CLSTK`     | 19
-`nCr`       | 58
-`DEC`       | 05
-`DEG`       | 09
-`<-ENG`     | 94
-`ENG->`     | 93
-`ENG`       | 12
-`ENTER`     | 01
-`e^x`       | 36
-`FP`        | 53
-`GRAD`      | 0b
-`HEX`       | 06
-`->HMS`     | 60
-`HMS->`     | 5f
-`->IN`      | 68
-`INT/`      | 50
-`INTG`      | 52
-`IP`        | 54
-`->KG`      | 63
-`->KM`      | 5e
-`->L`       | 69
-`LASTx`     | 97
-`->LB`      | 64
-`LN`        | 38
-`LOG`       | 39
-`m`         | 1e
-`->MILE`    | 5d
-`n`         | 27
-`NAND`      | ab
-`NOR`       | aa
-`NOT`       | a9
-`OCT`       | 07
-`OR`        | a8
-`nPr`       | 59
-`PSE`       | 78
-`rta`       | 15
-`RAD`       | 0a
-`->RAD`     | 62
-`RADIX,`    | 0d
-`RADIX.`    | 0c
-`1,000`     | 0e
-`1000`      | 0f
-`RANDOM`    | 2e
-`RMDR`      | 51
-`RND`       | 42
-`RPN`       | 03
-`RTN`       | 77
-`Rv`        | 95
-`R^`        | 96
-`SEED`      | 30
-`SGN`       | 4f
-`STOP`      | 79
-`sx`        | 
-`sy`        | 
-`x^2`       | 
-`sqrt`      | 
-`xroot`     | 
-`\x-`       | 02
-`\x^`       | 
-`!`         | 
-`\x-w`      | 
-`x<>y`      | 
-`x!=y?`     | 
-`x<=y?`     | 
-`x<y?`      | 
-`x>y?`      | 
-`x>=y?`     | 
-`x=y?`      | 
-`x!=0?`     | 
-`x<=0?`     | 
-`x<0?`      | 
-`x>0?`      | 
-`x>=0?`     | 
-`x=0?`      | 
-`XOR`       | 
-`xiy`       | 
-`x+yi`      | 
-`\y-`       | 
-`\y^`       | 
-`y^x`       | 
-`LBL`       | 7b
-`INPUT`     | 7c
+----------- | ------------
+`+/-`       | `01 00 2f`
+`+`         | `01 00 32`
+`-`         | `01 00 33`
+`*`         | `01 00 34`
+`/`         | `01 00 35`
+`1/x`       | `01 00 3b`
+`10^x`      | `01 00 37`
+`%`         | `01 00 41`
+`%CHG`      | `01 00 55`
+`pi`        | `01 00 2d`
+`Z+`        | `01 00 5b`
+`Z-`        | `01 00 5c`
+`Zx`        | `01 00 28`
+`Zx^2`      | `01 00 2a`
+`Zxy`       | `01 00 2c`
+`Zy`        | `01 00 29`
+`Zy^2`      | `01 00 2b`
+`zx`        | `01 00 25`
+`zy`        | `01 00 26`
+`ALG`       | `01 00 04`
+`ALL`       | `01 00 13`
+`AND`       | `01 00 a6`
+`b`         | `01 00 1f`
+`BIN`       | `01 00 08`
+`/c`        | `01 00 31`
+`CLZ`       | `01 00 19`
+`CLx`       | `01 00 17`
+`CLVARS`    | `01 00 18`
+`CLSTK`     | `01 00 19`
+`nCr`       | `01 00 58`
+`DEC`       | `01 00 05`
+`DEG`       | `01 00 09`
+`<-ENG`     | `01 00 94
+`ENG->`     | `01 00 93`
+`ENG`       | `01 00 12`
+`ENTER`     | `01 00 01`
+`e^x`       | `01 00 36`
+`FP`        | `01 00 53`
+`GRAD`      | `01 00 0b`
+`HEX`       | `01 00 06`
+`->HMS`     | `01 00 60`
+`HMS->`     | `01 00 5f`
+`->IN`      | `01 00 68`
+`INT/`      | `01 00 50`
+`INTG`      | `01 00 52`
+`IP`        | `01 00 54`
+`->KG`      | `01 00 63`
+`->KM`      | `01 00 5e`
+`->L`       | `01 00 69`
+`LASTx`     | `01 00 97`
+`->LB`      | `01 00 64`
+`LN`        | `01 00 38`
+`LOG`       | `01 00 39`
+`m`         | `01 00 1e`
+`->MILE`    | `01 00 5d`
+`n`         | `01 00 27`
+`NAND`      | `01 00 ab`
+`NOR`       | `01 00 aa`
+`NOT`       | `01 00 a9`
+`OCT`       | `01 00 07`
+`OR`        | `01 00 a8`
+`nPr`       | `01 00 59`
+`PSE`       | `01 00 78`
+`rta`       | `01 00 15`
+`RAD`       | `01 00 0a`
+`->RAD`     | `01 00 62`
+`RADIX,`    | `01 00 0d`
+`RADIX.`    | `01 00 0c`
+`1,000`     | `01 00 0e`
+`1000`      | `01 00 0f`
+`RANDOM`    | `01 00 2e`
+`RMDR`      | `01 00 51`
+`RND`       | `01 00 42`
+`RPN`       | `01 00 03`
+`RTN`       | `01 00 77`
+`Rv`        | `01 00 95`
+`R^`        | `01 00 96`
+`SEED`      | `01 00 30`
+`SGN`       | `01 00 4f`
+`STOP`      | `01 00 79`
+`sx`        | `01 00 23`
+`sy`        | `01 00 24`
+`x^2`       | `01 00 3d`
+`sqrt`      | `01 00 3f`
+`xroot`     | `01 00 57`
+`\x-`       | `01 00 02`
+`\x^`       | `01 00 1b`
+`!`         | `01 00 3c`
+`\x-w`      | `01 00 22`
+`x<>y`      | `01 00 8f`
+`x!=y?`     | `01 00 6b`
+`x<=y?`     | `01 00 6c`
+`x<y?`      | `01 00 6d`
+`x>y?`      | `01 00 6e`
+`x>=y?`     | `01 00 6f`
+`x=y?`      | `01 00 70`
+`x!=0?`     | `01 00 71`
+`x<=0?`     | `01 00 72`
+`x<0?`      | `01 00 73`
+`x>0?`      | `01 00 74`
+`x>=0?`     | `01 00 75`
+`x=0?`      | `01 00 76`
+`XOR`       | `01 00 a7`
+`xiy`       | `01 00 14`
+`x+yi`      | `01 00 16`
+`\y-`       | `01 00 21`
+`\y^`       | `01 00 1c`
+`y^x`       | `01 00 56`
+
+
+### Instructions with number argument
+
+```
+01 no oc
+
+01: instruction
+no: number 00..0Bh
+op: operation
+```
+
+Instruction | Opcode (hex)
+----------- | ------------
+`CF`        | `01 no 91`
+`ENG`       | `01 no 12`
+`FIX`       | `01 no 10`
+`FS?`       | `01 no 92`
+`SCI`       | `01 no 11`
+`SF`        | `01 no 90`
+
+### Instructions with an variable
+
+```
+01 no oc
+
+01: instruction
+va: variable 00..1Ah, 1Bh, 1Ch = A..Z, (I), (J)
+op: operation
+```
+
+Instruction | Opcode (hex)
+----------- | -------------
+`LBL`       | `01 va 7b` \*
+`INPUT`     | `01 va 7c` \*
+`$FN_d`     | `01 va 83`
+`DSE`       | `01 va 81`
+`FN=`       | `01 va 7f`
+`ISG`       | `01 va 80`
+`RCL`       | `01 va 89`
+`RCL+`      | `01 va 8a`
+`RCL-`      | `01 va 8b`
+`RCL*`      | `01 va 8c`
+`RCL/`      | `01 va 8d`
+`SOLVE`     | `01 va 82`
+`STO`       | `01 va 84`
+`STO+`      | `01 va 85`
+`STO-`      | `01 va 86`
+`STO*`      | `01 va 87`
+`STO/`      | `01 va 88`
+`VIEW`      | `01 va 7a`
+`x<>`       | `01 va 8e`
+>\* Valid range for `va` is only from `00` to `1Ah`
+
+
+## Jump Commands
+
+Instruction | Opcode (hex)
+----------- | ------------
+`GTO`       | `90 lo hi`
+`XEQ`       | `91 lo hi`
+
+### Command `GTO`
+
+The jump command `GTO` has the opcode `90` in the first byte. The two following bytes (little endian) contain the absolute jump address starting at `0001d` for `A001`.
+
+Example
+Instruction | Opcode (hex)
+----------- | ------------
+`GTO A010`  | `90 0A 00`
+`GTO F001`  | `90 A9 13`
+
+
+### Command `XEQ`
+
+The jump command `XEQ` has the opcode `91` in the first byte. The two following bytes contain the absolute jump address.
+
+```
+91 lo hi
+
+91: instruction
+lo: low byte
+hi: high byte
+```
+
+Example
+Instruction | Opcode (hex)
+----------- | ------------
+`XEQ A001`  | `91 01 00`
+`XEQ B003`  | `91 ed 03`
+
+
+## Access to the Data Segment
+
+### Constants
+
+The 41 constants are stored in a separate Data segment.
+
+```
+80 co 00
+
+80: instruction
+co: constant 00..28h
+00: always 00
+```
+
+Instruction | Opcode (hex) | Description
+----------- | ------------ | -----------------------------------
+`c`         | `80 00 00`   | Speed of light in vacuum
+`g`         | `80 01 00`   | Standard acceleration of gravity
+`G`         | `80 02 00`   | Newtonian constant of gravitation
+`Vm`        | `80 03 00`   | Molar volume of ideal gas
+`NA`        | `80 04 00`   | Avogadro constant
+`R\oo`      | `80 05 00`   | Rydberg constant
+`eV`        | `80 06 00`   | Elementary charge
+`me`        | `80 07 00`   | Electron mass
+`mP`        | `80 08 00`   | Proton mass
+`mn`        | `80 09 00`   | Neutron mass
+`m\Gm`      | `80 0a 00`   | Muon mass
+`k`         | `80 0b 00`   | Boltzmann constant
+`h`         | `80 0c 00`   | Planck constant
+`\h-`       | `80 0d 00`   | Planck constant over 2 pi
+`\O/0`      | `80 0e 00`   | Magnetic flux quantum
+`a0`        | `80 0f 00`   | Bohr radius
+`\Ge0`      | `80 10 00`   | Electric constant
+`R`         | `80 11 00`   | Molar gas constant
+`F`         | `80 12 00`   | Faraday constant
+`u`         | `80 13 00`   | Atomic mass constant
+`\Gm0`      | `80 14 00`   | Magnetic constant
+`\GmB`      | `80 15 00`   | Bohr magneton
+`\GmN`      | `80 16 00`   | Nuclear magneton
+`\GmP`      | `80 17 00`   | Proton magnetic moment
+`\Gme`      | `80 18 00`   | Electron magnetic moment
+`un`        | `80 19 00`   | Neutron magnetic moment
+`\Gm\Gm`    | `80 1a 00`   | Muon magnetic moment
+`re`        | `80 1b 00`   | Classical electron radius
+`Z0`        | `80 1c 00`   | Characteristic impendence of vacuum
+`\Glc`      | `80 1d 00`   | Compton wavelength
+`\Glcn`     | `80 1e 00`   | Neutron Compton wavelength
+`\Glcp`     | `80 1f 00`   | Proton Compton wavelength
+`\Ga`       | `80 20 00`   | Fine structure constant
+`\Gs`       | `80 21 00`   | Stefan–Boltzmann constant
+`t`         | `80 22 00`   | Celsius temperature
+`atm`       | `80 23 00`   | Standard atmosphere
+`\GgP`      | `80 24 00`   | Proton gyromagnetic ratio
+`C1`        | `80 25 00`   | First radiation constant
+`C2`        | `80 26 00`   | Second radiation constant
+`G0`        | `80 27 00`   | Conductance quantum
+`e`         | `80 28 00`   | Natural constant
+
+### Equation
+
+The first valid entry has the offset `0776h`.
+
+```
+81 lo hi
+
+81: instruction
+lo: low offset
+hi: high offset
+```
+
+Instruction | Opcode (hex)
+----------- | ------------
+`EQN`       | `81 lo hi`
+
+### Expressions
+
+The first valid entry has the offset `0776h`.
+
+```
+83 lo hi
+
+83: instruction
+lo: low offset
+hi: high offset
+```
+
+Instruction | Opcode (hex)
+----------- | -------------
+_expr_      | `83 lo hi` \*
+`INV`       | `83 lo hi`
+`ALOG`      | `83 lo hi`
+`EXP`       | `83 lo hi`
+`IDIV`      | `83 lo hi`
+`INV`       | `83 lo hi`
+`REGT`      | `83 lo hi`
+`REGX`      | `83 lo hi`
+`REGY`      | `83 lo hi`
+`REGZ`      | `83 lo hi`
+`SQ`        | `83 lo hi`
+`SQRT`      | `83 lo hi`
+`XROOT`     | `83 lo hi`
+
+>\*These include constants and numbers in mode ALG

@@ -12,6 +12,7 @@
 - The program commands are stored in descending order
 - Used Memory: `shift` `MEM` / ChkSum `shift` `MEM` `ctrl` `SHOW`
 - The Checksum algorithm is a variant of CRC-16-CCITT.
+- The Pointer has a size of 16bit
 
 ### Hardware
 - The pictures inside shows the processor and a memory chip (epoxy 'blobs')
@@ -20,7 +21,7 @@
 - The microcontroller based on a 6502 core with masked ROM
 - The chip which is used is a SPLB31A (SunPlus) or GPLB31A (GeneralPlus)
 
-## Header
+## File Header
 
 Offset | Data Type | Size | Name     | Content
 ------ | --------- | ---- | -------- | -----------------------------------------------------------
@@ -34,33 +35,61 @@ Offset | Data Type | Size | Name     | Content
 
 ## Display
 
-Offset | Data Type | Size  | Name     | Content
------- | --------- | ----- | -------- | -------
-1272   | Byte      | 1     | bStartId | Start: 47h
-1273   | unknown   | 1920  | -        | binary
-3193   | Byte      | 1     | bEndId   | End: 47h
+Offset | Data Type | Size | Name     | Content
+------ | --------- | ---- | -------- | ----------
+1272   | Byte      | 1    | bStartId | Start: 47h
+1273   | unknown   | 1920 | -        | binary
+3193   | Byte      | 1    | bEndId   | End: 47h
 
-## Index
+## Program Index
 
 Offset | Data Type | Size | Name      | Content
------- | --------- | ---- | --------- | -------------------------------------------
-3194   | unknown   | 255  | -         | binary
+------ | --------- | ---- | --------- | ---------------------------------------------
+3194   | unknown   | 253  | -         | binary
+3447   | Pointer   | 2    | pPrgCnt   | Program counter
 3449   | Byte      | 1    | bLbl01    | FF=not used, 01=A, 02=B, ...
-3450   | Word      | 2    | wPrgOfs01 | 0000=not used, Data Offset started at 17592
+3450   | Pointer   | 2    | pPrgOfs01 | Program Pointer or 0
 3452   | Byte      | 1    | bLbl02    | FF=not used, 01=A, 02=B, ...
-3453   | Word      | 2    | wPrgOfs02 | 0000=not used, Data Offset started at 17592
+3453   | Pointer   | 2    | pPrgOfs02 | Program Pointer or 0
 ...    | ...       | ...  | ...       |
 3605   | Byte      | 1    | bLbl26    | FF=not used, 01=A, 02=B, ...
-3606   | Word      | 2    | wPrgOfs26 | 0000=not used, Data Offset started at 17592
+3606   | Pointer   | 2    | pPrgOfs26 | Program Pointer or 0
+3608   | unknown   | 150  | -         | binary
+3758   | ByteArray | 3    | rgbInstr  | Last or current program instruction
 
-## Data
+## Code and Data Segment
 
-Offset | Data Type | Size   | Name      | Content
------- | --------- | ------ | --------- | ------------------------------------------------------------
-17592  | Word      | 2      | wStartId  | 003Ah
-17594  | unknown   | 2572   | -         | binary
-20166  | ByteArray | 30192  | rgbMemory | Memory for variables and program
-50358  | Word      | 2      | wEndId    | 3A00h
+The data segment starts at `17592d`. The pointer to the first data entry is `0774h`.
+
+The first program statement in the code segment begins at the end of the memory. The pointer to the first code instruction is `7FFBh`.
+
+Offset | Data Type | Size   | Name       | Content
+------ | --------- | ------ | ---------- | ------------------------------------
+17592  | Word      | 2      | wStartId   | 003Ah
+17594  | unknown   | 1906   | -          | binary
+19500  | ByteArray | 30858  | rgbSegment | Memory for the data and code segment
+50358  | Word      | 2      | wEndId     | 3A00h
+
+## Equation/Expression Structure
+
+The data segment starts at the offset `19500d` with the first **Item**. Each **Item** has a length of 35 Bytes. There is at least one **Start Item** followed by 0 to _n_ **Extension Items**. The following two sections describe the structure.
+
+### Startup Item
+Offset | Data Type | Size   | Name          | Content
+------ | --------- | ------ | ------------- | ---------------------------------------
+0      | Word      | 2      | wItemLen      | Total length of the Equation/Expression
+2      | ByteArray | 28     | rgbItemData   | Equation/Expression (ASCII character)
+30     | Byte      | 1      | byUsedLen     | Number of used bytes for this item
+31     | Word      | 2      | wStartOffset  | Start offset address (always 3)
+33     | Word      | 2      | pNextAddr     | Pointer to the next entry or 0
+
+### Extension Item
+Offset | Data Type | Size   | Name          | Content
+------ | --------- | ------ | ------------- | -------------------------------------
+0      | ByteArray | 30     | rgbItemData   | Equation/Expression (ASCII character)
+30     | Byte      | 1      | byUsedLen     | Number of used bytes for this item
+31     | Word      | 2      | pPrevAddr     | Pointer to the previous entry
+33     | Word      | 2      | pNextAddr     | Pointer to the next entry or 0
 
 ## Links
 - [HP33S Checksum](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv016.cgi?read=93972)
