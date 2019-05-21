@@ -191,6 +191,7 @@ Instruction | Opcode (hex)
 The jump command `GTO` has the opcode `90` in the first byte. The two following bytes (little endian) contain the absolute jump address starting at `0001d` for `A001`.
 
 Example
+
 Instruction | Opcode (hex)
 ----------- | ------------
 `GTO A010`  | `90 0A 00`
@@ -210,6 +211,7 @@ hi: high byte
 ```
 
 Example
+
 Instruction | Opcode (hex)
 ----------- | ------------
 `XEQ A001`  | `91 01 00`
@@ -234,13 +236,13 @@ Instruction | Opcode (hex) | Description
 ----------- | ------------ | -----------------------------------
 `c`         | `80 00 00`   | Speed of light in vacuum
 `g`         | `80 01 00`   | Standard acceleration of gravity
-`G`         | `80 02 00`   | Newtonian constant of gravitation
+`G`         | `80 02 00`   | Gravitation constant
 `Vm`        | `80 03 00`   | Molar volume of ideal gas
 `NA`        | `80 04 00`   | Avogadro constant
 `R\oo`      | `80 05 00`   | Rydberg constant
 `eV`        | `80 06 00`   | Elementary charge
 `me`        | `80 07 00`   | Electron mass
-`mP`        | `80 08 00`   | Proton mass
+`mp`        | `80 08 00`   | Proton mass
 `mn`        | `80 09 00`   | Neutron mass
 `m\Gm`      | `80 0a 00`   | Muon mass
 `k`         | `80 0b 00`   | Boltzmann constant
@@ -255,9 +257,9 @@ Instruction | Opcode (hex) | Description
 `\Gm0`      | `80 14 00`   | Magnetic constant
 `\GmB`      | `80 15 00`   | Bohr magneton
 `\GmN`      | `80 16 00`   | Nuclear magneton
-`\GmP`      | `80 17 00`   | Proton magnetic moment
+`\Gmp`      | `80 17 00`   | Proton magnetic moment
 `\Gme`      | `80 18 00`   | Electron magnetic moment
-`un`        | `80 19 00`   | Neutron magnetic moment
+`\Gmn`      | `80 19 00`   | Neutron magnetic moment
 `\Gm\Gm`    | `80 1a 00`   | Muon magnetic moment
 `re`        | `80 1b 00`   | Classical electron radius
 `Z0`        | `80 1c 00`   | Characteristic impendence of vacuum
@@ -268,7 +270,7 @@ Instruction | Opcode (hex) | Description
 `\Gs`       | `80 21 00`   | Stefan–Boltzmann constant
 `t`         | `80 22 00`   | Celsius temperature
 `atm`       | `80 23 00`   | Standard atmosphere
-`\GgP`      | `80 24 00`   | Proton gyromagnetic ratio
+`\Ggp`      | `80 24 00`   | Proton gyromagnetic ratio
 `C1`        | `80 25 00`   | First radiation constant
 `C2`        | `80 26 00`   | Second radiation constant
 `G0`        | `80 27 00`   | Conductance quantum
@@ -317,5 +319,4 @@ _expr_      | `83 lo hi` \*
 `SQ`        | `83 lo hi`
 `SQRT`      | `83 lo hi`
 `XROOT`     | `83 lo hi`
-
 >\*These include constants and numbers in mode ALG
