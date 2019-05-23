@@ -1,62 +1,455 @@
 # Character Set
 
 ## Table
-|  (hex)  |      _0     |        _1       |       _2       |       _3       |      _4      |       _5       |     _6     |       _7      |      _8      |       _9       |        _A       |      _B      |       _C       |       _D       |       _E       |        _F        |
-|:-------:|:-----------:|:---------------:|:--------------:|:--------------:|:------------:|:--------------:|:----------:|:-------------:|:------------:|:--------------:|:---------------:|:------------:|:--------------:|:--------------:|:--------------:|:----------------:|
-|  0_  0  |   NUL 0000  |    b 1D47 \^b   |   c 1D9C \^c   |   e 1D49 \^e   |  g 1D4D \^g  |   h 02B0 \^h   | m 1D50 \^m |   n 207F \^n  |  p 1D56 \^p  |   r 02B3 \^r   |    t 1D57 \^t   |  v 1D5B \^v  |   w 02B7 \^w   |   x 02E3 \^x   |   y 02B8 \^y   |        ^_A       |
-|  1_  16 | ^copf 1D554 |   ^Fopf 1D53D   |   ^Gopf 1D53E  |   k 1D4F \^k   |  ^Ropf 211D  |   o 1D52 \^o   | d 1D48 \^d |   ^hbar 210F  |  ^topf 1D565 | alpha 03B1 \Ga | lambda 03BB \Gl | Phi 03A6 \O/ | gamma 03B3 \Gg |     ^Sigma     | infin 221E \oo | epsilon 03B5 \Ge |
-|  2_  32 |   SP 0020   |      ! 0021     |     " 0022     | Theta 0398 \GH |    e 0065    |     % 0025     | - 207B \^- |     ' 0027    |    ( 0028    |     ) 0029     |      * 002A     |    + 002B    |     , 002C     |     - 002D     |     . 002E     |      / 002F      |
-|  3_  48 |    0 0030   |      1 0031     |     2 0032     |     3 0033     |    4 0034    |     5 0035     |   6 0036   |     7 0037    |    8 0038    |     9 0039     |      : 003A     | [#] 25A0 \[] |     < 003C     |     = 003D     |     > 003E     |      ? 003F      |
-|  4_  64 |    ; 0040   |      A 0041     |     B 0042     |     C 0043     |    D 0044    |     E 0045     |   F 0046   |     G 0047    |    H 0048    |     I 0049     |      J 004A     |    K 004B    |     L 004C     |     M 004D     |     N 004E     |      O 004F      |
-|  5_  80 |    P 0050   |      Q 0051     |     R 0052     |     S 0053     |    T 0054    |     U 0055     |   V 0056   |     W 0057    |    X 0058    |     Y 0059     |      Z 005A     |    [ 005B    |        b       |     ] 005D     |     ^ 005E     |      _ 005F      |
-|  6_  96 |    o 006F   |      a 0061     |     b 0062     |     c 0063     |    d 0064    |     e 0065     |   f 0066   |     g 0067    |    h 0068    |     i 0069     |      j 006A     |    k 006B    |     l 006C     |     m 006D     |     n 006E     |      o 006F      |
-| 7_  112 |    p 0070   |      q 0071     |     r 0072     |     s 0073     |    t 0074    |     u 0075     |   v 0076   |     w 0077    |    x 0078    |     y 0079     |      z 007A     |    _b  \_b   |  larr 2190 \<- |     s 0073     |      ^._.      |         ?        |
-| 8_  128 |    n 006E   | divide 0081 \:- | times 00D7 \.x | radic 221A \v/ | int 222B \.S | Sigma 03A3 \GS | rtrif 25B8 |  pi 03C0 \pi  | [#] 25A0 \[] |   le 2264 \<=  |   ge 2265 \>=   |  ne 2260 \=/ |     _y  \_y    |  rarr 2192 \-> |   x 2093 \_x   |    µ 03BC \Gm    |
-| 9_  144 |   10 23E8   |       ^^2       |      ^^-1      |       ^^x      |      ^^o     |     " 0022     |   d 0064   | tdot 20DB \.. |  drcorn 231F |       b/c      |       d/c       |      ^^X     |     S FF33     | sigma 03C3 \Gs | theta 03B8 \Gh |        ^x-       |
-| A_  160 |     ^y-     |       ^=/       |       ^<=      |       ^<       |      ^>      |       ^>=      |      ~     |       ^a      |  = 207C \^=  |       __x      |  Delta 0394 \GD |    r 0072    |       d/d      |       .(       | sigma 03C3 \Gs |      x-  \x-     |
-| B_  176 | y- 0233 \y- |      x̂  \x^     | ycirc 0177 \y^ |     m 006D     |     ^^3      |       ._.      |     25E2   |   0 2070 \^0  |  1 00B9 \^1  |   2 00B2 \^2   |    3 00B3 \^3   |  4 2074 \^4  |   5 2075 \^5   |   6 2076 \^6   |   7 2077 \^7   |    8 2078 \^8    |
-| C_  192 |  9 2079 \^9 |     _w  \_w     |     c 0063     |     a 0061     |  A 1D2C \^A  |   B 1D2E \^B   |   C  \^C   |   D 1D30 \^D  |  E 1D31 \^E  |     F  \^F     |    G 1D33 \^G   |  H 1D34 \^H  |   I 1D35 \^I   |   J 1D36 \^J   |   K 1D37 \^K   |    L 1D38 \^L    |
-| D_  208 |  M 1D39 \^M |    N 1D3A \^N   |   O 1D3C \^O   |        Z       | eta 03B7 \Gn |        T       |      P     |   m 1D50 \^m  |  a 1D43 \^a  |     z 007A     |    p 209A \_p   |    * 002A    |  uarr 2191 \|^ |  darr 2192 \|v |     ' 2019     |        ).        |
-| E_  224 |    ' 201A   |       \Y_       |     .  \^.     |   u 1D58 \^u   |    ( 276A    |     ) 2769     |     ^^b    |      ^_E      |      ^x^     |       ^y^      |        ^?       |    h 1D4BD   |   i 1D4BE \Mi  |   P 1D3E \^P   |     Q  \^Q     |    R 1D3F \^R    |
-| F_  240 |    S  \^S   |    T 1D40 \^T   |   U 1D41 \^U   |   V 2C7D \^V   |  W 1D42 \^W  |     X  \^X     |   Y  \^Y   |     Z  \^Z    |  + 207A \^+  |   i 2071 \^i   |   ^theta 1DB1   |  o 1D52 \^o  |     d 1D4B9    |     , FF0C     |     . FF0E     |    |> 25B6 \|>   |
+<table>
+  <tr>
+    <th>(hex)</th>
+    <th>_0</th>
+    <th>_1</th>
+    <th>_2</th>
+    <th>_3</th>
+    <th>_4</th>
+    <th>_5</th>
+    <th>_6</th>
+    <th>_7</th>
+    <th>_8</th>
+    <th>_9</th>
+    <th>_A</th>
+    <th>_B</th>
+    <th>_C</th>
+    <th>_D</th>
+    <th>_E</th>
+    <th>_F</th>
+  </tr>
+  <tr>
+    <td><b>0_<br><br>0</b></td>
+    <td><i>NUL</i><br>0000<br>&nbsp;</td>
+    <td><sup>b</sup><br>1D47<br><i>\^b</i></td>
+    <td><sup>c</sup><br>1D9C<br><i>\^c</i></td>
+    <td><sup>e</sup><br>1D49<br><i>\^e</i></td>
+    <td><sup>g</sup><br>1D4D<br><i>\^g</i></td>
+    <td><sup>h</sup><br>02B0<br><i>\^h</i></td>
+    <td><sup>m</sup><br>1D50<br><i>\^m</i></td>
+    <td><sup>n</sup><br>207F<br><i>\^n</i></td>
+    <td><sup>p</sup><br>1D56<br><i>\^p</i></td>
+    <td><sup>r</sup><br>02B3<br><i>\^r</i></td>
+    <td><sup>t</sup><br>1D57<br><i>\^t</i></td>
+    <td><sup>v</sup><br>1D5B<br><i>\^v</i></td>
+    <td><sup>w</sup><br>02B7<br><i>\^w</i></td>
+    <td><sup>x</sup><br>02E3<br><i>\^x</i></td>
+    <td><sup>y</sup><br>02B8<br><i>\^y</i></td>
+    <td><span title="&lt;sup&gt;&lt;sub&gt;A&lt;/sub&gt;&lt;/sup&gt;">&nbsp;<sup><sub>A</sub></sup></span><br><br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>1_<br><br>16</b></td>
+    <td>&copf;<br>1D554<br>&nbsp;</td>
+    <td>&Fopf;<br>1D53D<br>&nbsp;</td>
+    <td>&Gopf;<br>1D53E<br>&nbsp;</td>
+    <td><sup>k</sup><br>1D4F<br><i>\^k</i></td>
+    <td>&Ropf;<br>211D<br>&nbsp;</td>
+    <td><sup>o</sup><br>1D52<br><i>\^o</i></td>
+    <td><sup>d</sup><br>1D48<br><i>\^d</i></td>
+    <td><sup>&hbar;</sup><br>210F<br>&nbsp;</td>
+    <td>&topf;<br>1D565<br>&nbsp;</td>
+    <td>&alpha;<br>03B1<br><i>\Ga</i></td>
+    <td>&lambda;<br>03BB<br><i>\Gl</i></td>
+    <td>&Phi;<br>03A6<br><i>\O/</i></td>
+    <td>&gamma;<br>03B3<br><i>\Gg</i></td>
+    <td><span title="&lt;sup&gt;Sigma&lt;/sup&gt;"><sup>&Sigma;</sup></span><br><br>&nbsp;</td>
+    <td>&infin;<br>221E<br><i>\oo</i></td>
+    <td>&epsilon;<br>03B5<br><i>\Ge</i></td>
+  </tr>
+  <tr>
+    <td><b>2_<br><br>32</b></td>
+    <td><i>SP</i><br>0020<br>&nbsp;</td>
+    <td>!<br>0021<br>&nbsp;</td>
+    <td>"<br>0022<br>&nbsp;</td>
+    <td>&Theta;<br>0398<br><i>\GH</i></td>
+    <td>e<br>0065<br>&nbsp;</td>
+    <td>%<br>0025<br>&nbsp;</td>
+    <td>&#x207B;<br>207B<br><i>\^-</i><br></td>
+    <td>'<br>0027<br>&nbsp;</td>
+    <td>(<br>0028<br>&nbsp;</td>
+    <td>)<br>0029<br>&nbsp;</td>
+    <td>*<br>002A<br>&nbsp;</td>
+    <td>+<br>002B<br>&nbsp;</td>
+    <td>,<br>002C<br>&nbsp;</td>
+    <td>-<br>002D<br>&nbsp;</td>
+    <td>.<br>002E<br>&nbsp;</td>
+    <td>/<br>002F<br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>3_<br><br>48</b></td>
+    <td>0<br>0030<br>&nbsp;</td>
+    <td>1<br>0031<br>&nbsp;</td>
+    <td>2<br>0032<br>&nbsp;</td>
+    <td>3<br>0033<br>&nbsp;</td>
+    <td>4<br>0034<br>&nbsp;</td>
+    <td>5<br>0035<br>&nbsp;</td>
+    <td>6<br>0036<br>&nbsp;</td>
+    <td>7<br>0037<br>&nbsp;</td>
+    <td>8<br>0038<br>&nbsp;</td>
+    <td>9<br>0039<br>&nbsp;</td>
+    <td>:<br>003A<br>&nbsp;</td>
+    <td>&#x25A0;<br>25A0<br><i>\[]</i></td>
+    <td>&lt;<br>003C<br>&nbsp;</td>
+    <td>=<br>003D<br>&nbsp;</td>
+    <td>&gt;<br>003E<br>&nbsp;</td>
+    <td>?<br>003F<br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>4_<br><br>64</b></td>
+    <td>;<br>0040<br>&nbsp;</td>
+    <td>A<br>0041<br>&nbsp;</td>
+    <td>B<br>0042<br>&nbsp;</td>
+    <td>C<br>0043<br>&nbsp;</td>
+    <td>D<br>0044<br>&nbsp;</td>
+    <td>E<br>0045<br>&nbsp;</td>
+    <td>F<br>0046<br>&nbsp;</td>
+    <td>G<br>0047<br>&nbsp;</td>
+    <td>H<br>0048<br>&nbsp;</td>
+    <td>I<br>0049<br>&nbsp;</td>
+    <td>J<br>004A<br>&nbsp;</td>
+    <td>K<br>004B<br>&nbsp;</td>
+    <td>L<br>004C<br>&nbsp;</td>
+    <td>M<br>004D<br>&nbsp;</td>
+    <td>N<br>004E<br>&nbsp;</td>
+    <td>O<br>004F<br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>5_<br><br>80</b></td>
+    <td>P<br>0050<br>&nbsp;</td>
+    <td>Q<br>0051<br>&nbsp;</td>
+    <td>R<br>0052<br>&nbsp;</td>
+    <td>S<br>0053<br>&nbsp;</td>
+    <td>T<br>0054<br>&nbsp;</td>
+    <td>U<br>0055<br>&nbsp;</td>
+    <td>V<br>0056<br>&nbsp;</td>
+    <td>W<br>0057<br>&nbsp;</td>
+    <td>X<br>0058<br>&nbsp;</td>
+    <td>Y<br>0059<br>&nbsp;</td>
+    <td>Z<br>005A<br>&nbsp;</td>
+    <td>[<br>005B<br>&nbsp;</td>
+    <td>b<br><br>&nbsp;</td>
+    <td>]<br>005D<br>&nbsp;</td>
+    <td>^<br>005E<br>&nbsp;</td>
+    <td>_<br>005F<br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>6_<br><br>96</b></td>
+    <td>o<br>006F<br>&nbsp;</td>
+    <td>a<br>0061<br>&nbsp;</td>
+    <td>b<br>0062<br>&nbsp;</td>
+    <td>c<br>0063<br>&nbsp;</td>
+    <td>d<br>0064<br>&nbsp;</td>
+    <td>e<br>0065<br>&nbsp;</td>
+    <td>f<br>0066<br>&nbsp;</td>
+    <td>g<br>0067<br>&nbsp;</td>
+    <td>h<br>0068<br>&nbsp;</td>
+    <td>i<br>0069<br>&nbsp;</td>
+    <td>j<br>006A<br>&nbsp;</td>
+    <td>k<br>006B<br>&nbsp;</td>
+    <td>l<br>006C<br>&nbsp;</td>
+    <td>m<br>006D<br>&nbsp;</td>
+    <td>n<br>006E<br>&nbsp;</td>
+    <td>o<br>006F<br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>7_<br><br>112</b></td>
+    <td>p<br>0070<br>&nbsp;</td>
+    <td>q<br>0071<br>&nbsp;</td>
+    <td>r<br>0072<br>&nbsp;</td>
+    <td>s<br>0073<br>&nbsp;</td>
+    <td>t<br>0074<br>&nbsp;</td>
+    <td>u<br>0075<br>&nbsp;</td>
+    <td>v<br>0076<br>&nbsp;</td>
+    <td>w<br>0077<br>&nbsp;</td>
+    <td>x<br>0078<br>&nbsp;</td>
+    <td>y<br>0079<br>&nbsp;</td>
+    <td>z<br>007A<br>&nbsp;</td>
+    <td>&nbsp;<sub>b</sub><br><br><i>\_b</i></td>
+    <td>&larr;<br>2190<br><i>\&lt;-</i></td>
+    <td>s<br>0073<br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&lt;sub&gt;U&lt;/sub&gt;&lt;/sup&gt;">&nbsp;<sup><sub>U</sub></sup></span><br><br>&nbsp;</td>
+    <td>?<br><br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>8_<br><br>128</b></td>
+    <td>n<br>006E<br>&nbsp;</td>
+    <td>&divide;<br>0081<br><i>\:-</i></td>
+    <td>&times;<br>00D7<br><i>\.x</i></td>
+    <td>&radic;<br>221A<br><i>\v/</i></td>
+    <td>&int;<br>222B<br><i>\.S</i></td>
+    <td>&Sigma;<br>03A3<br><i>\GS</i></td>
+    <td>&rtrif;<br>25B8<br>&nbsp;</td>
+    <td>&pi;<br>03C0<br><i>\pi</i></td>
+    <td>&#x25A0;<br>25A0<br><i>\[]</i></td>
+    <td>&le;<br>2264<br><i>\&lt;=</i></td>
+    <td>&ge;<br>2265<br><i>\&gt;=</i></td>
+    <td>&ne;<br>2260<br><i>\=/</i></td>
+    <td>&nbsp;<sub>y</sub><br><br><i>\_y</i></td>
+    <td>&rarr;<br>2192<br><i>\-&gt;</i></td>
+    <td>&#x1D465;<br>1D465<br>&nbsp;</td>
+    <td>&micro;<br>03BC<br><i>\Gm</i></td>
+  </tr>
+  <tr>
+    <td><b>9_<br><br>144</b></td>
+    <td>&#x23E8;<br>23E8</td>
+    <td><span title="&lt;sup&gt;&lt;sup&gt;2&lt;/sup&gt;&lt;/sup&gt;"><sup>2</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&lt;sup&gt;-1&lt;/sup&gt;&lt;/sup&gt;"><sup>-1</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&lt;sup&gt;x&lt;/sup&gt;&lt;/sup&gt;"><sup>x</sup></span><br><br>&nbsp;</td>
+    <td><span title="&amp;deg;">&deg;</span><br>00B0<br>&nbsp;</td>
+    <td>"<br>0022<br>&nbsp;</td>
+    <td>d<br>0064<br>&nbsp;</td>
+    <td>&hellip;<br>2026<br><i>\..</i></td>
+    <td>&drcorn;<br>231F<br>&nbsp;</td>
+    <td><span title="b/c"><sup><sup>b</sup>&frasl;<sub>c</sub></sub></span><br><br>&nbsp;</td>
+    <td><span title="d/c"><sup><sup>d</sup>&frasl;<sub>c</sub></sub></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;#x1D465;&lt;/sup&gt;"><sup>&#x1D465;</sup><br><br>&nbsp;</td>
+    <td>&#xFF33;<br>FF33<br>&nbsp;</td>
+    <td>&sigma;<br>03C3<br><i>\Gs</i></td>
+    <td>&theta;<br>03B8<br><i>\Gh</i></td>
+    <td><span title="&lt;sup&gt;x&amp;macr;&lt;/sup&gt;"><sup>x&#x0304;</sup></span><br><br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>A_<br><br>160</b></td>
+    <td><span title="&lt;sup&gt;y&amp;macr;&lt;/sup&gt;"><sup>&#x0233;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;ne;&lt;/sup&gt;"><sup>&ne;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;le;&lt;/sup&gt;"><sup>&le;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;lt;&lt;/sup&gt;"><sup>&lt;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;gt;&lt;/sup&gt;"><sup>&gt;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;ge;&lt;/sup&gt;"><sup>&ge;</sup></span><br><br>&nbsp;</td>
+    <td>~<br>002C<br>&nbsp;</td>
+    <td><sup>a</sup><br>1D43<br><i>\^a</i></td>
+    <td><sup>=</sup><br>207C<br><i>\^=</i></td>
+    <td>&nbsp;<sub>x</sub><br>2093<br><i>\_x</i></td>
+    <td>&Delta;<br>0394<br><i>\GD</i></td>
+    <td>r<br>0072<br>&nbsp;</td>
+    <td><span title="d/d"><sup><sup>d</sup>&frasl;<sub>d</sub></sub></span><br><br>&nbsp;</td>
+    <td><sub>,</sub>(<br><br>&nbsp;</td>
+    <td>&sigma;<br>03C3<br><i>\Gs</i></td>
+    <td>x&#x0304;<br><br><i>\x-</i></td>
+  </tr>
+  <tr>
+    <td><b>B_<br><br>176</b></td>
+    <td>&#x0233;<br>0233<br><i>\y-</i></td>
+    <td>x&#x0302;<br><br><i>\x^</i></td>
+    <td>&ycirc;<br>0177<br><i>\y^</i></td>
+    <td>m<br>006D<br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&lt;sup&gt;3&lt;/sup&gt;&lt;/sup&gt;"><sup>3</sup></span><br><br>&nbsp;</td>
+    <td>&sqcup;<br>2294<br>&nbsp;</td>
+    <td>&#x25E2;<br>25E2<br>&nbsp;</td>
+    <td><sup>0</sup><br>2070<br><i>\^0</i></td>
+    <td><sup>1</sup><br>00B9<br><i>\^1</i></td>
+    <td><sup>2</sup><br>00B2<br><i>\^2</i></td>
+    <td><sup>3</sup><br>00B3<br><i>\^3</i></td>
+    <td><sup>4</sup><br>2074<br><i>\^4</i></td>
+    <td><sup>5</sup><br>2075<br><i>\^5</i></td>
+    <td><sup>6</sup><br>2076<br><i>\^6</i></td>
+    <td><sup>7</sup><br>2077<br><i>\^7</i></td>
+    <td><sup>8</sup><br>2078<br><i>\^8</i></td>
+  </tr>
+  <tr>
+    <td><b>C_<br><br>192</b></td>
+    <td><sup>9</sup><br>2079<br><i>\^9</i></td>
+    <td>&nbsp;<sub>w</sub><br><br>\_w</td>
+    <td>c<br>0063<br>&nbsp;</td>
+    <td>a<br>0061<br>&nbsp;</td>
+    <td><sup>A</sup><br>1D2C<br><i>\^A</i></td>
+    <td><sup>B</sup><br>1D2E<br><i>\^B</i></td>
+    <td><sup>C</sup><br><br><i>\^C</i></td>
+    <td><sup>D</sup><br>1D30<br><i>\^D</i></td>
+    <td><sup>E</sup><br>1D31<br><i>\^E</i></td>
+    <td><sup>F</sup><br><br><i>\^F</i></td>
+    <td><sup>G</sup><br>1D33<br><i>\^G</i></td>
+    <td><sup>H</sup><br>1D34<br><i>\^H</i></td>
+    <td><sup>I</sup><br>1D35<br><i>\^I</i></td>
+    <td><sup>J</sup><br>1D36<br><i>\^J</i></td>
+    <td><sup>K</sup><br>1D37<br><i>\^K</i></td>
+    <td><sup>L</sup><br>1D38<br><i>\^L</i></td>
+  </tr>
+  <tr>
+    <td><b>D_<br><br>208<b></td>
+    <td><sup>M</sup><br>1D39<br><i>\^M</i></td>
+    <td><sup>N</sup><br>1D3A<br><i>\^N</i></td>
+    <td><sup>O</sup><br>1D3C<br><i>\^O</i></td>
+    <td>&Zopf;<br>2124<br>&nbsp;</td>
+    <td>&eta;<br>03B7<br><i>\Gn</i></td>
+    <td>&Topf;<br>1D54B<br>&nbsp;</td>
+    <td>&Popf;<br>1D561<br>&nbsp;</td>
+    <td><sup>m</sup><br><br>&nbsp;</td>
+    <td><sup>a</sup><br><br>&nbsp;</td>
+    <td>z<br>007A<br>&nbsp;</td>
+    <td>&nbsp;<sub>p</sub><br>209A<br><i>\_p</i></td>
+    <td>*<br>002A<br>&nbsp;</td>
+    <td>&uarr;<br>2191<br><i>\|^</i></td>
+    <td>&darr;<br>2192<br><i>\|v</i></td>
+    <td>&#x2019;<br>2019<br>&nbsp;</td>
+    <td>)<sub>,</sub><br><br>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>E_<br><br>224</b></td>
+    <td><b>,</b><br>275B<br>&nbsp;</td>
+    <td>Y&#x0331;<br><br><i>\Y_</i></td>
+    <td><sup>.</sup><br><br><i>\^.</i></td>
+    <td><sup>u</sup><br>1D58<br><i>\^u</i></td>
+    <td><strong>(</strong><br>276A<br>&nbsp;</td>
+    <td><strong>)</strong><br>2769<br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&lt;sup&gt;b&lt;/sup&gt;&lt;/sup&gt;"><sup>b</sup></span><br><br>&nbsp;</td>
+    <td><small><strong>E</strong></small><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;x&amp;#x0302;&lt;/sup&gt;"><sup>x&#x0302;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;ycirc;&lt;/sup&gt;"><sup>&ycirc;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;?;&lt;/sup&gt;"><sup>?</sup></span><br><br>&nbsp;</td>
+    <td>&hopf;<br>1D559<br>&nbsp;</td>
+    <td>&iscr;<br>1D4BE<br><i>\Mi</i></td>
+    <td><sup>P</sup><br>1D3E<br><i>\^P</i></td>
+    <td><sup>Q</sup><br><br><i>\^Q</i></td>
+    <td><sup>R</sup><br>1D3F<br><i>\^R</i><br></td>
+  </tr>
+  <tr>
+    <td><b>F_<br><br>240</b></td>
+    <td><sup>S</sup><br><br><i>\^S</i></td>
+    <td><sup>T</sup><br>1D40<br><i>\^T</i></td>
+    <td><sup>U</sup><br>1D41<br><i>\^U</i></td>
+    <td><sup>V</sup><br>2C7D<br><i>\^V</i></td>
+    <td><sup>W</sup><br>1D42<br><i>\^W</i></td>
+    <td><sup>X</sup><br><br><i>\^X</i></td>
+    <td><sup>Y</sup><br><br><i>\^Y</i></td>
+    <td><sup>Z</sup><br><br><i>\^Z</i></td>
+    <td><sup>+</sup><br>207A<br><i>\^+</i></td>
+    <td><sup>i</sup><br>2071<br><i>\^i</i></td>
+    <td><span title="&lt;sup&gt;&amp;theta;&lt;/sup&gt;"><sup>&theta;</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&lt;sub&gt;0&lt;/sub&gt;&lt;/sup&gt;">&nbsp;<sup><sub>0</sub></sup></span><br><br>&nbsp;</td>
+    <td>d<br>1D4B9<br>&nbsp;</td>
+    <td><strong>,</strong><br>FF0C<br>&nbsp;</td>
+    <td><strong>.</strong><br>FF0E<br>&nbsp;</td>
+    <td>&#x25B6;<br>25B6<br><i>\|&gt;</i></td>
+  </tr>
+</table>
 
 
+## Superscripts
+
+Char | Trigraph | Code  | Description
+---- | -------- | ----- | -------------
+`+`  | `\^+`    | `f8`  |
+`-`  | `\^-`    | `26`  |
+`.`  | `\^.`    | `e2`  |
+`O`  | `\^O`    | `b7`  |
+`1`  | `\^1`    | `b8`  |
+`2`  | `\^2`    | `b9`  |
+`3`  | `\^3`    | `ba`  |
+`4`  | `\^4`    | `bb`  |
+`5`  | `\^5`    | `bc`  |
+`6`  | `\^6`    | `bd`  |
+`7`  | `\^7`    | `be`  |
+`8`  | `\^8`    | `bf`  |
+`9`  | `\^9`    | `c0`  |
+`<`  | `\^<`    | `a3`  |
+`=`  | `\^=`    | `a8`  |
+`>`  | `\^>`    | `a4`  |
+`?`  | `\^?`    | `ea`  |
+`A`  | `\^A`    | `c4`  |
+`B`  | `\^B`    | `c5`  |
+`C`  | `\^C`    | `c6`  |
+`D`  | `\^D`    | `c7`  |
+`E`  | `\^E`    | `c8`  |
+`F`  | `\^F`    | `c9`  |
+`G`  | `\^G`    | `ca`  |
+`H`  | `\^H`    | `cb`  |
+`I`  | `\^I`    | `cc`  |
+`J`  | `\^J`    | `cd`  |
+`K`  | `\^K`    | `ce`  |
+`L`  | `\^L`    | `cf`  |
+`M`  | `\^M`    | `d0`  |
+`N`  | `\^N`    | `d1`  |
+`O`  | `\^O`    | `d2`  |
+`P`  | `\^P`    | `ed`  |
+`Q`  | `\^Q`    | `ee`  |
+`R`  | `\^R`    | `ef`  |
+`S`  | `\^S`    | `f0`  |
+`T`  | `\^T`    | `f1`  |
+`U`  | `\^U`    | `f2`  |
+`V`  | `\^V`    | `f3`  |
+`W`  | `\^W`    | `f4`  |
+`X`  | `\^X`    | `f5`  |
+`Y`  | `\^Y`    | `f6`  |
+`Z`  | `\^Z`    | `f7`  |
+`a`  | `\^a`    | `a7`  |
+`b`  | `\^b`    | `01`  |
+`c`  | `\^c`    | `02`  |
+`d`  | `\^d`    | `16`  |
+`e`  | `\^e`    | `03`  |
+`g`  | `\^g`    | `04`  |
+`h`  | `\^h`    | `05`  |
+`i`  | `\^i`    | `f9`  |
+`k`  | `\^k`    | `13`  |
+`m`  | `\^m`    | `06`  |
+`n`  | `\^n`    | `07`  |
+`o`  | `\^o`    | `15`  |
+`p`  | `\^p`    | `08`  |
+`r`  | `\^r`    | `09`  |
+`t`  | `\^t`    | `0a`  |
+`u`  | `\^u`    | `e3`  |
+`v`  | `\^v`    | `0b`  |
+`w`  | `\^w`    | `0c`  |
+`x`  | `\^x`    | `0d`  |
+`y`  | `\^y`    | `0e`  |
+`h̄` | `\023`   | `17`  | h-bar
+`x̄` | `\159`   | `9f`  | x-bar
+`x̂` | `\232`   | `e8`  | x-circ
+`ȳ`  | `\160`   | `a0`  | y-bar
+`ŷ`  | `\233`   | `e9`  | y-circ
+`∑`  | `\029`   | `1d`  | Sigma
+`θ`  | `\250`   | `fa`  | theta
+`≠`  | `\161`   | `a1`  | not equal
+`≤`  | `\162`   | `a2`  | less equal
+`≥`  | `\165`   | `a5`  | greater equal
 
 
-## Codes
+## Superscripts variants
+
+Char | Trigraph | Code  | Description
+---- | -------- | ----- | ----------------
+`0`  | `\251`   | `fb`  | sup sub `0`
+`-1` | `\146`   | `92`  | sup sup `-1`
+`2`  | `\145`   | `91`  | sup sup `2`
+`3`  | `\180`   | `b4`  | sup sup `3`
+`A`  | `\015`   | `0f`  | sup sub `A`
+`U`  | `\126`   | `7e`  | sup sub `U`
+`a`  | `\216`   | `d8`  | variant of `\^a`
+`b`  | `\230`   | `e6`  | variant of `\^b`
+`m`  | `\215`   | `d7`  | variant of `\^m`
+`x`  | `\155`   | `9b`  | variant of `\^x`
+`x`  | `\147`   | `93`  | sup sup `x`
+
+
+## Subscripts
+
+Char | Trigraph | Code  | Description
+---- | -------- | ----- | ----------------
+`10` | `\144`   | `90`  |
+`b`  | `\_b`    | `7b`  |
+`p`  | `\_p`    | `da`  |
+`w`  | `\_w`    | `c1`  |
+`x`  | `\_x`    | `a9`  |
+`y`  | `\_y`    | `8c`  |
+
+
+## Other Codes
 
 Char    | Unicode      | Code (hex)
 ------- | ------------ | ----------
 ` `     | ` `          | `00`
-`\^b`   |              | `01`
-`\^c`   |              | `02`
-`\^e`   |              | `03`
-`\^g`   |              | `04`
-`\^h`   |              | `05`
-`\^m`   |              | `06`
-`\^n`   |              | `07`
-`\^p`   |              | `08`
-`\^r`   |              | `09`
-`\^t`   |              | `0a`
-`\^v`   |              | `0b`
-`\^w`   |              | `0c`
-`\^x`   |              | `0d`
-`\^y`   |              | `0e`
-`\^_A`  |              | `0f`
 `\^c`   | \thick{^c}   | `10`
 `\^F`   | \thick{^F}   | `11`
 `\^G`   | \thick{^G}   | `12`
-`\^k`   |              | `13`
 `\^R`   | \thick{^R}   | `14`
-`\^_o`  |              | `15`
-`\^d`   |              | `16`
-`\^h-`  |              | `17`
 `\^T`   | \thick{^t}   | `18`
 `\Ga`   |              | `19`
 `\Gl`   |              | `1a`
 `\O/`   |              | `1b`
 `\Gg`   |              | `1c`
-`\^GS`  |              | `1d`
 `\oo`   |              | `1e`
 `\Ge`   |              | `1f`
 ` `     | ` `          | `20`
@@ -65,7 +458,6 @@ Char    | Unicode      | Code (hex)
 `\GH`   |              | `23`
 `e`     | `e`          | `24`
 `%`     | `%`          | `25`
-`\^-`   |              | `26`
 `'`     | `'`          | `27`
 `(`     | `(`          | `28`
 `)`     | `)`          | `29`
@@ -91,10 +483,8 @@ Char    | Unicode      | Code (hex)
 `_`     | `_`          | `5f`
 `o`     | `o`          | `60`
 `a..z`  | `a..z`       | `61..7a`
-`\_b`   |              | `7b`
 `\<-`   | `&#x2190;`   | `7c`
 `s`     | `s`          | `7d`
-`\^'-'` |              | `7e`
 `?`     | `\small{?}`  | `7f`
 `n`     | `n`          | `80`
 `\:-`   | `&#x00F7;`   | `81`
@@ -108,36 +498,19 @@ Char    | Unicode      | Code (hex)
 `\<=`   | `&#x2264;`   | `89`
 `\>=`   | `&#x2265;`   | `8a`
 `\=/`   | `&#x2260;`   | `8b`
-`\_y`   |              | `8c`
 `\->`   | `&#x2192;`   | `8d`
-`\_x`   |              | `8e`
+`x`     | `&#x1D465;`  | `8e`
 `\Gm`   |              | `8f`
-`\_10`  |              | `90`
-`\^^2`  | `&#x00B2;`   | `91`
-`\^^-1` |              | `92`
-`\^^x`  |              | `93`
-`\^^o`  | `&#x00B0;`   | `94`
 `"`     |  `"`         | `95`
 `d`     |  `d`         | `96`
 `\...`  |              | `97`
 `drcorn`|              | `98`
 `b/c`   |              | `99`
 `d/c`   |              | `9a`
-`\-x`   |              | `9b`
 `S`     |              | `9c`
 `\Gs`   |              | `9d`
 `\Gh`   | `&#x03B8;`   | `9e`
-`\^x-`  | `^bar{x}`    | `9f`
-`\^y-`  | `^bar{y}`    | `a0`
-`\^=/`  | `^{\=/}`     | `a1`
-`\^<=`  | `^{\<=}`     | `a2`
-`\^<`   |              | `a3`
-`\^>`   |              | `a4`
-`\^>=`  | `^{\>=}`     | `a5`
 `~`     |              | `a6`
-`\^a`   | \latin{^a}   | `a7`
-`\^=`   |              | `a8`
-`\__x`  |              | `a9`
 `\GD`   |              | `aa`
 `r`     | `r`          | `ab`
 `d/d`   |              | `ac`
@@ -148,45 +521,15 @@ Char    | Unicode      | Code (hex)
 `\x^`   | `x&#x0302;`  | `b1`
 `\y^`   | `&#x0177;`   | `b2`
 `m`     | `m`          | `b3`
-`\^^3`  |              | `b4`
 `._.`   |              | `b5`
 `\<`    | `&#x25E2;`   | `b6`
-`\^O`   |              | `b7`
-`\^1`   |              | `b8`
-`\^2`   |              | `b9`
-`\^3`   |              | `ba`
-`\^4`   |              | `bb`
-`\^5`   |              | `bc`
-`\^6`   |              | `bd`
-`\^7`   |              | `be`
-`\^8`   |              | `bf`
-`\^9`   |              | `c0`
-`\_w`   |              | `c1`
 `c`     | `c`          | `c2`
 `a`     | `a`          | `c3`
-`\^A`   |              | `c4`
-`\^B`   |              | `c5`
-`\^C`   |              | `c6`
-`\^D`   |              | `c7`
-`\^E`   |              | `c8`
-`\^F`   |              | `c9`
-`\^G`   |              | `ca`
-`\^H`   |              | `cb`
-`\^I`   |              | `cc`
-`\^J`   |              | `cd`
-`\^K`   |              | `ce`
-`\^L`   |              | `cf`
-`\^M`   |              | `d0`
-`\^N`   |              | `d1`
-`\^O`   |              | `d2`
 `Z`     | `\roman{Z}`  | `d3`
 `\Gn`   |              | `d4`
 `T`     | `\roman{T}`  | `d5`
 `P`     | `\roman{P}`  | `d6`
-`\^m`   |              | `d7`
-`\^a`   |              | `d8`
 `z`     | `z`          | `d9`
-`\_p`   |              | `da`
 `*`     | `*`          | `db`
 `\∣^`   | `&#x2191;`   | `dc`
 `\∣v`   | `&#x2193;`   | `dd`
@@ -194,35 +537,13 @@ Char    | Unicode      | Code (hex)
 `\).`   |              | `df`
 `'`     | `&#x201A;`   | `e0`
 `\Y_`   |              | `e1`
-`\^.`   |              | `e2`
-`\^u`   |              | `e3`
 `\((`   | `&#x276A`    | `e4`
 `\))`   | `&#x2769`    | `e5`
-`\^^b`  |              | `e6`
 `\^_E`  |              | `e7`
-`\^x^`  |              | `e8`
-`\^y^`  |              | `e9`
-`\^?`   |              | `ea`
 `h`     | `\roman{h}`  | `eb`
 `i`     | `&#x1D4BE;`  | `ec`
-`\^P`   |              | `ed`
-`\^Q`   |              | `ee`
-`\^R`   |              | `ef`
-`\^S`   |              | `f0`
-`\^T`   |              | `f1`
-`\^U`   |              | `f2`
-`\^V`   |              | `f3`
-`\^W`   |              | `f4`
-`\^X`   |              | `f5`
-`\^Y`   |              | `f6`
-`\^Z`   |              | `f7`
-`\^+`   |              | `f8`
-`\^i`   |              | `f9`
-`\^Gh`  |              | `fa`
-`\^o`   |              | `fb`
 `d`     | `\roman{d}   | `fc`
 `,`     | `&#xFF0C;`   | `fd`
 `.`     | `&#xFF0E;`   | `fe`
 `\∣>`   | `&#x25B6;`   | `ff`
 >\* non official HP trigraph sequence
-
