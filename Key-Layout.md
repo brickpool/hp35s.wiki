@@ -30,8 +30,8 @@ No thousand separator   | `1000`
 ## Translations
 
 ### Display or Key Translation
-Display   | RPL       | Unicode       | HTML              | LaTeX
---------- | --------- | ------------- | ----------------- | ---------------------
+Display   | RPL       | Unicode       | HTML              | TeX
+--------- | --------- | ------------- | ----------------- | ----------------------
 `<`       |           | `&#x003C;`    | `&lt;`            | `<`
 `>`       |           | `&#x003E;`    | `&gt;`            | `>`
 `^`       | `^`       | `&#x005E;`    | `&circ;`          | `\^`
@@ -40,13 +40,13 @@ Display   | RPL       | Unicode       | HTML              | LaTeX
 `x̄`      | `\x-`     | `x&#x0304;`   | `x&macr;`         | `\=x`
 `ȳ`       |           | `y&#x0304;`   | `y&macr;`         | `\=y`
 `°`       | `\^o`     | `&#x00B0;`    | `&deg;`           | `^\circ`
-`x²`      | `x\178`   | `x&#x00B2;`   | `x&sup2;`         | `x^2`
+`x²`      | `x\178`   | `x&#x00B2;`   | `x&sup2;`         | `x\textsuperscript{2}`
 `×`       | `\.x`     | `&#x00D7;`    | `&times;`         | `\times`
 `÷`       | `\:-`     | `&#x00F7;`    | `&divide;`        | `\div`
 `ŷ`       |           | `&#x0177;`    | `&ycirc;`         | `\^y`
-`10˟`     |           | `10&#x02E3;`  | `10<sup>x<\sup>`  | `10^{x}`
-`e˟`      |           | `e&#x02E3;`   | `e<sup>x<\sup>`   | `e^{x}`
-`y˟`      |           | `y&#x02E3;`   | `y<sup>x<\sup>`   | `y^{x}`
+`10˟`     |           | `10&#x02E3;`  | `10<sup>x<\sup>`  | `10\textsuperscript{x}`
+`e˟`      |           | `e&#x02E3;`   | `e<sup>x<\sup>`   | `e\textsuperscript{x}`
+`y˟`      |           | `y&#x02E3;`   | `y<sup>x<\sup>`   | `y\textsuperscript{x}`
 `x̂`      |           | `x&#x0302;`   |                   | `\^x`
 `∑`       | `\GS`     | `&#x03A3;`    | `&Sigma;`         | `\Sigma`
 `ϕ`       | `\O/`     | `&#x03A6;`    | `&Phi;`           | `\Phi`
@@ -74,8 +74,8 @@ Display   | RPL       | Unicode       | HTML              | LaTeX
 `√x`      | `\v/x`    | `&#x221A;x`   | `&radic;x`        | `\sqrt{x}`
 `x√y`     | `x\v/y`   | `x&#x221A;y`  | `x&radic;y`       | `\sqrt[x]{y}`
 `ʃ`       | `\.S`     | `&#x222B;`    | `&int;`           | `\int`
-`▶`       | `\∣>`     | `&#x25B6;`    |                   | `\blacktriangleright`
-`𝐂`       | `C`       | `&#x1D402;`   |                   | `\mathsf{C}`
+`►`       | `\∣>`     | `&#x25BA;`    |                   | `\blacktriangleright`
+`🄲`       | `\CC`     | `&#x1F132;`   |                   | `\mathsf{C}`
 `𝒾`       | `i`       | `&#x1D4BE;`   | `&iscr;`          | `\imath`
 
 
@@ -123,7 +123,7 @@ Operation       | Win-Keyboard (DE-Layout)
 `⮣`             | `Ctrl`
 `1`..`3`        | `1`..`3`
 `-`             | `NumLock` `-`
-`𝐂`             | `Delete`
+`🄲`             | `Delete`
 `0`             | `0`
 `.`             | `.`
 `∑+`            | `F2`
@@ -401,7 +401,7 @@ Constant | Unicode      | Code (hex)
 `\pi`    | `&#x03C0;`   | `87`
 `\Gs`    | `&#x03C3;`   | `ae`
 `\->`    | `&#x2192;`   | `8d`
-`\!>`    | `&#x25B6;`   | `ff`
+`\∣>`    | `&#x25BA;`   | `ff`
 `i`      | `&#x1D4BE;`  | `ec`
 `sx`     |              | `7d 8e`
 `sy`     |              | `7d 8c`
@@ -479,8 +479,7 @@ Assembler Trigraphs for ASCII output
 Display   | Trigraph  | Description
 --------- | --------- | ---------------
 `⇦`       | `\BS`     | BackSpace \*
-`𝐂`       | `\CC`     | Cancel Char \*
-`\`       | `\\`      | Backslash
+`🄲`       | `\CC`     | Cancel Char \*
 `x̄`      | `\x-`     | x-bar
 `√`       | `\v/`     | Square Root
 `ʃ`       | `\.S`     | Integration
@@ -514,10 +513,10 @@ Display   | Trigraph  | Description
 `⮢`       | `\<+`     | Shift Right \*
 `⮣`       | `\+>`     | Shift Left \*
 `h̄`      | `\h-`     | h-bar \*
-`𝒾`       | `\Mi`     | Mathematical i \*
+`𝒾`       | `\im`     | Mathematical i \*
 `˟`       | `\^x`     | sup-x \*
-`x̂`      | `\x^`     | x-circ \*
-`ŷ`       | `\y^`     | y-circ \*
+`x̂`      | `\x^`     | x-hat \*
+`ŷ`       | `\y^`     | y-hat \*
 `ȳ`       | `\y-`     | y-bar \*
 >\* non official HP trigraph sequence
 
