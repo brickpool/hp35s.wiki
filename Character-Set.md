@@ -51,7 +51,7 @@
     <td><span title="&lt;sup&gt;&amp;Ropf;&lt;/sup&gt;"><sup>&#x211D;</sup></span><br>211D<br>&nbsp;</td>
     <td><sup>o</sup><br>1D52<br>\^o</td>
     <td><sup>d</sup><br>1D48<br>\^d</td>
-    <td><sup>&hbar;</sup><br>210F<br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;#x210F;&lt;/sup&gt;"><sup>&#x210F;</sup></span><br>210F<br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&amp;topf;&lt;/sup&gt;"><sup>&#x1D565;</sup></span><br>1D565<br>&nbsp;</td>
     <td>&alpha;<br>03B1<br>\Ga</td>
     <td>&lambda;<br>03BB<br>\Gl</td>
@@ -179,7 +179,7 @@
     <td>&larr;<br>2190<br>\&lt;-</td>
     <td>s<br>0073<br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sub&gt;U&lt;/sub&gt;&lt;/sup&gt;">&nbsp;<sup><sub>U</sub></sup></span><br><br>&nbsp;</td>
-    <td>?<br><br>\!?</td>
+    <td><span title="small question mark">?</span><br>FE56<br>\!?</td>
   </tr>
   <tr>
     <!-- 0x80 -->
@@ -190,7 +190,7 @@
     <td>&radic;<br>221A<br>\v/</td>
     <td>&int;<br>222B<br>\.S</td>
     <td>&Sigma;<br>03A3<br>\GS</td>
-    <td>&rtrif;<br>25B8<br>&nbsp;</td>
+    <td><span title="&amp;rtrif;">&#x25B8;</span><br>25B8<br>&nbsp;</td>
     <td>&pi;<br>03C0<br>\pi</td>
     <td>&#x220E;<br>220E<br>\[]</td>
     <td>&le;<br>2264<br>\&lt;=</td>
@@ -204,7 +204,7 @@
   <tr>
     <!-- 0x90 -->
     <td><b>9_<br><br>144</b></td>
-    <td>&#x23E8;<br>23E8</td>
+    <td>&nbsp;<span title="&lt;sup&gt;&amp;#x23E8&lt;/sup&gt;"><sub>10</sub></span><br>23E8<br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sup&gt;2&lt;/sup&gt;&lt;/sup&gt;"><sup>2</sup></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sup&gt;-1&lt;/sup&gt;&lt;/sup&gt;"><sup>-1</sup></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sup&gt;x&lt;/sup&gt;&lt;/sup&gt;"><sup>x</sup></span><br><br>&nbsp;</td>
@@ -212,7 +212,7 @@
     <td>"<br>0022<br>&nbsp;</td>
     <td><span title="variant of d">d</span><br><br>&nbsp;</td>
     <td>&hellip;<br>2026<br>\..</td>
-    <td>&drcorn;<br>231F<br>&nbsp;</td>
+    <td><span title="&amp;drcorn;">&#x231F;</span><br>231F<br>&nbsp;</td>
     <td><span title="b/c"><sup><sup>b</sup>&frasl;<sub>c</sub></sub></span><br><br>&nbsp;</td>
     <td><span title="d/c"><sup><sup>d</sup>&frasl;<sub>c</sub></sub></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&amp;#x1D465;&lt;/sup&gt;"><sup>&#x1D465;</sup><br><br>&nbsp;</td>
@@ -246,10 +246,10 @@
     <td><b>B_<br><br>176</b></td>
     <td>&#x0233;<br>0233<br>\y-</td>
     <td>x&#x0302;<br><br>\x^</td>
-    <td>&ycirc;<br>0177<br>\y^</td>
+    <td>y&#x0302;<br>0177<br>\y^</td>
     <td><span title="Slope of the calculated line">m<br></span><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sup&gt;3&lt;/sup&gt;&lt;/sup&gt;"><sup>3</sup></span><br><br>&nbsp;</td>
-    <td>&sqcup;<br>2294<br>&nbsp;</td>
+    <td><span title="&amp;sqcup;">&#x2294;</span><br>2294<br>&nbsp;</td>
     <td>&#x25E2;<br>25E2<br>&nbsp;</td>
     <td><sup>0</sup><br>2070<br>\^0</td>
     <td><sup>1</sup><br>00B9<br>\^1</td>
@@ -295,7 +295,7 @@
     <td><sup>a</sup><br><br>&nbsp;</td>
     <td>z<br>007A<br>&nbsp;</td>
     <td>&nbsp;<sub>p</sub><br>209A<br>\_p</td>
-    <td>*<br>2217<br>&nbsp;</td>
+    <td>*<br>002A<br>&nbsp;</td>
     <td>&uarr;<br>2191<br>\|^</td>
     <td>&darr;<br>2192<br>\|v</td>
     <td>&#x2019;<br>2019<br>&nbsp;</td>
@@ -316,7 +316,7 @@
     <td><span title="&lt;sup&gt;&amp;ycirc;&lt;/sup&gt;"><sup>y&#x0302;</sup></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;?;&lt;/sup&gt;"><sup>?</sup></span><br><br>&nbsp;</td>
     <td><span title="base hexadecimal">&#x1D691;</span><br>1D691<br>&nbsp;</td>
-    <td>&iscr;<br>1D4BE<br>\im</td>
+    <td><span title="&amp;iscr;">&#x1D4BE;</span><br>1D4BE<br>\im</td>
     <td><sup>P</sup><br>1D3E<br>\^P</td>
     <td><sup>Q</sup><br><br>\^Q</td>
     <td><sup>R</sup><br>1D3F<br>\^R<br></td>
@@ -333,7 +333,7 @@
     <td><sup>Y</sup><br><br>\^Y</td>
     <td><sup>Z</sup><br><br>\^Z</td>
     <td><sup>+</sup><br>207A<br>\^+</td>
-    <td><sup>i</sup><br>2071<br>\^i</td>
+    <td><sup>i</sup><br>2071<br>\im</td>
     <td><span title="&lt;sup&gt;&amp;theta;&lt;/sup&gt;"><sup>&theta;</sup></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sub&gt;0&lt;/sub&gt;&lt;/sup&gt;">&nbsp;<sup><sub>0</sub></sup></span><br><br>&nbsp;</td>
     <td><span title="base decimal">d</span><br><br>&nbsp;</td>
@@ -412,8 +412,9 @@ Char | Trigraph \* | Code  | Description
 >\* non official HP trigraph sequence
 
 ### Greek alphabet
+
 Char | Trigraph | Code  | Description
----- | -------- | ----- | --------------------------------
+---- | -------- | ----- | -----------
 `Δ`  | `\GD`    | `aa`  | Delta
 `Θ`  | `\GH`    | `23`  | Theta
 `Σ`  | `\GS`    | `85`  | Sigma
@@ -428,49 +429,58 @@ Char | Trigraph | Code  | Description
 `π`  | `\pi`    | `87`  | pi
 `σ`  | `\Gs`    | `ae`  | sigma
 
+## Mathematical operators
+
+Char | Trigraph | Code  | Description
+---- | -------- | ----- | -------------------
+`∞`  | `\oo`    | `1e`  | Infinity
+`∎`  | `\[]`    | `3b`  | End of proof
+`÷`  | `\:-`    | `81`  | division sign
+`×`  | `\.x`    | `82`  | multiplication sign
+`√`  | `\v/`    | `83`  | radical sign
+`∫`  | `\.S`    | `84`  | Integral
+`∎`  | `\136`   | `88`  | End of proof
+
+## Gerneral punctuation
+
+Char       | Trigraph | Code  | Description
+---------- | -------- | ----- | ---------------------------
+`;`        | `\064`   | `40`  | same as character `;`
+`?`        | `\!?`    | `7f`  | small question mark \*
+`"`        | `\149`   | `95`  | same as character `"`
+`…`        | `\..`    | `97`  | Horizontal ellipsis \*
+`*`        | `\219`   | `db`  | same as character `*`
+`’`        | `\222`   | `de`  | Right Single Quotation Mark
+<b>`,`</b> | `\;,`    | `fd`  | fullwidth comma `,` \*
+<b>`.`</b> | `\;.`    | `fe`  | fullwidth comma	`.` \*
+>\* non official HP trigraph sequence
+
 ## Other character
 
-Char    | Glyph        | Code (hex)
-------- | ------------ | ----------
-` `     | ` `          | `00`
-`\oo`   | `\infty`     | `1e`
-`\[]`   |              | `3b`
-`;`     | `;`          | `40` \*
-`\<-`   |              | `7c`
-`\!?`   | `\small{?}`  | `7f`
-`\:-`   | `\div`       | `81`
-`\.x`   | `\times`     | `82`
-`\v/`   | `\radic`     | `83`
-`\.S`   | `\int`       | `84`
-`\/>`   | `&#x25B8;`   | `86`
-`\[]`   |              | `88`
-`\<=`   | `\leq`       | `89`
-`\>=`   | `\geq`       | `8a`
-`\=/`   | `\neq`       | `8b`
-`\->`   | `&#x2192;`   | `8d`
-`"`     |  `"`         | `95` \*
-`\...`  |              | `97`
-`drcorn`|              | `98` 
-`b/c`   |              | `99`
-`d/c`   |              | `9a`
-`S`     |              | `9c`
-`~`     |              | `a6`
-`d/d`   |              | `ac`
-`\.(`   |              | `ad`
-`._.`   |              | `b5`
-`\/∣`   | `&#x25E2;`   | `b6`
-`*`     | `*`          | `db` \*
-`\∣^`   | `&#x2191;`   | `dc`
-`\∣v`   | `&#x2193;`   | `dd`
-`'`     | `&#x2019;`   | `de`
-`\).`   |              | `df`
-`'`     | `&#x201A;`   | `e0`
-`\;(`   | `&#x276A`    | `e4`
-`\;)`   | `&#x2769`    | `e5`
-`\^_E`  |              | `e7`
-`\;,`   | `&#xFF0C;`   | `fd`
-`\;.`   | `&#xFF0E;`   | `fe`
-`\∣>`   | `&#x25BA;`   | `ff`
+Char  | Glyph   | Code  | Description
+----- | --------| ----- | ---------------------
+`←`   | `\<-`   | `7c`  |
+`▸`   | `\/>`   | `86`  |
+`≤`   | `\<=`   | `89`  |
+`≥`   | `\>=`   | `8a`  |
+`≠`   | `\=/`   | `8b`  |
+`→`   | `\->`   | `8d`  |
+`⌟`   | `\152`  | `98`  | down right corner
+`b/c` | `\153`  | `99`  |
+`d/c` | `\154`  | `9a`  |
+`S`   | `\156`  | `9c`  |
+`~`   | `\166`  | `a6`  | same as character `~`
+`d/d` | `\172`  | `ac`  |
+`\.(` | `\.(`   | `ad`  | \*
+`⊔`   | `\181`  | `b5`  |
+`◢`   | `\/∣`   | `b6`  | \*
+`↑`   | `\∣^`   | `dc`  |
+`↓`   | `\∣v`   | `dd`  |
+`\).` | `\).`   | `df`  | \*
+`❪`   | `\;(`   | `e4`  | \*
+`❩`   | `\;)`   | `e5`  | \*
+`E`   | `\231`  | `e7`  | exponent
+`►`   | `\∣>`   | `ff`  |
 >\* non official HP trigraph sequence
 
 
@@ -481,6 +491,7 @@ Char    | Glyph        | Code (hex)
 Char | Trigraph | Code  | Description
 ---- | -------- | ----- | -------------
 `+`  | `\^+`    | `f8`  |
+`,`  | `\^,`    | `e0`  |
 `-`  | `\^-`    | `26`  |
 `.`  | `\^.`    | `e2`  |
 `O`  | `\^O`    | `b7`  |
