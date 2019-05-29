@@ -184,7 +184,7 @@
   <tr>
     <!-- 0x80 -->
     <td><b>8_<br><br>128</b></td>
-    <td>n<br>006E<br>&nbsp;</td>
+    <td>n<br>1D697<br>&nbsp;</td>
     <td>&divide;<br>0081<br>\:-</td>
     <td>&times;<br>00D7<br>\.x</td>
     <td>&radic;<br>221A<br>\v/</td>
@@ -235,7 +235,7 @@
     <td><sup>=</sup><br>207C<br>\^=</td>
     <td>&nbsp;<sub>x</sub><br>2093<br>\_x</td>
     <td>&Delta;<br>0394<br>\GD</td>
-    <td><span title="Correlation coefficient">r</span><br>0072<br>&nbsp;</td>
+    <td><span title="Correlation coefficient">r</span><br>1D69B<br>&nbsp;</td>
     <td><span title="d/d"><sup><sup>d</sup>&frasl;<sub>d</sub></sub></span><br><br>&nbsp;</td>
     <td><sub>,</sub>(<br><br>&nbsp;</td>
     <td>&sigma;<br>03C3<br>\Gs</td>
@@ -247,7 +247,7 @@
     <td>&#x0233;<br>0233<br>\y-</td>
     <td>x&#x0302;<br><br>\x^</td>
     <td>y&#x0302;<br>0177<br>\y^</td>
-    <td><span title="Slope of the calculated line">m<br></span><br>&nbsp;</td>
+    <td><span title="Slope of the calculated line">m<br></span>1D696<br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sup&gt;3&lt;/sup&gt;&lt;/sup&gt;"><sup>3</sup></span><br><br>&nbsp;</td>
     <td><span title="&amp;sqcup;">&#x2294;</span><br>2294<br>&nbsp;</td>
     <td>&#x25E2;<br>25E2<br>&nbsp;</td>
@@ -333,10 +333,10 @@
     <td><sup>Y</sup><br><br>\^Y</td>
     <td><sup>Z</sup><br><br>\^Z</td>
     <td><sup>+</sup><br>207A<br>\^+</td>
-    <td><sup>i</sup><br>2071<br>\im</td>
+    <td><sup>i</sup><br><br>\^i</td>
     <td><span title="&lt;sup&gt;&amp;theta;&lt;/sup&gt;"><sup>&theta;</sup></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&lt;sub&gt;0&lt;/sub&gt;&lt;/sup&gt;">&nbsp;<sup><sub>0</sub></sup></span><br><br>&nbsp;</td>
-    <td><span title="base decimal">d</span><br><br>&nbsp;</td>
+    <td><span title="base decimal">&#x1D68D;</span><br>1D68D<br>&nbsp;</td>
     <td><strong>,</strong><br>FF0C<br>&nbsp;</td>
     <td><strong>.</strong><br>FF0E<br>&nbsp;</td>
     <td>&#x25BA;<br>25BA<br>\|&gt;</td>
@@ -380,23 +380,23 @@ Char    | Code (hex)
 
 Char | Trigraph | Code  | Description
 ---- | -------- | ----- | ---------------------------------------------------
-`P`  | `\214`   | `d6`  | Mathematical monospace `P`
-`T`  | `\213`   | `d5`  | Mathematical monospace `T`
-`Z`  | `\211`   | `d3`  | double-struck `Z`
+`𝙿`  | `\214`   | `d6`  | Mathematical monospace `P`
+`𝚃`  | `\213`   | `d5`  | Mathematical monospace `T`
+`ℤ`  | `\211`   | `d3`  | double-struck `Z`
 `a`  | `\195`   | `c3`  | same as character `a`
-`b`  | `\092`   | `5c`  | Mathematical monospace `b` (base binary)
+`𝚋`  | `\092`   | `5c`  | Mathematical monospace `b` (base binary)
 `c`  | `\194`   | `c2`  | same as character `c`
 `d`  | `\150`   | `96`  | variant of `d`
-`d`  | `\252`   | `fc`  | Mathematical monospace `d` (base decimal)
+`𝚍`  | `\252`   | `fc`  | Mathematical monospace `d` (base decimal)
 `e`  | `\036`   | `24`  | same as character `e`
-`h`  | `\235`   | `eb`  | Mathematical monospace `h` (base hexadecimal)
+`𝚑`  | `\235`   | `eb`  | Mathematical monospace `h` (base hexadecimal)
 `i`  | `\im`    | `ec`  | script `i` (imaginary number) \*
-`m`  | `\179`   | `b3`  | Mathematical monospace `m` (Slope of a line)
-`n`  | `\128`   | `80`  | Mathematical monospace `n` (Number of data pairs)
+`𝚖`  | `\179`   | `b3`  | Mathematical monospace `m` (Slope of a line)
+`𝚗`  | `\128`   | `80`  | Mathematical monospace `n` (Number of data pairs)
 `o`  | `\096`   | `60`  | same as character `o` (base octal)
-`r`  | `\171`   | `ab`  | Mathematical monospace `r` (Correlation coefficient)
+`𝚛`  | `\171`   | `ab`  | Mathematical monospace `r` (Correlation coefficient)
 `s`  | `\125`   | `7d`  | same as character `s`
-`x`  | `\142`   | `8e`  | Mathematical italic `x` (`1/x`)
+`𝑥`  | `\142`   | `8e`  | Mathematical italic `x` (`1/x`)
 `z`  | `\217`   | `d9`  | same as character `z`
 >\* non official HP trigraph sequence
 
@@ -404,7 +404,7 @@ Char | Trigraph | Code  | Description
 
 Char | Trigraph \* | Code  | Description
 ---- | ----------- | ----- | -----------
-`̲Y`  | `\Y_`       | `e1`  | `Y-low`
+`Y̱`  | `\Y_`       | `e1`  | `Y-low`
 `x̄` | `\x-`       | `af`  | `x-bar`
 `x̂` | `\x^`       | `b1`  | `x-hat`
 `ȳ`  | `\y-`       | `b0`  | `y-bar`
@@ -443,16 +443,16 @@ Char | Trigraph | Code  | Description
 
 ## Gerneral punctuation
 
-Char       | Trigraph | Code  | Description
----------- | -------- | ----- | ---------------------------
-`;`        | `\064`   | `40`  | same as character `;`
-`?`        | `\!?`    | `7f`  | small question mark \*
-`"`        | `\149`   | `95`  | same as character `"`
-`…`        | `\..`    | `97`  | Horizontal ellipsis \*
-`*`        | `\219`   | `db`  | same as character `*`
-`’`        | `\222`   | `de`  | Right Single Quotation Mark
-<b>`,`</b> | `\;,`    | `fd`  | fullwidth comma `,` \*
-<b>`.`</b> | `\;.`    | `fe`  | fullwidth comma	`.` \*
+Char                  | Trigraph | Code  | Description
+--------------------- | -------- | ----- | ---------------------------
+`;`                   | `\064`   | `40`  | same as character `;`
+`?`                   | `\!?`    | `7f`  | small question mark \*
+`"`                   | `\149`   | `95`  | same as character `"`
+`…`                   | `\..`    | `97`  | Horizontal ellipsis \*
+`*`                   | `\219`   | `db`  | same as character `*`
+`’`                   | `\222`   | `de`  | Right Single Quotation Mark
+<strong>`,`</strong>  | `\;,`    | `fd`  | fullwidth comma `,` \*
+<strong>`.`</strong>  | `\;.`    | `fe`  | fullwidth comma	`.` \*
 >\* non official HP trigraph sequence
 
 ## Other character
@@ -471,12 +471,12 @@ Char  | Glyph   | Code  | Description
 `S`   | `\156`  | `9c`  |
 `~`   | `\166`  | `a6`  | same as character `~`
 `d/d` | `\172`  | `ac`  |
-`\.(` | `\.(`   | `ad`  | \*
+`,(`  | `\,(`   | `ad`  | \*
 `⊔`   | `\181`  | `b5`  |
 `◢`   | `\/∣`   | `b6`  | \*
 `↑`   | `\∣^`   | `dc`  |
 `↓`   | `\∣v`   | `dd`  |
-`\).` | `\).`   | `df`  | \*
+`),`  | `\),`   | `df`  | \*
 `❪`   | `\;(`   | `e4`  | \*
 `❩`   | `\;)`   | `e5`  | \*
 `E`   | `\231`  | `e7`  | exponent
@@ -586,15 +586,15 @@ Char | Trigraph | Code  | Description
 `2`  | `\145`   | `91`  | double superscript `2`
 `3`  | `\180`   | `b4`  | double superscript `3`
 `A`  | `\015`   | `0f`  | superscript subscript `A` (Avogadro constant)
-`F`  | `\017`   | `11`  | superscript double-struck `F`
-`G`  | `\018`   | `12`  | superscript double-struck `G`
-`R`  | `\020`   | `14`  | superscript double-struck `R`
+`𝔽`  | `\017`   | `11`  | superscript double-struck `F`
+`𝔾`  | `\018`   | `12`  | superscript double-struck `G`
+`ℝ`  | `\020`   | `14`  | superscript double-struck `R`
 `U`  | `\126`   | `7e`  | superscript subscript `U`
 `a`  | `\216`   | `d8`  | variant of `\^a`
 `b`  | `\230`   | `e6`  | variant of `\^b`
-`c`  | `\016`   | `10`  | superscript double-struck `c`
+`𝕔`  | `\016`   | `10`  | superscript double-struck `c`
 `m`  | `\215`   | `d7`  | variant of `\^m`
-`t`  | `\024`   | `18`  | superscript double-struck `T`
+`𝕥`  | `\024`   | `18`  | superscript double-struck `t`
 `x`  | `\155`   | `9b`  | variant of `\^x`
 `x`  | `\147`   | `93`  | double superscript `x`
 
