@@ -333,79 +333,6 @@ Operation         | Win-Keyboard (DE-Layout)
 `σy`              | `NumLock` `Ctrl` `+` `4`
 
 
-### Constants
-
-Constant | Unicode      | Code (hex)
--------- | ------------ | ----------
-`c`      |              | `10`
-`g`      |              | `04`
-`G`      |              | `12`
-`Vm`     |              | `f3 06`
-`NA`     |              | `d1 0f`
-`R\oo`   |              | `ef 1e`
-`eV`     |              | `03 f3`
-`me`     |              | `06 03`
-`mp`     |              | `06 08`
-`mn`     |              | `06 07`
-`m\Gm`   |              | `06 8f`
-`k`      |              | `13`
-`h`      |              | `05`
-`\h-`    |              | `17`
-`\O/0`   |              | `1b 15`
-`a0`     |              | `d8 15`
-`\Ge0`   |              | `1f 15`
-`R`      |              | `14`
-`F`      |              | `11`
-`u`      |              | `e3`
-`\Gm0`   |              | `8f 15`
-`\GmB`   |              | `8f c5`
-`\GmN`   |              | `8f d1`
-`\Gmp`   |              | `8f 08`
-`\Gme`   |              | `8f 03`
-`\Gmn`   |              | `8f 07`
-`\Gm\Gm` |              | `8f 8f`
-`re`     |              | `09 03`
-`Z0`     |              | `f7 15`
-`\Glc`   |              | `1a 02`
-`\Glcn`  |              | `1a 02 07`
-`\Glcp`  |              | `1a 02 08`
-`\Ga`    |              | `19`
-`\Gs`    |              | `9d`
-`t`      |              | `18`
-`atm`    |              | `a7 0a 06`
-`\Ggp`   |              | `1c 08`
-`C1`     |              | `c6 b8`
-`C2`     |              | `c6 b9`
-`G0`     |              | `ca 15`
-`e`      |              | `03`
-`^`      | `&#x005E;`   | `5e`
-` `      |              | `20`
-`\x-`    | `x&#x0304;`  | `af`
-`\y-`    | `y&#x0304;`  | `b0`
-`\^o`    | `&#x00B0;`   | `94`
-`\^2`    | `&#x00B2;`   | `91`
-`\.x`    | `&#x00D7;`   | `82`
-`\:-`    | `&#x00F7;`   | `81`
-`\y^`    | `&#x0177;`   | `b2`
-`n`      |              | `80`
-`r`      |              | `ab`
-`m`      |              | `b3`
-`b`      |              | `7b`
-`d`      |              | `FC`
-`h`      |              | `eb`
-`o`      |              | `60`
-`b`      |              | `5c`
-`\x^`    | `x&#x0302;`  | `b1`
-`\GS`    | `&#x03A3;`   | `85`
-`\Gh`    | `&#x03B8;`   | `9e`
-`\pi`    | `&#x03C0;`   | `87`
-`\Gs`    | `&#x03C3;`   | `ae`
-`\->`    | `&#x2192;`   | `8d`
-`\∣>`    | `&#x25BA;`   | `ff`
-`i`      | `&#x1D4BE;`  | `ec`
-`sx`     |              | `7d 8e`
-`sy`     |              | `7d 8c`
-
 ## Assembler 
 
 ### Operation Translations
@@ -474,7 +401,7 @@ Operation | Instruction | Description
 
 ### Assembler Trigraphs
 
-Assembler Trigraphs for ASCII output
+Assembler Trigraphs for plaintext output
 
 Display   | Trigraph  | Description
 --------- | --------- | ---------------
@@ -513,13 +440,12 @@ Display   | Trigraph  | Description
 `⮢`       | `\<+`     | Shift Right \*
 `⮣`       | `\+>`     | Shift Left \*
 `h̄`      | `\h-`     | h-bar \*
-`𝒾`       | `\im`     | Mathematical i \*
+`𝒾`       | `\im`     | Mathematical i
 `˟`       | `\^x`     | sup-x \*
-`x̂`      | `\x^`     | x-hat \*
-`ŷ`       | `\y^`     | y-hat \*
-`ȳ`       | `\y-`     | y-bar \*
->\* non official HP trigraph sequence
-
+`x̂`      | `\x^`     | x-hat
+`ŷ`       | `\y^`     | y-hat
+`ȳ`       | `\y-`     | y-bar
+>\* non EQN trigraph sequences
 
 
 ## Links (Wikipedia)
