@@ -657,6 +657,7 @@ Constant  | Trigraph    | Code (hex)
 `C1`      | `\^C\^1`    | `c6 b8`
 `C2`      | `\^C\^2`    | `c6 b9`
 `G0`      | `\^G\021`   | `ca 15`
+`e`       | `\^e`       | `03`
 
 
 ## Equation Character
@@ -749,8 +750,9 @@ Char    | Trigraph  | Code      | Description
 `,`     | `\;,`     | `fd`      | comma `,` for tuple in function
 `►`     | `\∣>`     | `ff`      | `STO` in mode algebraic
 
+
 ### Trigraph shortcuts
- 
+
 Trigraph  | Char  | Code
 --------- | ----- | ----
 `\092`    | `b`   | `5c`
