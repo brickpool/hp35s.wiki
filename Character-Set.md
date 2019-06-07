@@ -39,7 +39,7 @@
     <td><sup>w</sup><br>02B7<br>\^w</td>
     <td><sup>x</sup><br>02E3<br>\^x</td>
     <td><sup>y</sup><br>02B8<br>\^y</td>
-    <td><span title="&lt;sup&gt;&lt;sub&gt;A&lt;/sub&gt;&lt;/sup&gt;">&nbsp;<sup><sub>A</sub></sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;&amp;#x1D00;&lt;/sup&gt;">&nbsp;<sup><sub>A</sub></sup></span><br><br>&nbsp;</td>
   </tr>
   <tr>
     <!-- 0x10 -->
@@ -192,7 +192,7 @@
     <td>&Sigma;<br>03A3<br>\GS</td>
     <td><span title="&amp;rtrif;">&#x25B8;</span><br>25B8<br>&nbsp;</td>
     <td>&pi;<br>03C0<br>\pi</td>
-    <td>&#x220E;<br>220E<br>\[]</td>
+    <td>&#x220E;<br>220E<br>&nbsp;</td>
     <td>&le;<br>2264<br>\&lt;=</td>
     <td>&ge;<br>2265<br>\&gt;=</td>
     <td>&ne;<br>2260<br>\=/</td>
@@ -231,13 +231,13 @@
     <td><span title="&lt;sup&gt;&amp;gt;&lt;/sup&gt;"><sup>&gt;</sup></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&amp;ge;&lt;/sup&gt;"><sup>&ge;</sup></span><br><br>&nbsp;</td>
     <td>~<br>002C<br>&nbsp;</td>
-    <td><sup>a</sup><br>1D43<br>\^a</td>
+    <td><sup>a</sup><br>1D45<br>&nbsp;</td>
     <td><sup>=</sup><br>207C<br>\^=</td>
     <td>&nbsp;<sub>x</sub><br>2093<br>\_x</td>
     <td>&Delta;<br>0394<br>\GD</td>
     <td><span title="Correlation coefficient">r</span><br>1D69B<br>&nbsp;</td>
     <td><span title="d/d"><sup><sup>d</sup>&frasl;<sub>d</sub></sub></span><br><br>&nbsp;</td>
-    <td><sub>,</sub>(<br><br>&nbsp;</td>
+    <td><sub>,</sub>(<br><br>\,(</td>
     <td>&sigma;<br>03C3<br>\Gs</td>
     <td>x&#x0304;<br><br>\x-</td>
   </tr>
@@ -292,29 +292,29 @@
     <td><span title="Mathematical monospace capital T">&#x1D683;</span><br>1D683<br>&nbsp;</td>
     <td><span title="Mathematical monospace capital P">&#x1D67F;</span><br>1D67F<br>&nbsp;</td>
     <td><sup>m</sup><br><br>&nbsp;</td>
-    <td><sup>a</sup><br><br>&nbsp;</td>
+    <td><sup>a</sup><br>1D43<br>\^a</td>
     <td>z<br>007A<br>&nbsp;</td>
     <td>&nbsp;<sub>p</sub><br>209A<br>\_p</td>
     <td>*<br>002A<br>&nbsp;</td>
     <td>&uarr;<br>2191<br>\|^</td>
     <td>&darr;<br>2192<br>\|v</td>
     <td>&#x2019;<br>2019<br>&nbsp;</td>
-    <td>)<sub>,</sub><br><br>&nbsp;</td>
+    <td>)<sub>,</sub><br><br>\),</td>
   </tr>
   <tr>
     <!-- 0xE0 -->
     <td><b>E_<br><br>224</b></td>
-    <td><b>,</b><br>275B<br>&nbsp;</td>
+    <td><b>,</b><br>275B<br>\^,</td>
     <td>Y&#x0331;<br><br>\Y_</td>
     <td><sup>.</sup><br><br>\^.</td>
     <td><sup>u</sup><br>1D58<br>\^u</td>
-    <td><strong>(</strong><br>276A<br>&nbsp;</td>
-    <td><strong>)</strong><br>2769<br>&nbsp;</td>
+    <td><strong>(</strong><br>276A<br>\;(</td>
+    <td><strong>)</strong><br>2769<br>\;)</td>
     <td><span title="&lt;sup&gt;&lt;sup&gt;b&lt;/sup&gt;&lt;/sup&gt;"><sup>b</sup></span><br><br>&nbsp;</td>
-    <td><small><strong>E</strong></small><br><br>&nbsp;</td>
+    <td><small><strong>E</strong></small><br>1D07<br>&nbsp;</td>
     <td><span title="&lt;sup&gt;x&amp;#x0302;&lt;/sup&gt;"><sup>x&#x0302;</sup></span><br><br>&nbsp;</td>
     <td><span title="&lt;sup&gt;&amp;ycirc;&lt;/sup&gt;"><sup>y&#x0302;</sup></span><br><br>&nbsp;</td>
-    <td><span title="&lt;sup&gt;?;&lt;/sup&gt;"><sup>?</sup></span><br><br>&nbsp;</td>
+    <td><span title="&lt;sup&gt;?;&lt;/sup&gt;"><sup>?</sup></span><br><br>\^?</td>
     <td><span title="base hexadecimal">&#x1D691;</span><br>1D691<br>&nbsp;</td>
     <td><span title="&amp;iscr;">&#x1D4BE;</span><br>1D4BE<br>\im</td>
     <td><sup>P</sup><br>1D3E<br>\^P</td>
@@ -412,21 +412,22 @@ Char | Trigraph \* | Code  | Description
 
 ### Greek alphabet
 
-Char | Trigraph | Code  | Description
----- | -------- | ----- | -----------
-`Δ`  | `\GD`    | `aa`  | Delta
-`Θ`  | `\GH`    | `23`  | Theta
-`Σ`  | `\GS`    | `85`  | Sigma
-`Φ`  | `\O/`    | `1b`  | Phi
-`α`  | `\Ga`    | `19`  | alpha
-`γ`  | `\Gg`    | `1c`  | gamma
-`ε`  | `\Ge`    | `1f`  | epsilon
-`η`  | `\Gn`    | `d4`  | eta
-`θ`  | `\Gh`    | `9e`  | theta
-`λ`  | `\Gl`    | `1a`  | lambda
-`μ`  | `\Gm`    | `8f`  | mu
-`π`  | `\pi`    | `87`  | pi
-`σ`  | `\Gs`    | `ae`  | sigma
+Char | Trigraph | Modern  | Code  | Description
+---- | -------- | ------- | ----- | -----------
+`Δ`  | `\GD`    | `D`     | `aa`  | Delta
+`Θ`  | `\GH`    | `Th`    | `23`  | Theta
+`Σ`  | `\GS`    | `Z` \*  | `85`  | Sigma
+`Φ`  | `\O/`    | `Ph`    | `1b`  | Phi
+`α`  | `\Ga`    | `a`     | `19`  | alpha
+`γ`  | `\Gg`    | `g`     | `1c`  | gamma
+`ε`  | `\Ge`    | `e`     | `1f`  | epsilon
+`η`  | `\Gn`    | `i`     | `d4`  | eta
+`θ`  | `\Gh`    | `t` \*  | `9e`  | theta
+`λ`  | `\Gl`    | `l`     | `1a`  | lambda
+`μ`  | `\Gm`    | `m`     | `8f`  | mu
+`π`  | `\pi`    | `pi` \* | `87`  | pi
+`σ`  | `\Gs`    | `z` \*  | `ae`  | sigma
+> non standard of Modern Greek
 
 ## Mathematical operators
 
@@ -479,7 +480,7 @@ Char                  | Glyph   | Code  | Description
 `),`                  | `\),`   | `df`  | \*
 <strong>`(`</strong>  | `\;(`   | `e4`  | \*
 <strong>`)`</strong>  | `\;)`   | `e5`  | \*
-`E`                   | `\231`  | `e7`  | exponent `E`
+`ᴇ`                   | `\231`  | `e7`  | small capital `E`
 `►`                   | `\∣>`   | `ff`  | `STO` in mode algebraic
 >\* non official HP trigraph sequence
 
@@ -534,7 +535,7 @@ Char | Trigraph | Code  | Description
 `X`  | `\^X`    | `f5`  |
 `Y`  | `\^Y`    | `f6`  |
 `Z`  | `\^Z`    | `f7`  |
-`a`  | `\^a`    | `a7`  |
+`a`  | `\^a`    | `d8`  |
 `b`  | `\^b`    | `01`  |
 `c`  | `\^c`    | `02`  |
 `d`  | `\^d`    | `16`  |
@@ -580,17 +581,17 @@ Char | Trigraph | Code  | Description
 ### Superscript variants
 
 Char | Trigraph | Code  | Description
----- | -------- | ----- | ---------------------------------------------
+---- | -------- | ----- | -------------------------------------------------
 `0`  | `\251`   | `fb`  | superscript subscript `0`
 `-1` | `\146`   | `92`  | double superscript `-1`
 `2`  | `\145`   | `91`  | double superscript `2`
 `3`  | `\180`   | `b4`  | double superscript `3`
-`A`  | `\015`   | `0f`  | superscript subscript `A` (Avogadro constant)
+`A`  | `\015`   | `0f`  | superscript small capital `A` (Avogadro constant)
 `𝔽`  | `\017`   | `11`  | superscript double-struck `F`
 `𝔾`  | `\018`   | `12`  | superscript double-struck `G`
 `ℝ`  | `\020`   | `14`  | superscript double-struck `R`
 `U`  | `\126`   | `7e`  | superscript subscript `U`
-`a`  | `\216`   | `d8`  | variant of `\^a`
+`ɑ`  | `\167`   | `a7`  | variant of `\^a`
 `b`  | `\230`   | `e6`  | variant of `\^b`
 `𝕔`  | `\016`   | `10`  | superscript double-struck `c`
 `m`  | `\215`   | `d7`  | variant of `\^m`
@@ -615,49 +616,49 @@ Char | Trigraph | Code  | Description
 
 ### Constants
 
-Constant  | Trigraph    | Code (hex)
---------- | ----------- | ----------
-`𝕔`       | `\016`      | `10`
-`g`       | `\^g`       | `04`
-`𝔾`       | `\018`      | `12`
-`Vm`      | `\^V\^m`    | `f3 06`
-`NA`      | `\^N\015`   | `d1 0f`
-`R∞`      | `\^R\oo`    | `ef 1e`
-`eV`      | `\^e\^V`    | `03 f3`
-`me`      | `\^m\^e`    | `06 03`
-`mp`      | `\^m\^p`    | `06 08`
-`mn`      | `\^m\^n`    | `06 07`
-`mµ`      | `\^m\Gm`    | `06 8f`
-`k`       | `\^k`       | `13`
-`h`       | `\^h`       | `05`
-`h̄`      | `\023`      | `17`
-`Φ0`      | `\O/\021`   | `1b 15`
-`a0`      | `\^a\021`   | `d8 15`
-`ε0`      | `\Ge\021`   | `1f 15`
-`ℝ`       | `\020`      | `14`
-`𝔽`       | `\017`      | `11`
-`u`       | `\^u`       | `e3`
-`μ0`      | `\Gm\021`   | `8f 15`
-`μB`      | `\Gm\^B`    | `8f c5`
-`μN`      | `\Gm\^N`    | `8f d1`
-`μp`      | `\Gm\^p`    | `8f 08`
-`μe`      | `\Gm\^e`    | `8f 03`
-`μn`      | `\Gm\^n`    | `8f 07`
-`μμ`      | `\Gm\Gm`    | `8f 8f`
-`re`      | `\^r\^n`    | `09 03`
-`Z0`      | `\^Z\021`   | `f7 15`
-`λc`      | `\Gl\^c`    | `1a 02`
-`λcn`     | `\Gl\^c\^n` | `1a 02 07`
-`λcp`     | `\Gl\^c\^p` | `1a 02 08`
-`α`       | `\Ga`       | `19`
-`σ`       | `\157`      | `9d`
-`𝕥`       | `\024`      | `18`
-`atm`     | `\^a\^t\^m` | `a7 0a 06`
-`γp`      | `\Gg\^p`    | `1c 08`
-`C1`      | `\^C\^1`    | `c6 b8`
-`C2`      | `\^C\^2`    | `c6 b9`
-`G0`      | `\^G\021`   | `ca 15`
-`e`       | `\^e`       | `03`
+Constant  | Trigraph      | Code (hex)
+--------- | ------------- | ----------
+`𝕔`       | `\016`        | `10`
+`g`       | `\^g`         | `04`
+`𝔾`       | `\018`        | `12`
+`Vm`      | `\^V\^m`      | `f3 06`
+`NA`      | `\^N\015`     | `d1 0f`
+`R∞`      | `\^R\oo`      | `ef 1e`
+`eV`      | `\^e\^V`      | `03 f3`
+`me`      | `\^m\^e`      | `06 03`
+`mp`      | `\^m\^p`      | `06 08`
+`mn`      | `\^m\^n`      | `06 07`
+`mµ`      | `\^m\Gm`      | `06 8f`
+`k`       | `\^k`         | `13`
+`h`       | `\^h`         | `05`
+`h̄`      | `\023`        | `17`
+`Φ0`      | `\O/\021`     | `1b 15`
+`a0`      | `\^a\021`     | `d8 15`
+`ε0`      | `\Ge\021`     | `1f 15`
+`ℝ`       | `\020`        | `14`
+`𝔽`       | `\017`        | `11`
+`u`       | `\^u`         | `e3`
+`μ0`      | `\Gm\021`     | `8f 15`
+`μB`      | `\Gm\^B`      | `8f c5`
+`μN`      | `\Gm\^N`      | `8f d1`
+`μp`      | `\Gm\^p`      | `8f 08`
+`μe`      | `\Gm\^e`      | `8f 03`
+`μn`      | `\Gm\^n`      | `8f 07`
+`μμ`      | `\Gm\Gm`      | `8f 8f`
+`re`      | `\^r\^n`      | `09 03`
+`Z0`      | `\^Z\021`     | `f7 15`
+`λc`      | `\Gl\^c`      | `1a 02`
+`λcn`     | `\Gl\^c\^n`   | `1a 02 07`
+`λcp`     | `\Gl\^c\^p`   | `1a 02 08`
+`α`       | `\Ga`         | `19`
+`σ`       | `\157`        | `9d`
+`𝕥`       | `\024`        | `18`
+`atm`     | `\167\^t\^m`  | `a7 0a 06`
+`γp`      | `\Gg\^p`      | `1c 08`
+`C1`      | `\^C\^1`      | `c6 b8`
+`C2`      | `\^C\^2`      | `c6 b9`
+`G0`      | `\^G\021`     | `ca 15`
+`e`       | `\^e`         | `03`
 
 
 ## Equation Character
@@ -669,7 +670,7 @@ Following the lists of characters that can be represented by the command EQN.
 Char    | Trigraph  | Code      | Description
 ------- | --------- | --------- | -------------------------------
 `c`     | `\^c`     | `02`      | Constant `λc`
-`e`     | `\^e`     | `03`      | Constant `eV`
+`e`     | `\^e`     | `03`      | Constant `e`
 `g`     | `\^g`     | `04`      | Constant `g`
 `h`     | `\^h`     | `05`      | Constant `h`
 `m`     | `\^m`     | `06`      | Constant `me`
@@ -711,7 +712,7 @@ Char    | Trigraph  | Code      | Description
 `b`     | `\_b`     | `7b`      | Linear regression `b`
 `s`     | `\125`    | `7d`      | Standard Deviation `s`
 `𝚗`     | `\128`    | `80`      | Summation statistics `n`
-`÷`     | `\:-`     | `81`      | Sivision sign
+`÷`     | `\:-`     | `81`      | Division sign
 `×`     | `\.x`     | `82`      | Multiplication sign
 `Σ`     | `\GS`     | `85`      | Summation statistics `Σ𝑥`
 `π`     | `\pi`     | `87`      | Greek small pi `π`
@@ -723,7 +724,7 @@ Char    | Trigraph  | Code      | Description
 `°`     | `\^o`     | `94`      | Degree `→°F`
 `σ`     | `\157`    | `9d`      | Constant `σ`
 `θ`     | `\Gh`     | `9e`      | Complex small theta `θ`
-`a`     | `\^a`     | `a7`      | Constant `atm`
+`a`     | `\167`    | `a7`      | Constant `atm`
 `𝚛`     | `\171`    | `ab`      | Linear regression `r`
 `σ`     | `\Gs`     | `ae`      | Standard Deviation `σ𝑥`
 `x̄`    | `\x-`     | `af`      | Mean `x̄`
@@ -758,18 +759,80 @@ Trigraph  | Char  | Code
 `\092`    | `b`   | `5c`
 `\096`    | `o`   | `60`
 `\125`    | `s`   | `7d`
+`\128`    | `n`   | `80`
 `\:-`     | `/`   | `81`
 `\.x`     | `*`   | `82`
 `\_y`     | `y`   | `8c`
 `\_x`     | `x`   | `8e`
-`\Gh`     | `t`   | `9e`
 `\171`    | `r`   | `ab`
-`\Gs`     | `z`   | `ae`
 `\179`    | `m`   | `b3`
 `\_w`     | `w`   | `c1`
-`\^u`     | `u`   | `e3`
 `\231`    | `e`   | `e7`
 `\235`    | `h`   | `eb`
 `\im`     | `i`   | `ec`
 `\252`    | `d`   | `fc`
 `\;,`     | `,`   | `fd`
+
+
+## Translations
+
+### Display or Key Translation
+Display   | RPL       | Unicode       | HTML              | TeX
+--------- | --------- | ------------- | ----------------- | ----------------------
+`<`       |           | `&#x003C;`    | `&lt;`            | `<`
+`>`       |           | `&#x003E;`    | `&gt;`            | `>`
+`^`       | `^`       | `&#x005E;`    | `&circ;`          | `\^`
+` `       | ` `       | `&#x00A0;`    | `&nbsp;`          | `\ `
+`h̄`      |           | `h&#x0304;`   | `h&macr;`         | `\=h`
+`x̄`      | `\x-`     | `x&#x0304;`   | `x&macr;`         | `\=x`
+`ȳ`       |           | `y&#x0304;`   | `y&macr;`         | `\=y`
+`°`       | `\^o`     | `&#x00B0;`    | `&deg;`           | `^\circ`
+`x²`      | `x\178`   | `x&#x00B2;`   | `x&sup2;`         | `x\textsuperscript{2}`
+`×`       | `\.x`     | `&#x00D7;`    | `&times;`         | `\times`
+`÷`       | `\:-`     | `&#x00F7;`    | `&divide;`        | `\div`
+`ŷ`       |           | `&#x0177;`    | `&ycirc;`         | `\^y`
+`10˟`     |           | `10&#x02E3;`  | `10<sup>x<\sup>`  | `10\textsuperscript{x}`
+`e˟`      |           | `e&#x02E3;`   | `e<sup>x<\sup>`   | `e\textsuperscript{x}`
+`y˟`      |           | `y&#x02E3;`   | `y<sup>x<\sup>`   | `y\textsuperscript{x}`
+`x̂`      |           | `x&#x0302;`   |                   | `\^x`
+`∑`       | `\GS`     | `&#x03A3;`    | `&Sigma;`         | `\Sigma`
+`ϕ`       | `\O/`     | `&#x03A6;`    | `&Phi;`           | `\Phi`
+`α`       | `\Ga`     | `&#x03B1;`    | `&alpha;`         | `\alpha`
+`γ`       | `\Gg`     | `&#x03B3;`    | `&gamma;`         | `\gamma`
+`ε`       | `\Ge`     | `&#x03B5;`    | `&epsilon;`       | `\epsilon`
+`θ`       | `\Gh`     | `&#x03B8;`    | `&theta;`         | `\theta`
+`λ`       | `\Gl`     | `&#x03BB;`    | `&lambda;`        | `\lambda`
+`µ`       | `\Gm`     | `&#x03BC;`    | `&micro;`         | `\mu`
+`π`       | `\pi`     | `&#x03C0;`    | `&pi;`            | `\pi`
+`σ`       | `\Gs`     | `&#x03C3;`    | `&sigma;`         | `\sigma`
+`←`       | `\<-`     | `&#x2190;`    | `&larr;`          | `\leftarrow`
+`↑`       | `\∣^`     | `&#x2191;`    | `&uarr;`          | `\uparrow`
+`→`       | `\->`     | `&#x2192;`    | `&rarr;`          | `\rightarrow`
+`↓`       | `\∣v`     | `&#x2193;`    | `&darr;`          | `\downarrow`
+`⮢`       |           | `&#x21B0;`    | `&lsh;`           | `\Lsh`
+`⮣`       |           | `&#x21B1;`    | `&rsh;`           | `\Rsh`
+`⇦`       |           | `&#x21E6;`    |                   |
+`∞`       | `\oo`     | `&#x221E;`    | `&infin;`         | `\infty`
+`∧`       |           | `&#x2227;`    | `&wedge;`         | `\wedge`
+`∨`       |           | `&#x2228;`    | `&vee;`           | `\vee`
+`≠`       | `\=/`     | `&#x2260;`    | `&ne;`            | `\neq`
+`≤`       | `\<=`     | `&#x2264;`    | `&le;`            | `\leq`
+`≥`       | `\>=`     | `&#x2265;`    | `&ge;`            | `\geq`
+`√x`      | `\v/x`    | `&#x221A;x`   | `&radic;x`        | `\sqrt{x}`
+`x√y`     | `x\v/y`   | `x&#x221A;y`  | `x&radic;y`       | `\sqrt[x]{y}`
+`ʃ`       | `\.S`     | `&#x222B;`    | `&int;`           | `\int`
+`►`       | `\∣>`     | `&#x25BA;`    |                   | `\blacktriangleright`
+`🄲`       | `\CC`     | `&#x1F132;`   |                   | `\mathsf{C}`
+`𝒾`       | `i`       | `&#x1D4BE;`   | `&iscr;`          | `\imath`
+
+
+## Links
+- [Mathematical operators and symbols in Unicode](https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode)
+- [RPL character set](https://en.wikipedia.org/wiki/RPL_character_set)
+- [Help:Displaying a formula](https://en.wikipedia.org/wiki/Help:Displaying_a_formula) with Tex
+- [Physical constant](https://en.wikipedia.org/wiki/Physical_constant)
+- [List of XML and HTML character entity references](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references)
+- [Unicode subscripts and superscripts](https://en.wikipedia.org/wiki/Unicode_subscripts_and_superscripts)
+- [How to find the unicode of the subscript alphabet?](https://stackoverflow.com/a/44473979)
+- [Small caps in Unicode](https://en.wikipedia.org/wiki/Small_caps#Unicode)
+- (Romanization of Greek)[https://en.wikipedia.org/wiki/Romanization_of_Greek]
