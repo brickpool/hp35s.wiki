@@ -204,7 +204,8 @@ Operation         | Win-Keyboard
 `71,000` `1,000`  | `Shift` `←` `7`
 `81000` `1000`    | `Shift` `←` `8`
 `9x𝒾y` `x𝒾y`      | `Shift` `←` `9`
-`10rθa` `rθa`     | `Shift` `←` `←` `Enter`
+`10rθa` `rθa`     | `Shift` `←` `↓` `↓` `↓` `↓` `→` `Enter`
+`11x+y𝒾` `x+y𝒾`   | `Shift` `←` `←` `Enter`
 `CONST`           | `Shift` `→`
 `MEM`             | `Shift` `↓`
 `1VAR`            | `Shift` `↓` `1`

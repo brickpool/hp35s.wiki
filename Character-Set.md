@@ -645,7 +645,7 @@ Constant  | Trigraph      | Code (hex)
 `μe`      | `\Gm\^e`      | `8f 03`
 `μn`      | `\Gm\^n`      | `8f 07`
 `μμ`      | `\Gm\Gm`      | `8f 8f`
-`re`      | `\^r\^n`      | `09 03`
+`re`      | `\^r\^e`      | `09 03`
 `Z0`      | `\^Z\021`     | `f7 15`
 `λc`      | `\Gl\^c`      | `1a 02`
 `λcn`     | `\Gl\^c\^n`   | `1a 02 07`
@@ -835,4 +835,4 @@ Display   | RPL       | Unicode       | HTML              | TeX
 - [Unicode subscripts and superscripts](https://en.wikipedia.org/wiki/Unicode_subscripts_and_superscripts)
 - [How to find the unicode of the subscript alphabet?](https://stackoverflow.com/a/44473979)
 - [Small caps in Unicode](https://en.wikipedia.org/wiki/Small_caps#Unicode)
-- (Romanization of Greek)[https://en.wikipedia.org/wiki/Romanization_of_Greek]
+- [Romanization of Greek](https://en.wikipedia.org/wiki/Romanization_of_Greek)

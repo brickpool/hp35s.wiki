@@ -232,49 +232,49 @@ co: constant 00..28h
 00: always 00
 ```
 
-Instruction | Opcode (hex) | Description
------------ | ------------ | -----------------------------------
-`c`         | `80 00 00`   | Speed of light in vacuum
-`g`         | `80 01 00`   | Standard acceleration of gravity
-`G`         | `80 02 00`   | Gravitation constant
-`Vm`        | `80 03 00`   | Molar volume of ideal gas
-`NA`        | `80 04 00`   | Avogadro constant
-`R\oo`      | `80 05 00`   | Rydberg constant
-`eV`        | `80 06 00`   | Elementary charge
-`me`        | `80 07 00`   | Electron mass
-`mp`        | `80 08 00`   | Proton mass
-`mn`        | `80 09 00`   | Neutron mass
-`m\Gm`      | `80 0a 00`   | Muon mass
-`k`         | `80 0b 00`   | Boltzmann constant
-`h`         | `80 0c 00`   | Planck constant
-`\h-`       | `80 0d 00`   | Planck constant over 2 pi
-`\O/0`      | `80 0e 00`   | Magnetic flux quantum
-`a0`        | `80 0f 00`   | Bohr radius
-`\Ge0`      | `80 10 00`   | Electric constant
-`R`         | `80 11 00`   | Molar gas constant
-`F`         | `80 12 00`   | Faraday constant
-`u`         | `80 13 00`   | Atomic mass constant
-`\Gm0`      | `80 14 00`   | Magnetic constant
-`\GmB`      | `80 15 00`   | Bohr magneton
-`\GmN`      | `80 16 00`   | Nuclear magneton
-`\Gmp`      | `80 17 00`   | Proton magnetic moment
-`\Gme`      | `80 18 00`   | Electron magnetic moment
-`\Gmn`      | `80 19 00`   | Neutron magnetic moment
-`\Gm\Gm`    | `80 1a 00`   | Muon magnetic moment
-`re`        | `80 1b 00`   | Classical electron radius
-`Z0`        | `80 1c 00`   | Characteristic impendence of vacuum
-`\Glc`      | `80 1d 00`   | Compton wavelength
-`\Glcn`     | `80 1e 00`   | Neutron Compton wavelength
-`\Glcp`     | `80 1f 00`   | Proton Compton wavelength
-`\Ga`       | `80 20 00`   | Fine structure constant
-`\Gs`       | `80 21 00`   | Stefan–Boltzmann constant
-`t`         | `80 22 00`   | Celsius temperature
-`atm`       | `80 23 00`   | Standard atmosphere
-`\Ggp`      | `80 24 00`   | Proton gyromagnetic ratio
-`C1`        | `80 25 00`   | First radiation constant
-`C2`        | `80 26 00`   | Second radiation constant
-`G0`        | `80 27 00`   | Conductance quantum
-`e`         | `80 28 00`   | Natural constant
+Instruction   | Opcode (hex) | Description
+------------- | ------------ | -----------------------------------
+`\016`        | `80 00 00`   | Speed of light in vacuum
+`\^g`         | `80 01 00`   | Standard acceleration of gravity
+`\018`        | `80 02 00`   | Gravitation constant
+`\^V\^m`      | `80 03 00`   | Molar volume of ideal gas
+`\^N\015`     | `80 04 00`   | Avogadro constant
+`\^R\oo`      | `80 05 00`   | Rydberg constant
+`\^e\^V`      | `80 06 00`   | Elementary charge
+`\^m\^e`      | `80 07 00`   | Electron mass
+`\^m\^p`      | `80 08 00`   | Proton mass
+`\^m\^n`      | `80 09 00`   | Neutron mass
+`\^m\Gm`      | `80 0a 00`   | Muon mass
+`\^k`         | `80 0b 00`   | Boltzmann constant
+`\^h`         | `80 0c 00`   | Planck constant
+`\023`        | `80 0d 00`   | Planck constant over 2 pi
+`\O/\021`     | `80 0e 00`   | Magnetic flux quantum
+`\^a\021`     | `80 0f 00`   | Bohr radius
+`\Ge\021`     | `80 10 00`   | Electric constant
+`\020`        | `80 11 00`   | Molar gas constant
+`\017`        | `80 12 00`   | Faraday constant
+`\^u`         | `80 13 00`   | Atomic mass constant
+`\Gm\021`     | `80 14 00`   | Magnetic constant
+`\Gm\^B`      | `80 15 00`   | Bohr magneton
+`\Gm\^N`      | `80 16 00`   | Nuclear magneton
+`\Gm\^p`      | `80 17 00`   | Proton magnetic moment
+`\Gm\^e`      | `80 18 00`   | Electron magnetic moment
+`\Gm\^n`      | `80 19 00`   | Neutron magnetic moment
+`\Gm\Gm`      | `80 1a 00`   | Muon magnetic moment
+`\^r\^e`      | `80 1b 00`   | Classical electron radius
+`\^Z\021`     | `80 1c 00`   | Characteristic impendence of vacuum
+`\Gl\^c`      | `80 1d 00`   | Compton wavelength
+`\Gl\^c\^n`   | `80 1e 00`   | Neutron Compton wavelength
+`\Gl\^c\^p`   | `80 1f 00`   | Proton Compton wavelength
+`\Ga`         | `80 20 00`   | Fine structure constant
+`\157`        | `80 21 00`   | Stefan–Boltzmann constant
+`\024`        | `80 22 00`   | Celsius temperature
+`\167\^t\^m`  | `80 23 00`   | Standard atmosphere
+`\Gg\^p`      | `80 24 00`   | Proton gyromagnetic ratio
+`\^C\^1`      | `80 25 00`   | First radiation constant
+`\^C\^2`      | `80 26 00`   | Second radiation constant
+`\^G\021`     | `80 27 00`   | Conductance quantum
+`\^e`         | `80 28 00`   | Natural constant
 
 ### Equation
 
