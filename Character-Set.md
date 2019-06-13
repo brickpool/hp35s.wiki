@@ -653,7 +653,7 @@ Constant  | Trigraph      | Code (hex)
 `α`       | `\Ga`         | `19`
 `σ`       | `\157`        | `9d`
 `𝕥`       | `\024`        | `18`
-`atm`     | `\167\^t\^m`  | `a7 0a 06`
+`ɑtm`     | `\167\^t\^m`  | `a7 0a 06`
 `γp`      | `\Gg\^p`      | `1c 08`
 `C1`      | `\^C\^1`      | `c6 b8`
 `C2`      | `\^C\^2`      | `c6 b9`
@@ -676,9 +676,9 @@ Char    | Trigraph  | Code      | Description
 `m`     | `\^m`     | `06`      | Constant `me`
 `n`     | `\^n`     | `07`      | Constant `mn`
 `p`     | `\^p`     | `08`      | Constant `mp`
-`A`     | `\015`    | `0f`      | Constant `NA`
 `r`     | `\^r`     | `09`      | Constant `re`
 `t`     | `\^t`     | `0a`      | Constant `atm`
+`A`     | `\015`    | `0f`      | Constant `NA`
 `𝕔`     | `\016`    | `10`      | Constant `𝕔`
 `𝔽`     | `\017`    | `11`      | Constant `𝔽`
 `𝔾`     | `\018`    | `12`      | Constant `𝔾`
@@ -724,7 +724,7 @@ Char    | Trigraph  | Code      | Description
 `°`     | `\^o`     | `94`      | Degree `→°F`
 `σ`     | `\157`    | `9d`      | Constant `σ`
 `θ`     | `\Gh`     | `9e`      | Complex small theta `θ`
-`a`     | `\167`    | `a7`      | Constant `atm`
+`ɑ`     | `\167`    | `a7`      | Constant `atm`
 `𝚛`     | `\171`    | `ab`      | Linear regression `r`
 `σ`     | `\Gs`     | `ae`      | Standard Deviation `σ𝑥`
 `x̄`    | `\x-`     | `af`      | Mean `x̄`
@@ -776,54 +776,110 @@ Trigraph  | Char  | Code
 
 ## Translations
 
-### Display or Key Translation
-Display   | RPL       | Unicode       | HTML              | TeX
---------- | --------- | ------------- | ----------------- | ----------------------
-`<`       |           | `&#x003C;`    | `&lt;`            | `<`
-`>`       |           | `&#x003E;`    | `&gt;`            | `>`
-`^`       | `^`       | `&#x005E;`    | `&circ;`          | `\^`
-` `       | ` `       | `&#x00A0;`    | `&nbsp;`          | `\ `
-`h̄`      |           | `h&#x0304;`   | `h&macr;`         | `\=h`
-`x̄`      | `\x-`     | `x&#x0304;`   | `x&macr;`         | `\=x`
-`ȳ`       |           | `y&#x0304;`   | `y&macr;`         | `\=y`
-`°`       | `\^o`     | `&#x00B0;`    | `&deg;`           | `^\circ`
-`x²`      | `x\178`   | `x&#x00B2;`   | `x&sup2;`         | `x\textsuperscript{2}`
-`×`       | `\.x`     | `&#x00D7;`    | `&times;`         | `\times`
-`÷`       | `\:-`     | `&#x00F7;`    | `&divide;`        | `\div`
-`ŷ`       |           | `&#x0177;`    | `&ycirc;`         | `\^y`
-`10˟`     |           | `10&#x02E3;`  | `10<sup>x<\sup>`  | `10\textsuperscript{x}`
-`e˟`      |           | `e&#x02E3;`   | `e<sup>x<\sup>`   | `e\textsuperscript{x}`
-`y˟`      |           | `y&#x02E3;`   | `y<sup>x<\sup>`   | `y\textsuperscript{x}`
-`x̂`      |           | `x&#x0302;`   |                   | `\^x`
-`∑`       | `\GS`     | `&#x03A3;`    | `&Sigma;`         | `\Sigma`
-`ϕ`       | `\O/`     | `&#x03A6;`    | `&Phi;`           | `\Phi`
-`α`       | `\Ga`     | `&#x03B1;`    | `&alpha;`         | `\alpha`
-`γ`       | `\Gg`     | `&#x03B3;`    | `&gamma;`         | `\gamma`
-`ε`       | `\Ge`     | `&#x03B5;`    | `&epsilon;`       | `\epsilon`
-`θ`       | `\Gh`     | `&#x03B8;`    | `&theta;`         | `\theta`
-`λ`       | `\Gl`     | `&#x03BB;`    | `&lambda;`        | `\lambda`
-`µ`       | `\Gm`     | `&#x03BC;`    | `&micro;`         | `\mu`
-`π`       | `\pi`     | `&#x03C0;`    | `&pi;`            | `\pi`
-`σ`       | `\Gs`     | `&#x03C3;`    | `&sigma;`         | `\sigma`
-`←`       | `\<-`     | `&#x2190;`    | `&larr;`          | `\leftarrow`
-`↑`       | `\∣^`     | `&#x2191;`    | `&uarr;`          | `\uparrow`
-`→`       | `\->`     | `&#x2192;`    | `&rarr;`          | `\rightarrow`
-`↓`       | `\∣v`     | `&#x2193;`    | `&darr;`          | `\downarrow`
-`⮢`       |           | `&#x21B0;`    | `&lsh;`           | `\Lsh`
-`⮣`       |           | `&#x21B1;`    | `&rsh;`           | `\Rsh`
-`⇦`       |           | `&#x21E6;`    |                   |
-`∞`       | `\oo`     | `&#x221E;`    | `&infin;`         | `\infty`
-`∧`       |           | `&#x2227;`    | `&wedge;`         | `\wedge`
-`∨`       |           | `&#x2228;`    | `&vee;`           | `\vee`
-`≠`       | `\=/`     | `&#x2260;`    | `&ne;`            | `\neq`
-`≤`       | `\<=`     | `&#x2264;`    | `&le;`            | `\leq`
-`≥`       | `\>=`     | `&#x2265;`    | `&ge;`            | `\geq`
-`√x`      | `\v/x`    | `&#x221A;x`   | `&radic;x`        | `\sqrt{x}`
-`x√y`     | `x\v/y`   | `x&#x221A;y`  | `x&radic;y`       | `\sqrt[x]{y}`
-`ʃ`       | `\.S`     | `&#x222B;`    | `&int;`           | `\int`
-`►`       | `\∣>`     | `&#x25BA;`    |                   | `\blacktriangleright`
-`🄲`       | `\CC`     | `&#x1F132;`   |                   | `\mathsf{C}`
-`𝒾`       | `i`       | `&#x1D4BE;`   | `&iscr;`          | `\imath`
+### EQN Translations
+
+Char      | RPL       | Unicode             | (Markdown inline) HTML    | Plain
+--------- | --------- | ------------------- | ------------------------- | -------
+`c`       | `\^c` \*  | `&#x1D9C;`          | `<sup>c</sup>`            | `^c`     
+`e`       | `\^e` \*  | `&#x1D49;`          | `<sup>e</sup>`            | `^e`
+`g`       | `\^g` \*  | `&#x1D4D;`          | `<sup>g</sup>`            | `^g`
+`h`       | `\^h` \*  | `&#x02B0;`          | `<sup>h</sup>`            | `^h`
+`m`       | `\^m` \*  | `&#x1D50;`          | `<sup>m</sup>`            | `^m`
+`n`       | `\^n` \*  | `&#x207F;`          | `<sup>n</sup>`            | `^n`
+`p`       | `\^p` \*  | `&#x1D56;`          | `<sup>p</sup>`            | `^p`
+`r`       | `\^r` \*  | `&#x02B3;`          | `<sup>r</sup>`            | `^r`
+`t`       | `\^t` \*  | `&#x1D57;`          | `<sup>t</sup>`            | `^t`
+`A`       | `\015`    | `&#x1D00;`          | `<sup><sub>A</sub></sup>` | `^A`
+`𝕔`       | `\016`    | `&#x1D554;`         | `<sup>&copf;</sup>`       | `c`
+`𝔽`       | `\017`    | `&#x1D53D;`         | `<sup>&Fopf;</sup>`       | `F`
+`𝔾`       | `\018`    | `&#x1D53E;`         | `<sup>&Gopf;</sup>`       | `G`
+`k`       | `\^k` \*  | `&#x1D4F;`          | `<sup>k</sup>`            | `^k`
+`ℝ`       | `\020`    | `&#x211D;`          | `<sup>&Ropf;</sup>`       | `R`
+`0`       | `\021`    | `&#x1D52;`          | `<sup>o</sup>`            | `^o`
+`h̄`      | `\023`    | `&#x02B0;&#x0304;`  | `<sup>&hbar;</sup>`       | `h`
+`𝕥`       | `\024`    | `&#x1D565;`         | `<sup>&topf;<sup>`        | `t`
+`α`       | `\Ga`     | `&#x03B1;`          | `&alpha;`                 | `a`
+`λ`       | `\Gl`     | `&#x03BB;`          | `&lambda;`                | `l`
+`ϕ`       | `\O/`     | `&#x03A6;`          | `&Phi;`                   | `Ph`
+`γ`       | `\Gg`     | `&#x03B3;`          | `&gamma;`                 | `g`
+`∞`       | `\oo`     | `&#x221E;`          | `&infin;`                 | `oo`
+`ε`       | `\Ge`     | `&#x03B5;`          | `&epsilon;`               | `e`
+` `       | ` `       | `&#x00A0;`          | `&nbsp;`                  | ` `
+`-`       | `\^-` \*  | `&#x207B;`          | `<sup>-</sup>`            | `^-`
+`𝚋`       | `\092`    | `&#x1D68B;`         | `b`                       | `b`
+`^`       | `^`       | `&#x005E;`          | `&circ;`                  | `^`
+`o`       | `\096`    | `&#x006F;`          | `o`                       | `o`
+`b`       | `\_b` \*  | `&#x0062;`          | `<sub>b</sub>`            | `b`
+`s`       | `\125`    | `&#x0073;`          | `s`                       | `s`
+`𝚗`       | `\128`    | `&#x1D697;`         | `n`                       | `n`
+`÷`       | `\:-`     | `&#x00F7;`          | `&divide;`                | `/`
+`×`       | `\.x`     | `&#x00D7;`          | `&times;`                 | `*`
+`∑`       | `\GS`     | `&#x03A3;`          | `&Sigma;`                 | `Z`
+`π`       | `\pi`     | `&#x03C0;`          | `&pi;`                    | `pi`
+`y`       | `\_y` \*  | `&#x0079;`          | `<sub>y</sub>`            | `y`
+`→`       | `\->`     | `&#x2192;`          | `&rarr;`                  | `->`
+`𝑥`       | `\_x` \*  | `&#x2093;`          | `<sub>x</sub>`            | `x`
+`µ`       | `\Gm`     | `&#x03BC;`          | `&mu;`                    | `m`
+`²`       | `\145`    | `x&#x00B2;`         | `&sup2;`                  | `^2`
+`°`       | `\^o`     | `&#x00B0;`          | `&deg;`                   | `^o`
+`σ`       | `\157`    | `&#x03C3;`          | `<sup>&sigma;</sup>`      | `^z`
+`θ`       | `\Gh`     | `&#x03B8;`          | `&theta;`                 | `t`
+`ɑ`       | `\167`    | `&#x1D45;`          | `<sup>&alpha;</sup>`      | `^a`
+`𝚛`       | `\171`    | `&#x1D69B;`         | `r`                       | `r`
+`σ`       | `\Gs`     | `&#x03C3;`          | `&sigma;`                 | `z`
+`x̄`      | `\x-`     | `x&#x0304;`         | `x&x0304;`                | `x`
+`ȳ`       | `\y-` \*  | `&#x0233;`          | `y&x0304;`                | `y`
+`x̂`      | `\x^` \*  | `x&#x0302;`         | `x&x0302;                 | `x`
+`ŷ`       | `\y^` \*  | `&#x0177;`          | `&ycirc;`                 | `y`
+`𝚖`       | `\179`    | `&#x1D696;`         | `m`                       | `m`
+`1`       | `\^1` \*  | `&#x00B9;`          | `<sup>1</sup>`            | `^1`
+`2`       | `\^2` \*  | `&#x00B2;`          | `<sup>2</sup>`            | `^2`
+`w`       | `\_w` \*  | `&#x0077;`          | `<sub>w</sub>`            | `w`
+`B`       | `\^B` \*  | `&#x1D2E;`          | `<sup>B</sup>`            | `^B`
+`C`       | `\^C` \*  | `&#x1D04;`          | `<sup>C</sup>`            | `^C`
+`G`       | `\^G` \*  | `&#x1D33;`          | `<sup>G</sup>`            | `^G`
+`N`       | `\^N` \*  | `&#x1D3A;`          | `<sup>N</sup>`            | `^N`
+`a`       | `\^a` \*  | `&#x1D43;`          | `<sup>a</sup>`            | `^a`
+`u`       | `\^u` \*  | `&#x1D58;`          | `<sup>u</sup>`            | `^u`
+`ᴇ`       | `\231`    | `&#x1D07;`          | `e`                       | `e`
+`h`       | `\235`    | `&#x1D691;`         | `h`                       | `h`
+`𝒾`       | `\im` \*  | `&#x1D4BE;`         | `&iscr;`                  | `i`
+`R`       | `\^R` \*  | `&#x1D3F;`          | `<sup>R</sup>`            | `^R`
+`V`       | `\^V` \*  | `&#x2C7D;`          | `<sup>V</sup>`            | `^V`
+`Z`       | `\^Z` \*  | `&#x1D22;`          | `<sup>Z</sup>`            | `^Z`
+`𝚍`       | `\252`    | `&#x1D68D;`         | `d`                       | `d`
+`,`       | `\;,` \*  | `&#xFF0C;`          | `<strong>,<strong>`       | `,`
+`►`       | `\∣>`     | `&#x25BA;`          | `&#x25BA;`                | `>`
+
+
+### Display Translations
+
+Char      | RPL       | Unicode             | (Markdown inline) HTML    | Plain
+--------- | --------- | ------------------- | ------------------------- | -------
+`√x`      | `\v/x`    | `&#x221A;x`         | `&radic;x`                | `sqrt`
+`x√y`     | `x\v/y`   | `x&#x221A;y`        | `x&radic;y`               | `xroot`
+`ʃ`       | `\.S`     | `&#x222B;`          | `&int;`                   | `$`
+`≤`       | `\<=`     | `&#x2264;`          | `&le;`                    | `<=`
+`≥`       | `\>=`     | `&#x2265;`          | `&ge;`                    | `>=`
+`≠`       | `\=/`     | `&#x2260;`          | `&ne;`                    | `!=`
+`←`       | `\<-`     | `&#x2190;`          | `&larr;`                  | `<-`
+`↓`       | `\∣v`     | `&#x2193;`          | `&darr;`                  | `v`
+`↑`       | `\∣^`     | `&#x2191;`          | `&uarr;`                  | `^`
+`˟`       | `\^x`     | `&#x02E3;`          | `<sup>x</sup>`            | `^x`
+
+### Key Translations
+
+Char      | RPL       | Unicode             | (Markdown inline) HTML    | Plain
+--------- | --------- | ------------------- | ------------------------- | -------
+`⇦`       | `\BS` \*  | `&#x21E6;`          | `&#x21E6;`                | `bksp`
+`🄲`       | `\CC` \*  | `&#x1F132;`         | `&#x1F132;`               | `cancel`
+`<`       | `\.<` \*  | `&#x003C;`          | `&lt;`                    | `left`
+`>`       | `\.>` \*  | `&#x003E;`          | `&gt;`                    | `right`
+`∨`       | `\.v` \*  | `&#x2228;`          | `&vee;`                   | `down`
+`∧`       | `\.^` \*  | `&#x2227;`          | `&wedge;`                 | `up`
+`⮢`       | `\<+` \*  | `&#x21B0;`          | `&lsh;`                   | `ctrl`
+`⮣`       | `\+>` \*  | `&#x21B1;`          | `&rsh;`                   | `shift`
+>\* non official HP trigraph
 
 
 ## Links
