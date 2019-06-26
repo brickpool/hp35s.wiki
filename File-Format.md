@@ -26,7 +26,11 @@
 Offset | Data Type | Size | Name     | Content
 ------ | --------- | ---- | -------- | -----------------------------------------------------------
 0      | C-String  | 28   | szFileId | ASCII-String Zero Terminated: "SPLB3X-SIMULATOR-STATE-FILE"
-28     | unknown   | 352  | -        | binary
+28     | unknown   | 44   | -        | binary
+72     | Byte      | 1    | bIsOn    | Indicates if the calculator is turned on
+73     | unknown   | 99   | -        | binary
+172    | Word      | 2    | wTimer1  | Elapsed seconds since last reset
+174    | unknown   | 206  | -        | binary
 380    | C-String  | 8    | szProcId | ASCII-String Zero Terminated: "SPLB31A"
 388    | reserved  | 388  | -        | default 0
 636    | C-String  | 6    | szCoreId | ASCII-String Zero Terminated: "F6502"
@@ -36,9 +40,12 @@ Offset | Data Type | Size | Name     | Content
 ## Display
 
 Offset | Data Type | Size | Name     | Content
------- | --------- | ---- | -------- | ----------
+------ | --------- | ---- | -------- | -----------------------------
 1272   | Byte      | 1    | bStartId | Start: 47h
-1273   | unknown   | 1920 | -        | binary
+1273   | unknown   | 1403 | -        | binary
+2676   | Word      | 2    | wTimer2  | Elapsed seconds since last on
+2678   | Word      | 2    | wTimer3  | Elapsed seconds since last on
+2680   | unknown   | 513  | -        | binary
 3193   | Byte      | 1    | bEndId   | End: 47h
 
 ## Program Index
@@ -56,6 +63,13 @@ Offset | Data Type | Size | Name      | Content
 3606   | Pointer   | 2    | pPrgOfs26 | Program Pointer or 0
 3608   | unknown   | 150  | -         | binary
 3758   | ByteArray | 3    | rgbInstr  | Last or current program instruction
+
+## Unknown
+
+Offset | Data Type | Size | Name    | Content
+------ | --------- | ---- | ------- | -----------------------------
+3761   | unknown   | 1407 | -       | binary
+5168   | Word      | 2    | wTimer4 | Elapsed seconds since last on
 
 ## Code and Data Segment
 

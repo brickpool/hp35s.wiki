@@ -390,7 +390,7 @@ Char | Trigraph | Code  | Description
 `𝚍`  | `\252`   | `fc`  | Mathematical monospace `d` (base decimal)
 `e`  | `\036`   | `24`  | same as character `e`
 `𝚑`  | `\235`   | `eb`  | Mathematical monospace `h` (base hexadecimal)
-`𝒾`  | `\im`    | `ec`  | script `i` (imaginary number) \*
+`𝒾`  | `\im` \* | `ec`  | script `i` (imaginary number)
 `𝚖`  | `\179`   | `b3`  | Mathematical monospace `m` (Slope of a line)
 `𝚗`  | `\128`   | `80`  | Mathematical monospace `n` (Number of data pairs)
 `o`  | `\096`   | `60`  | same as character `o` (base octal)
@@ -412,76 +412,81 @@ Char | Trigraph \* | Code  | Description
 
 ### Greek alphabet
 
-Char | Trigraph | Modern  | Code  | Description
----- | -------- | ------- | ----- | -----------
-`Δ`  | `\GD`    | `D`     | `aa`  | Delta
-`Θ`  | `\GH`    | `Th`    | `23`  | Theta
-`Σ`  | `\GS`    | `Z` \*  | `85`  | Sigma
-`Φ`  | `\O/`    | `Ph`    | `1b`  | Phi
-`α`  | `\Ga`    | `a`     | `19`  | alpha
-`γ`  | `\Gg`    | `g`     | `1c`  | gamma
-`ε`  | `\Ge`    | `e`     | `1f`  | epsilon
-`η`  | `\Gn`    | `i`     | `d4`  | eta
-`θ`  | `\Gh`    | `t` \*  | `9e`  | theta
-`λ`  | `\Gl`    | `l`     | `1a`  | lambda
-`μ`  | `\Gm`    | `m`     | `8f`  | mu
-`π`  | `\pi`    | `pi` \* | `87`  | pi
-`σ`  | `\Gs`    | `z` \*  | `ae`  | sigma
-> non standard of Modern Greek
+Char | Trigraph \*  | Modern    | Code  | Description
+---- | ------------ | --------- | ----- | -----------
+`Δ`  | `\GD`        | `D`       | `aa`  | Delta
+`Θ`  | `\GH`        | `Th`      | `23`  | Theta
+`Σ`  | `\GS`        | `Z` \**   | `85`  | Sigma
+`Φ`  | `\O/`        | `Ph`      | `1b`  | Phi
+`α`  | `\Ga`        | `a`       | `19`  | alpha
+`γ`  | `\Gg`        | `g`       | `1c`  | gamma
+`ε`  | `\Ge`        | `e`       | `1f`  | epsilon
+`η`  | `\Gn`        | `i`       | `d4`  | eta
+`θ`  | `\Gh`        | `t` \**   | `9e`  | theta
+`λ`  | `\Gl`        | `l`       | `1a`  | lambda
+`μ`  | `\Gm`        | `m`       | `8f`  | mu
+`π`  | `\pi`        | `pi` \**  | `87`  | pi
+`σ`  | `\Gs`        | `z` \**   | `ae`  | sigma
+>\* official HP trigraph sequence
+>\** non standard of Modern Greek
+
 
 ## Mathematical operators
 
-Char | Trigraph | Code  | Description
----- | -------- | ----- | -------------------
-`∞`  | `\oo`    | `1e`  | infinity
-`∎`  | `\[]`    | `3b`  | end of proof
-`÷`  | `\:-`    | `81`  | division sign
-`×`  | `\.x`    | `82`  | multiplication sign
-`√`  | `\v/`    | `83`  | radical sign
-`∫`  | `\.S`    | `84`  | integral
-`∎`  | `\136`   | `88`  | end of proof
+Char | Trigraph \*  | Code  | Description
+---- | ------------ | ----- | -------------------
+`∞`  | `\oo`        | `1e`  | infinity
+`∎`  | `\[]`        | `3b`  | end of proof
+`÷`  | `\:-`        | `81`  | division sign
+`×`  | `\.x`        | `82`  | multiplication sign
+`√`  | `\v/`        | `83`  | radical sign
+`∫`  | `\.S`        | `84`  | integral
+`∎`  | `\136`       | `88`  | end of proof
+>\* official HP trigraph sequence
+
 
 ## Gerneral punctuation
 
-Char                  | Trigraph | Code  | Description
---------------------- | -------- | ----- | ---------------------------
-`;`                   | `\064`   | `40`  | same as character `;`
-`?`                   | `\!?`    | `7f`  | small question mark \*
-`°`                   | `\^o`    | `94`  | degree
-`"`                   | `\149`   | `95`  | same as character `"`
-`…`                   | `\..`    | `97`  | horizontal ellipsis \*
-`*`                   | `\219`   | `db`  | same as character `*`
-`’`                   | `\222`   | `de`  | Right Single Quotation Mark
-<strong>`,`</strong>  | `\;,`    | `fd`  | fullwidth `,` for tuple \*
-<strong>`.`</strong>  | `\;.`    | `fe`  | fullwidth `.` \*
+Char                  | Trigraph  | Code  | Description
+--------------------- | --------- | ----- | ---------------------------
+`;`                   | `\064`    | `40`  | same as character `;`
+`?`                   | `\!?` \*  | `7f`  | small question mark
+`°`                   | `\^o`     | `94`  | degree
+`"`                   | `\149`    | `95`  | same as character `"`
+`…`                   | `\..` \*  | `97`  | horizontal ellipsis
+`*`                   | `\219`    | `db`  | same as character `*`
+`’`                   | `\222`    | `de`  | Right Single Quotation Mark
+<strong>`,`</strong>  | `\;,` \*  | `fd`  | fullwidth `,` for tuple
+<strong>`.`</strong>  | `\;.` \*  | `fe`  | fullwidth `.`
 >\* non official HP trigraph sequence
+
 
 ## Other character
 
-Char                  | Glyph   | Code  | Description
---------------------- | --------| ----- | -----------------------
-`←`                   | `\<-`   | `7c`  | for example `←ENG`
-`▸`                   | `\/>`   | `86`  |
-`≤`                   | `\<=`   | `89`  | less equal
-`≥`                   | `\>=`   | `8a`  | greater equal
-`≠`                   | `\=/`   | `8b`  | not equal
-`→`                   | `\->`   | `8d`  | for example `→kg`
-`⌟`                   | `\152`  | `98`  | down right corner
-`b/c`                 | `\153`  | `99`  |
-`d/c`                 | `\154`  | `9a`  |
-`S`                   | `\156`  | `9c`  |
-`~`                   | `\166`  | `a6`  | same as character `~`
-`d/d`                 | `\172`  | `ac`  |
-`,(`                  | `\,(`   | `ad`  | \*
-`⊔`                   | `\181`  | `b5`  |
-`◢`                   | `\/∣`   | `b6`  | \*
-`↑`                   | `\∣^`   | `dc`  | `R↑`
-`↓`                   | `\∣v`   | `dd`  | `R↓`
-`),`                  | `\),`   | `df`  | \*
-<strong>`(`</strong>  | `\;(`   | `e4`  | \*
-<strong>`)`</strong>  | `\;)`   | `e5`  | \*
-`ᴇ`                   | `\231`  | `e7`  | small capital `E`
-`►`                   | `\∣>`   | `ff`  | `STO` in mode algebraic
+Char                  | Trigraph  | Code  | Description
+--------------------- | --------- | ----- | -----------------------
+`←`                   | `\<-`     | `7c`  | for example `←ENG`
+`▸`                   | `\/>`     | `86`  |
+`≤`                   | `\<=`     | `89`  | less equal
+`≥`                   | `\>=`     | `8a`  | greater equal
+`≠`                   | `\=/`     | `8b`  | not equal
+`→`                   | `\->`     | `8d`  | for example `→kg`
+`⌟`                   | `\152`    | `98`  | down right corner
+`b/c`                 | `\153`    | `99`  |
+`d/c`                 | `\154`    | `9a`  |
+`S`                   | `\156`    | `9c`  |
+`~`                   | `\166`    | `a6`  | same as character `~`
+`d/d`                 | `\172`    | `ac`  |
+`,(`                  | `\,(` \*  | `ad`  |
+`⊔`                   | `\181`    | `b5`  |
+`◢`                   | `\/∣` \*  | `b6`  |
+`↑`                   | `\∣^`     | `dc`  | `R↑`
+`↓`                   | `\∣v`     | `dd`  | `R↓`
+`),`                  | `\),` \*  | `df`  |
+<strong>`(`</strong>  | `\;(` \*  | `e4`  |
+<strong>`)`</strong>  | `\;)` \*  | `e5`  |
+`ᴇ`                   | `\231`    | `e7`  | small capital `E`
+`►`                   | `\∣>`     | `ff`  | `STO` in mode algebraic
 >\* non official HP trigraph sequence
 
 
@@ -489,138 +494,139 @@ Char                  | Glyph   | Code  | Description
 
 ### Superscripts normal characters
 
-Char | Trigraph | Code  | Description
----- | -------- | ----- | -------------
-`+`  | `\^+`    | `f8`  |
-`,`  | `\^,`    | `e0`  |
-`-`  | `\^-`    | `26`  |
-`.`  | `\^.`    | `e2`  |
-`O`  | `\^O`    | `b7`  |
-`1`  | `\^1`    | `b8`  |
-`2`  | `\^2`    | `b9`  |
-`3`  | `\^3`    | `ba`  |
-`4`  | `\^4`    | `bb`  |
-`5`  | `\^5`    | `bc`  |
-`6`  | `\^6`    | `bd`  |
-`7`  | `\^7`    | `be`  |
-`8`  | `\^8`    | `bf`  |
-`9`  | `\^9`    | `c0`  |
-`<`  | `\^<`    | `a3`  |
-`=`  | `\^=`    | `a8`  |
-`>`  | `\^>`    | `a4`  |
-`?`  | `\^?`    | `ea`  |
-`A`  | `\^A`    | `c4`  |
-`B`  | `\^B`    | `c5`  |
-`C`  | `\^C`    | `c6`  |
-`D`  | `\^D`    | `c7`  |
-`E`  | `\^E`    | `c8`  |
-`F`  | `\^F`    | `c9`  |
-`G`  | `\^G`    | `ca`  |
-`H`  | `\^H`    | `cb`  |
-`I`  | `\^I`    | `cc`  |
-`J`  | `\^J`    | `cd`  |
-`K`  | `\^K`    | `ce`  |
-`L`  | `\^L`    | `cf`  |
-`M`  | `\^M`    | `d0`  |
-`N`  | `\^N`    | `d1`  |
-`O`  | `\^O`    | `d2`  |
-`P`  | `\^P`    | `ed`  |
-`Q`  | `\^Q`    | `ee`  |
-`R`  | `\^R`    | `ef`  |
-`S`  | `\^S`    | `f0`  |
-`T`  | `\^T`    | `f1`  |
-`U`  | `\^U`    | `f2`  |
-`V`  | `\^V`    | `f3`  |
-`W`  | `\^W`    | `f4`  |
-`X`  | `\^X`    | `f5`  |
-`Y`  | `\^Y`    | `f6`  |
-`Z`  | `\^Z`    | `f7`  |
-`a`  | `\^a`    | `d8`  |
-`b`  | `\^b`    | `01`  |
-`c`  | `\^c`    | `02`  |
-`d`  | `\^d`    | `16`  |
-`e`  | `\^e`    | `03`  |
-`g`  | `\^g`    | `04`  |
-`h`  | `\^h`    | `05`  |
-`𝒾`  | `\^i`    | `f9`  |
-`k`  | `\^k`    | `13`  |
-`m`  | `\^m`    | `06`  |
-`n`  | `\^n`    | `07`  |
-`o`  | `\021`   | `15`  | \*
-`p`  | `\^p`    | `08`  |
-`r`  | `\^r`    | `09`  |
-`t`  | `\^t`    | `0a`  |
-`u`  | `\^u`    | `e3`  |
-`v`  | `\^v`    | `0b`  |
-`w`  | `\^w`    | `0c`  |
-`x`  | `\^x`    | `0d`  |
-`y`  | `\^y`    | `0e`  |
+Char | Trigraph   | Code
+---- | ---------- | -----
+`+`  | `\^+`      | `f8`
+`,`  | `\^,`      | `e0`
+`-`  | `\^-`      | `26`
+`.`  | `\^.`      | `e2`
+`O`  | `\^O`      | `b7`
+`1`  | `\^1`      | `b8`
+`2`  | `\^2`      | `b9`
+`3`  | `\^3`      | `ba`
+`4`  | `\^4`      | `bb`
+`5`  | `\^5`      | `bc`
+`6`  | `\^6`      | `bd`
+`7`  | `\^7`      | `be`
+`8`  | `\^8`      | `bf`
+`9`  | `\^9`      | `c0`
+`<`  | `\^<`      | `a3`
+`=`  | `\^=`      | `a8`
+`>`  | `\^>`      | `a4`
+`?`  | `\^?`      | `ea`
+`A`  | `\^A`      | `c4`
+`B`  | `\^B`      | `c5`
+`C`  | `\^C`      | `c6`
+`D`  | `\^D`      | `c7`
+`E`  | `\^E`      | `c8`
+`F`  | `\^F`      | `c9`
+`G`  | `\^G`      | `ca`
+`H`  | `\^H`      | `cb`
+`I`  | `\^I`      | `cc`
+`J`  | `\^J`      | `cd`
+`K`  | `\^K`      | `ce`
+`L`  | `\^L`      | `cf`
+`M`  | `\^M`      | `d0`
+`N`  | `\^N`      | `d1`
+`O`  | `\^O`      | `d2`
+`P`  | `\^P`      | `ed`
+`Q`  | `\^Q`      | `ee`
+`R`  | `\^R`      | `ef`
+`S`  | `\^S`      | `f0`
+`T`  | `\^T`      | `f1`
+`U`  | `\^U`      | `f2`
+`V`  | `\^V`      | `f3`
+`W`  | `\^W`      | `f4`
+`X`  | `\^X`      | `f5`
+`Y`  | `\^Y`      | `f6`
+`Z`  | `\^Z`      | `f7`
+`a`  | `\^a`      | `d8`
+`b`  | `\^b`      | `01`
+`c`  | `\^c`      | `02`
+`d`  | `\^d`      | `16`
+`e`  | `\^e`      | `03`
+`g`  | `\^g`      | `04`
+`h`  | `\^h`      | `05`
+`𝒾`  | `\^i`      | `f9`
+`k`  | `\^k`      | `13`
+`m`  | `\^m`      | `06`
+`n`  | `\^n`      | `07`
+`o`  | `\021` \*  | `15`
+`p`  | `\^p`      | `08`
+`r`  | `\^r`      | `09`
+`t`  | `\^t`      | `0a`
+`u`  | `\^u`      | `e3`
+`v`  | `\^v`      | `0b`
+`w`  | `\^w`      | `0c`
+`x`  | `\^x`      | `0d`
+`y`  | `\^y`      | `0e`
 >\* official HP trigraph sequence
 
 ### Superscript special character
 
-Char | Trigraph | Code  | Description
----- | -------- | ----- | -----------------
-`h̄` | `\023`   | `17`  | sup `h-bar`
-`x̄` | `\159`   | `9f`  | sup `x-bar`
-`x̂` | `\232`   | `e8`  | sup `x-hat`
-`ȳ`  | `\160`   | `a0`  | sup `y-bar`
-`ŷ`  | `\233`   | `e9`  | sup `y-hat`
-`≠`  | `\161`   | `a1`  | sup `neq`
-`≤`  | `\162`   | `a2`  | sup `leq`
-`≥`  | `\165`   | `a5`  | sup `geq`
+Char | Trigraph \*  | Code  | Description
+---- | ------------ | ----- | -----------------
+`h̄` | `\023`       | `17`  | sup `h-bar`
+`x̄` | `\159`       | `9f`  | sup `x-bar`
+`x̂` | `\232`       | `e8`  | sup `x-hat`
+`ȳ`  | `\160`       | `a0`  | sup `y-bar`
+`ŷ`  | `\233`       | `e9`  | sup `y-hat`
+`≠`  | `\161`       | `a1`  | sup `neq`
+`≤`  | `\162`       | `a2`  | sup `leq`
+`≥`  | `\165`       | `a5`  | sup `geq`
 
 ### Superscript greek alphabet
 
-Char | Trigraph | Code  | Description
----- | -------- | ----- | -----------------
-`∑`  | `\029`   | `1d`  | sup `Sigma`
-`θ`  | `\250`   | `fa`  | sup `theta`
-`σ`  | `\157`   | `9d`  | sup `sigma`
+Char | Trigraph \*  | Code  | Description
+---- | ------------ | ----- | -----------------
+`∑`  | `\029`       | `1d`  | sup `Sigma`
+`θ`  | `\250`       | `fa`  | sup `theta`
+`σ`  | `\157`       | `9d`  | sup `sigma`
+>\* official HP trigraph sequence
 
 ### Superscript variants
 
-Char | Trigraph | Code  | Description
----- | -------- | ----- | -------------------------------------------------
-`0`  | `\251`   | `fb`  | superscript subscript `0`
-`-1` | `\146`   | `92`  | double superscript `-1`
-`2`  | `\145`   | `91`  | double superscript `2`
-`3`  | `\180`   | `b4`  | double superscript `3`
-`A`  | `\015`   | `0f`  | superscript small capital `A` (Avogadro constant)
-`𝔽`  | `\017`   | `11`  | superscript double-struck `F`
-`𝔾`  | `\018`   | `12`  | superscript double-struck `G`
-`ℝ`  | `\020`   | `14`  | superscript double-struck `R`
-`U`  | `\126`   | `7e`  | superscript subscript `U`
-`ɑ`  | `\167`   | `a7`  | variant of `\^a`
-`b`  | `\230`   | `e6`  | variant of `\^b`
-`𝕔`  | `\016`   | `10`  | superscript double-struck `c`
-`m`  | `\215`   | `d7`  | variant of `\^m`
-`𝕥`  | `\024`   | `18`  | superscript double-struck `t`
-`x`  | `\155`   | `9b`  | variant of `\^x`
-`x`  | `\147`   | `93`  | double superscript `x`
+Char | Trigraph \*  | Code  | Description
+---- | ------------ | ----- | -------------------------------------------------
+`0`  | `\251`       | `fb`  | superscript subscript `0`
+`-1` | `\146`       | `92`  | double superscript `-1`
+`2`  | `\145`       | `91`  | double superscript `2`
+`3`  | `\180`       | `b4`  | double superscript `3`
+`A`  | `\015`       | `0f`  | superscript small capital `A` (Avogadro constant)
+`𝔽`  | `\017`       | `11`  | superscript double-struck `F`
+`𝔾`  | `\018`       | `12`  | superscript double-struck `G`
+`ℝ`  | `\020`       | `14`  | superscript double-struck `R`
+`U`  | `\126`       | `7e`  | superscript subscript `U`
+`ɑ`  | `\167`       | `a7`  | variant of `\^a`
+`b`  | `\230`       | `e6`  | variant of `\^b`
+`𝕔`  | `\016`       | `10`  | superscript double-struck `c`
+`m`  | `\215`       | `d7`  | variant of `\^m`
+`𝕥`  | `\024`       | `18`  | superscript double-struck `t`
+`x`  | `\155`       | `9b`  | variant of `\^x`
+`x`  | `\147`       | `93`  | double superscript `x`
+>\* official HP trigraph sequence
 
 
 ## Subscripts
 
-Char | Trigraph | Code  | Description
----- | -------- | ----- | -----------------------
-`b`  | `\_b`    | `7b`  | subscript `b`
-`𝑥`  | `\_x`    | `8e`  | subscript italic `x`
-`y`  | `\_y`    | `8c`  | subscript `y`
-`10` | `\144`   | `90`  | subscript `10` \*
-`x`  | `\169`   | `a9`  | double subscript `x` \*
-`p`  | `\_p`    | `da`  | subscript `p`
-`w`  | `\_w`    | `c1`  | subscript `w`
+Char | Trigraph   | Code  | Description
+---- | ---------- | ----- | -----------------------
+`b`  | `\_b`      | `7b`  | subscript `b`
+`𝑥`  | `\_x`      | `8e`  | subscript italic `x`
+`y`  | `\_y`      | `8c`  | subscript `y`
+`10` | `\144` \*  | `90`  | subscript `10`
+`x`  | `\169` \*  | `a9`  | double subscript `x`
+`p`  | `\_p`      | `da`  | subscript `p`
+`w`  | `\_w`      | `c1`  | subscript `w`
 >\* official HP trigraph sequence
-
 
 ### Constants
 
 Constant  | Trigraph      | Code (hex)
 --------- | ------------- | ----------
-`𝕔`       | `\016`        | `10`
+`𝕔`       | `\016` \*     | `10`
 `g`       | `\^g`         | `04`
-`𝔾`       | `\018`        | `12`
+`𝔾`       | `\018` \*     | `12`
 `Vm`      | `\^V\^m`      | `f3 06`
 `NA`      | `\^N\015`     | `d1 0f`
 `R∞`      | `\^R\oo`      | `ef 1e`
@@ -631,34 +637,35 @@ Constant  | Trigraph      | Code (hex)
 `mµ`      | `\^m\Gm`      | `06 8f`
 `k`       | `\^k`         | `13`
 `h`       | `\^h`         | `05`
-`h̄`      | `\023`        | `17`
+`h̄`      | `\023` \*     | `17`
 `Φ0`      | `\O/\021`     | `1b 15`
 `a0`      | `\^a\021`     | `d8 15`
 `ε0`      | `\Ge\021`     | `1f 15`
-`ℝ`       | `\020`        | `14`
-`𝔽`       | `\017`        | `11`
+`ℝ`       | `\020` \*     | `14`
+`𝔽`       | `\017` \*     | `11`
 `u`       | `\^u`         | `e3`
-`μ0`      | `\Gm\021`     | `8f 15`
+`μ0`      | `\Gm\021` \*  | `8f 15`
 `μB`      | `\Gm\^B`      | `8f c5`
 `μN`      | `\Gm\^N`      | `8f d1`
 `μp`      | `\Gm\^p`      | `8f 08`
 `μe`      | `\Gm\^e`      | `8f 03`
 `μn`      | `\Gm\^n`      | `8f 07`
-`μμ`      | `\Gm\Gm`      | `8f 8f`
+`μμ`      | `\Gm\Gm` \*   | `8f 8f`
 `re`      | `\^r\^e`      | `09 03`
 `Z0`      | `\^Z\021`     | `f7 15`
 `λc`      | `\Gl\^c`      | `1a 02`
 `λcn`     | `\Gl\^c\^n`   | `1a 02 07`
 `λcp`     | `\Gl\^c\^p`   | `1a 02 08`
-`α`       | `\Ga`         | `19`
-`σ`       | `\157`        | `9d`
-`𝕥`       | `\024`        | `18`
+`α`       | `\Ga` \*      | `19`
+`σ`       | `\157` \*     | `9d`
+`𝕥`       | `\024` \*     | `18`
 `ɑtm`     | `\167\^t\^m`  | `a7 0a 06`
 `γp`      | `\Gg\^p`      | `1c 08`
 `C1`      | `\^C\^1`      | `c6 b8`
 `C2`      | `\^C\^2`      | `c6 b9`
 `G0`      | `\^G\021`     | `ca 15`
 `e`       | `\^e`         | `03`
+>\* official HP trigraph sequence
 
 
 ## Equation Character
@@ -669,20 +676,20 @@ Following the lists of characters that can be represented by the command EQN.
 
 Char    | Trigraph  | Code      | Description
 ------- | --------- | --------- | -------------------------------
-`c`     | `\^c`     | `02`      | Constant `λc`
-`e`     | `\^e`     | `03`      | Constant `e`
-`g`     | `\^g`     | `04`      | Constant `g`
-`h`     | `\^h`     | `05`      | Constant `h`
-`m`     | `\^m`     | `06`      | Constant `me`
-`n`     | `\^n`     | `07`      | Constant `mn`
-`p`     | `\^p`     | `08`      | Constant `mp`
-`r`     | `\^r`     | `09`      | Constant `re`
-`t`     | `\^t`     | `0a`      | Constant `atm`
+`c`     | `\^c` \*  | `02`      | Constant `λc`
+`e`     | `\^e` \*  | `03`      | Constant `e`
+`g`     | `\^g` \*  | `04`      | Constant `g`
+`h`     | `\^h` \*  | `05`      | Constant `h`
+`m`     | `\^m` \*  | `06`      | Constant `me`
+`n`     | `\^n` \*  | `07`      | Constant `mn`
+`p`     | `\^p` \*  | `08`      | Constant `mp`
+`r`     | `\^r` \*  | `09`      | Constant `re`
+`t`     | `\^t` \*  | `0a`      | Constant `atm`
 `A`     | `\015`    | `0f`      | Constant `NA`
 `𝕔`     | `\016`    | `10`      | Constant `𝕔`
 `𝔽`     | `\017`    | `11`      | Constant `𝔽`
 `𝔾`     | `\018`    | `12`      | Constant `𝔾`
-`k`     | `\^k`     | `13`      | Constant `k`
+`k`     | `\^k` \*  | `13`      | Constant `k`
 `ℝ`     | `\020`    | `14`      | Constant `ℝ`
 `0`     | `\021`    | `15`      | Constant `G0`
 `h̄`    | `\023`    | `17`      | Constant `h̄`
@@ -696,7 +703,7 @@ Char    | Trigraph  | Code      | Description
 ` `     |           | `20`      | Space
 `!`     |           | `21`      | Factorial symbol
 `%`     |           | `25`      | Percent symbol `%CHG`
-`-`     | `\^-`     | `26`      | Sign symbol `+/-`
+`-`     | `\^-` \*  | `26`      | Sign symbol `+/-`
 `(`     |           | `28`      | Function bracket
 `)`     |           | `29`      | Function bracket
 `+`     |           | `2b`      | Addition sign
@@ -709,16 +716,16 @@ Char    | Trigraph  | Code      | Description
 `]`     |           | `5d`      | Vector bracket
 `^`     |           | `5e`      | Exponent `y˟`
 `o`     | `\096`    | `60`      | Base octal `o`
-`b`     | `\_b`     | `7b`      | Linear regression `b`
+`b`     | `\_b` \*  | `7b`      | Linear regression `b`
 `s`     | `\125`    | `7d`      | Standard Deviation `s`
 `𝚗`     | `\128`    | `80`      | Summation statistics `n`
 `÷`     | `\:-`     | `81`      | Division sign
 `×`     | `\.x`     | `82`      | Multiplication sign
 `Σ`     | `\GS`     | `85`      | Summation statistics `Σ𝑥`
 `π`     | `\pi`     | `87`      | Greek small pi `π`
-`y`     | `\_y`     | `8c`      | Standard Deviation `σy`
+`y`     | `\_y` \*  | `8c`      | Standard Deviation `σy`
 `→`     | `\->`     | `8d`      | Unit Conversion `→l`
-`𝑥`     | `\_x`     | `8e`      | Standard Deviation `σ𝑥`
+`𝑥`     | `\_x` \*  | `8e`      | Standard Deviation `σ𝑥`
 `µ`     | `\Gm`     | `8f`      | Constant `µµ`
 `²`     | `\145`    | `91`      | Summation statistics `Σ𝑥²`
 `°`     | `\^o`     | `94`      | Degree `→°F`
@@ -728,29 +735,29 @@ Char    | Trigraph  | Code      | Description
 `𝚛`     | `\171`    | `ab`      | Linear regression `r`
 `σ`     | `\Gs`     | `ae`      | Standard Deviation `σ𝑥`
 `x̄`    | `\x-`     | `af`      | Mean `x̄`
-`ȳ`     | `\y-`     | `b0`      | Mean `ȳ`
-`x̂`    | `\x^`     | `b1`      | Linear estimation `x̂`
-`ŷ`     | `\y^`     | `b2`      | Linear estimation `ŷ`
+`ȳ`     | `\y-` \*  | `b0`      | Mean `ȳ`
+`x̂`    | `\x^` \*  | `b1`      | Linear estimation `x̂`
+`ŷ`     | `\y^` \*  | `b2`      | Linear estimation `ŷ`
 `𝚖`     | `\179`    | `b3`      | Linear regression `m`
-`1`     | `\^1`     | `b8`      | Constant `C1`
-`2`     | `\^2`     | `b9`      | Constant `C2`
-`w`     | `\_w`     | `c1`      | Mean `x̄w`
-`B`     | `\^B`     | `c5`      | Constant `µB`
-`C`     | `\^C`     | `c6`      | Constant `C1`
-`G`     | `\^G`     | `ca`      | Constant `G0`
-`N`     | `\^N`     | `d1`      | Constant `NA`
-`a`     | `\^a`     | `d8`      | Constant `a0`
-`u`     | `\^u`     | `e3`      | Constant `u`
+`1`     | `\^1` \*  | `b8`      | Constant `C1`
+`2`     | `\^2` \*  | `b9`      | Constant `C2`
+`w`     | `\_w` \*  | `c1`      | Mean `x̄w`
+`B`     | `\^B` \*  | `c5`      | Constant `µB`
+`C`     | `\^C` \*  | `c6`      | Constant `C1`
+`G`     | `\^G` \*  | `ca`      | Constant `G0`
+`N`     | `\^N` \*  | `d1`      | Constant `NA`
+`a`     | `\^a` \*  | `d8`      | Constant `a0`
+`u`     | `\^u` \*  | `e3`      | Constant `u`
 `E`     | `\231`    | `e7`      | Exponent `E`
 `𝚑`     | `\235`    | `eb`      | Base hexadecimal `h`
-`𝒾`     | `\im`     | `ec`      | Complex script small `i`
-`R`     | `\^R`     | `ef`      | Constant `R∞`
-`V`     | `\^V`     | `f3`      | Constant `Vm`
-`Z`     | `\^Z`     | `f7`      | Constant `Z0`
+`𝒾`     | `\im` \*  | `ec`      | Complex script small `i`
+`R`     | `\^R` \*  | `ef`      | Constant `R∞`
+`V`     | `\^V` \*  | `f3`      | Constant `Vm`
+`Z`     | `\^Z` \*  | `f7`      | Constant `Z0`
 `𝚍`     | `\252`    | `fc`      | Base decimal `d`
-`,`     | `\;,`     | `fd`      | comma `,` for tuple in function
+`,`     | `\;,` \*  | `fd`      | comma `,` for tuple in function
 `►`     | `\∣>`     | `ff`      | `STO` in mode algebraic
-
+>\* non official HP trigraph sequence
 
 ### Trigraph shortcuts
 
@@ -762,16 +769,17 @@ Trigraph  | Char  | Code
 `\128`    | `n`   | `80`
 `\:-`     | `/`   | `81`
 `\.x`     | `*`   | `82`
-`\_y`     | `y`   | `8c`
-`\_x`     | `x`   | `8e`
+`\_y` \*  | `y`   | `8c`
+`\_x` \*  | `x`   | `8e`
 `\171`    | `r`   | `ab`
 `\179`    | `m`   | `b3`
-`\_w`     | `w`   | `c1`
+`\_w` \*  | `w`   | `c1`
 `\231`    | `e`   | `e7`
 `\235`    | `h`   | `eb`
-`\im`     | `i`   | `ec`
+`\im` \*  | `i`   | `ec`
 `\252`    | `d`   | `fc`
-`\;,`     | `,`   | `fd`
+`\;,` \*  | `,`   | `fd`
+>\* non official HP trigraph sequence
 
 
 ## Translations
@@ -850,7 +858,7 @@ Char      | RPL       | Unicode             | (Markdown inline) HTML    | Plain
 `𝚍`       | `\252`    | `&#x1D68D;`         | `d`                       | `d`
 `,`       | `\;,` \*  | `&#xFF0C;`          | `<strong>,<strong>`       | `,`
 `►`       | `\∣>`     | `&#x25BA;`          | `&#x25BA;`                | `>`
-
+>\* non official HP trigraph sequence
 
 ### Display Translations
 
@@ -879,7 +887,7 @@ Char      | RPL       | Unicode             | (Markdown inline) HTML    | Plain
 `∧`       | `\.^` \*  | `&#x2227;`          | `&wedge;`                 | `up`
 `⮢`       | `\<+` \*  | `&#x21B0;`          | `&lsh;`                   | `ctrl`
 `⮣`       | `\+>` \*  | `&#x21B1;`          | `&rsh;`                   | `shift`
->\* non official HP trigraph
+>\* non official HP trigraph sequence
 
 
 ## Links
