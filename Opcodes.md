@@ -21,39 +21,55 @@ Instruction | Opcode (hex)
 `-`         | `01 00 33`
 `*`         | `01 00 34`
 `/`         | `01 00 35`
+`!`         | `01 00 3c`
+`sqrt`      | `01 00 3f`
+`xroot`     | `01 00 57`
+`1000`      | `01 00 0f`
+`1,000`     | `01 00 0e`
 `1/x`       | `01 00 3b`
 `10^x`      | `01 00 37`
 `%`         | `01 00 41`
-`%CHG`      | `01 00 55`
 `pi`        | `01 00 2d`
 `Z+`        | `01 00 5b`
 `Z-`        | `01 00 5c`
+`zx`        | `01 00 25`
 `Zx`        | `01 00 28`
 `Zx^2`      | `01 00 2a`
 `Zxy`       | `01 00 2c`
+`zy`        | `01 00 26`
 `Zy`        | `01 00 29`
 `Zy^2`      | `01 00 2b`
-`zx`        | `01 00 25`
-`zy`        | `01 00 26`
+`ACOS`      | `01 00 47`
+`ACOSH`     | `01 00 4c`
+`ASIN`      | `01 00 46`
+`ASINH`     | `01 00 4d`
+`ATAN`      | `01 00 48`
+`ATANH`     | `01 00 4e`
 `ALG`       | `01 00 04`
 `ALL`       | `01 00 13`
 `AND`       | `01 00 a6`
 `b`         | `01 00 1f`
 `BIN`       | `01 00 08`
 `/c`        | `01 00 31`
+`->°C`      | `01 00 65`
+`%CHG`      | `01 00 55`
 `CLZ`       | `01 00 19`
 `CLx`       | `01 00 17`
 `CLVARS`    | `01 00 18`
 `CLSTK`     | `01 00 19`
-`nCr`       | `01 00 58`
+`->CM`      | `01 00 67`
+`COS`       | `01 00 44`
 `DEC`       | `01 00 05`
 `DEG`       | `01 00 09`
+`->DEG`     | `01 00 61`
+`ENG`       | `01 00 12`
 `<-ENG`     | `01 00 94`
 `ENG->`     | `01 00 93`
-`ENG`       | `01 00 12`
 `ENTER`     | `01 00 01`
 `e^x`       | `01 00 36`
+`->°F`      | `01 00 66`
 `FP`        | `01 00 53`
+`->GAL`     | `01 00 6A`
 `GRAD`      | `01 00 0b`
 `HEX`       | `01 00 06`
 `->HMS`     | `01 00 60`
@@ -73,19 +89,18 @@ Instruction | Opcode (hex)
 `->MILE`    | `01 00 5d`
 `n`         | `01 00 27`
 `NAND`      | `01 00 ab`
+`nCr`       | `01 00 58`
 `NOR`       | `01 00 aa`
 `NOT`       | `01 00 a9`
+`nPr`       | `01 00 59`
 `OCT`       | `01 00 07`
 `OR`        | `01 00 a8`
-`nPr`       | `01 00 59`
 `PSE`       | `01 00 78`
 `rta`       | `01 00 15`
 `RAD`       | `01 00 0a`
 `->RAD`     | `01 00 62`
 `RADIX,`    | `01 00 0d`
 `RADIX.`    | `01 00 0c`
-`1,000`     | `01 00 0e`
-`1000`      | `01 00 0f`
 `RANDOM`    | `01 00 2e`
 `RMDR`      | `01 00 51`
 `RND`       | `01 00 42`
@@ -95,15 +110,21 @@ Instruction | Opcode (hex)
 `R^`        | `01 00 96`
 `SEED`      | `01 00 30`
 `SGN`       | `01 00 4f`
+`SIN`       | `01 00 43`
 `STOP`      | `01 00 79`
 `sx`        | `01 00 23`
 `sy`        | `01 00 24`
+`TAN`       | `01 00 45`
+`x!=0?`     | `01 00 71`
+`x<=0?`     | `01 00 72`
+`x<0?`      | `01 00 73`
+`x>0?`      | `01 00 74`
+`x>=0?`     | `01 00 75`
+`x=0?`      | `01 00 76`
 `x^2`       | `01 00 3d`
-`sqrt`      | `01 00 3f`
-`xroot`     | `01 00 57`
 `\x-`       | `01 00 02`
 `\x^`       | `01 00 1b`
-`!`         | `01 00 3c`
+`XOR`       | `01 00 a7`
 `\x-w`      | `01 00 22`
 `x<>y`      | `01 00 8f`
 `x!=y?`     | `01 00 6b`
@@ -112,13 +133,6 @@ Instruction | Opcode (hex)
 `x>y?`      | `01 00 6e`
 `x>=y?`     | `01 00 6f`
 `x=y?`      | `01 00 70`
-`x!=0?`     | `01 00 71`
-`x<=0?`     | `01 00 72`
-`x<0?`      | `01 00 73`
-`x>0?`      | `01 00 74`
-`x>=0?`     | `01 00 75`
-`x=0?`      | `01 00 76`
-`XOR`       | `01 00 a7`
 `xiy`       | `01 00 14`
 `x+yi`      | `01 00 16`
 `\y-`       | `01 00 21`
@@ -188,14 +202,14 @@ Instruction | Opcode (hex)
 
 ### Command `GTO`
 
-The jump command `GTO` has the opcode `90` in the first byte. The two following bytes (little endian) contain the absolute jump address starting at `0001d` for `A001`.
+The jump command `GTO` has the opcode `90` in the first byte. The two following bytes (little endian) contain the absolute jump address starting at `0001` for `A001`.
 
 Example
 
 Instruction | Opcode (hex)
 ----------- | ------------
-`GTO A010`  | `90 0A 00`
-`GTO F001`  | `90 A9 13`
+`GTO A010`  | `90 0a 00`
+`GTO F001`  | `90 a9 13`
 
 
 ### Command `XEQ`
@@ -215,7 +229,7 @@ Example
 Instruction | Opcode (hex)
 ----------- | ------------
 `XEQ A001`  | `91 01 00`
-`XEQ B003`  | `91 ed 03`
+`XEQ B003`  | `91 eb 03`
 
 
 ## Access to the Data Segment
