@@ -98,12 +98,12 @@ Offset | Data Type | Size   | Name          | Content
 33     | Word      | 2      | pNextAddr     | Pointer to the next entry or 0
 
 ### Extension Item
-Offset | Data Type | Size   | Name          | Content
------- | --------- | ------ | ------------- | -------------------------------------
-0      | ByteArray | 30     | rgbItemData   | Equation/Expression (ASCII character)
-30     | Byte      | 1      | byUsedLen     | Number of used bytes for this item
-31     | Word      | 2      | pPrevAddr     | Pointer to the previous entry
-33     | Word      | 2      | pNextAddr     | Pointer to the next entry or 0
+Offset | Data Type | Size   | Name        | Content
+------ | --------- | ------ | ----------- | -------------------------------------
+0      | ByteArray | 30     | rgbItemData | Equation/Expression (ASCII character)
+30     | Byte      | 1      | byUsedLen   | Number of used bytes for this item
+31     | Word      | 2      | pPrevAddr   | Pointer to the previous entry
+33     | Word      | 2      | pNextAddr   | Pointer to the next entry or 0
 
 ## Links
 - [HP33S Checksum](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv016.cgi?read=93972)
@@ -118,3 +118,4 @@ Offset | Data Type | Size   | Name          | Content
 - [Datasheet GPLB31A](http://www.generalplus.com/doc/ds/GPLB31AV14_ds.pdf)
 - [Generalplus FortisIDE](http://www.generalplus.com/1LVlangLNxxSVyySNservice_n_support_d)
 - [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
+- [HP35S Disassembling ROM](https://www.hpmuseum.org/forum/archive/index.php?thread-3157.html)
