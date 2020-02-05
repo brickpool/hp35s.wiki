@@ -887,6 +887,7 @@ Char      | RPL       | Unicode             | (Markdown inline) HTML    | Plain
 `∧`       | `\.^` \*  | `&#x2227;`          | `&wedge;`                 | `up`
 `⮢`       | `\<+` \*  | `&#x21B0;`          | `&lsh;`                   | `ctrl`
 `⮣`       | `\+>` \*  | `&#x21B1;`          | `&rsh;`                   | `shift`
+`x≶`      | `x\<>` \* | `x&#x2276;`         | `x&lg;`                   | `x<>`
 >\* non official HP trigraph sequence
 
 

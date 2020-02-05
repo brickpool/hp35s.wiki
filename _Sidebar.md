@@ -8,5 +8,6 @@
 * Emulator
   * [Key Layout](Key-Layout)
   * [File Format](File-Format)
+  * [Macros](Macros)
 * Miscellaneous
   * [Character Set](Character-Set)

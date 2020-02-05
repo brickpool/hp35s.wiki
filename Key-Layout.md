@@ -100,7 +100,7 @@ Operation         | Win-Keyboard (DE-Layout)
 `x>y?`            | `Shift` `d` `4`
 `x≥y?`            | `Shift` `d` `5`
 `x=y?`            | `Shift` `d` `6`
-`x<>`             | `Ö`
+`x≶`              | `Ö`
 `VIEW`            | `E`
 `INPUT`           | `F`
 `ARG`             | `G`
