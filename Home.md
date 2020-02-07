@@ -1,3 +1,24 @@
 # Welcome to the HP35s wiki!
 
-Please select the respective pages on the right
+## Introduction
+
+An assembler `asm2hpc` prepares the programs for HP35s. Assembler programs benefit from the symbolic resolution of labels, named constants and extended macro functions.
+
+Perl is used as the implementation language for the assembler.
+
+The "machine code" is not directly available, a well-formatted, ready-to-use format with all numbered lines, all labels (option -p or -u) and jump labels (option -j) is required.
+
+The associated key commands can optionally be output as a comment by the assembler (option -s).
+
+It can be very helpful to import the source code into the emulator using macros to test the program logic (option -e).
+
+Please select the relevant pages on the right to obtain inside information.
+
+## Links
+
+[HP 35s Scientific RPN Calculator](https://www.educalc.net/1190482.page)
+[HP 35s Writing a Simple Program](https://www.derekenwinkel.nl/lanotattachments/download/file/id/100/store/1/35_32_simple_program.pdf)
+[HP 35s Training Aids](http://sliderule.mraiow.com/w/images/0/0e/Hewlett_Packard_HP-35s_Training_Aids.pdf)
+[HP 35s Wikipedia](https://en.wikipedia.org/wiki/HP_35s)
+[Two Nifty Programs - The American Surveyor](http://archive.amerisurv.com/PDF/Foose_HP35s.pdf)
+[RPN Tutorial](https://hansklav.home.xs4all.nl/rpn/)
