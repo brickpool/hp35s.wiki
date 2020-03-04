@@ -6,6 +6,7 @@
   * [Opcodes](Opcodes)
   * [Error Messages](Error-Messages)
 * Emulator
+  * [Quick Guide](Emulator)
   * [Key Layout](Key-Layout)
   * [File Format](File-Format)
   * [Macros](Macros)
