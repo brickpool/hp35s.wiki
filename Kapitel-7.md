@@ -4,17 +4,17 @@ Umgang mit dem Stapel
 
 - [7 Umgang mit dem Stapel](#7)
 	- [7-1 X operiert auf REGX](#7-1)
-	- [7-2 Inhalt von X bei gelÃ¶schtem Flag mit/durch Konstante multiplizieren/dividieren](#7-2)
-	- [7-3 REGX-REGY ins X-Register bei unverÃ¤ndertem Y-Register](#7-3)
+	- [7-2 Inhalt von X bei gelöschtem Flag mit/durch Konstante multiplizieren/dividieren](#7-2)
+	- [7-3 REGX-REGY ins X-Register bei unverändertem Y-Register](#7-3)
 	- [7-4 eqn REGX, REGY, REGZ oder REGT](#7-4)
-  - [7-5 Den Inhalt von REGX in '1' Ã¤ndern, ohne den Stapel zu beeinflussen](#7-5)
+  - [7-5 Den Inhalt von REGX in '1' ändern, ohne den Stapel zu beeinflussen](#7-5)
   - [7-6 REGX und REGY durch 10 dividieren](#7-6)
   - [7-7 Stapel-Analyse ("SA")](#7-7)
   - [7-8 Automatischer Blick in den Stapel ("ST")](#7-8)
-  - [7-9 Stapel-Austausch, -Ablage und -RÃ¼ckruf ("STX", "STS" & "STR")](#7-9)
-  - [7-10 Indirektes Ablegen und RÃ¼ckrufen des Stapelinhaltes ("SM" & "MS")](#7-10)
+  - [7-9 Stapel-Austausch, -Ablage und -Rückruf ("STX", "STS" & "STR")](#7-9)
+  - [7-10 Indirektes Ablegen und Rückrufen des Stapelinhaltes ("SM" & "MS")](#7-10)
   - [7-11 Stapel-Umordnungen ("STACK")](#7-11)
-  - [7-12 REGX*REGY oder REGX+REGY ohne VerÃ¤nderung von REGX, REGZ, REGT](#7-12)
+  - [7-12 REGX*REGY oder REGX+REGY ohne Veränderung von REGX, REGZ, REGT](#7-12)
 
 ---
 
@@ -23,10 +23,10 @@ Umgang mit dem Stapel
 7-1 X operiert auf REGX
 -----------------------
 
-Alle folgenden Tipps nutzen die Variable `X` als Zwischenspeicher fÃ¼r das X-Register `REGX`.
+Alle folgenden Tipps nutzen die Variable `X` als Zwischenspeicher für das X-Register `REGX`.
 
 `STO+ X` (mit `STO X`, `x<> X`) verdoppelt den Inhalt von REGX. Es ist (auf dem HP-35s) nicht schneller als `2`, `*`,
-verbraucht aber 32 Bytes weniger und lÃ¤sst den Rest des Stapels unberÃ¼hrt.
+verbraucht aber 32 Bytes weniger und lässt den Rest des Stapels unberührt.
 
 ```assembly
 STO X
@@ -35,7 +35,7 @@ x<> X
 ```
 
 `STO- X` (mit `STO X`, `x<> X`) wirkt wie `CLx`, veranlasst aber die Anhebung des Stapels
-bei der nÃ¤chsten Eingabe; es verbraucht (auf dem HP-35s) jedoch 6 Bytes mehr.
+bei der nächsten Eingabe; es verbraucht (auf dem HP-35s) jedoch 6 Bytes mehr.
 
 ```assembly
 STO X
@@ -44,7 +44,7 @@ x<> X
 ```
 
 `STO* X` (mit `STO X`, `x<> X`) wirkt wie `eqn 'REGX^2'`,
-verbraucht (auf dem HP-35s) 29 Bytes weniger, lÃ¤sst aber Variable X nicht unberÃ¼hrt.
+verbraucht (auf dem HP-35s) 29 Bytes weniger, lässt aber Variable X nicht unberührt.
 
 ```assembly
 STO X
@@ -53,7 +53,7 @@ x<> X
 ```
 
 `STO/ X` (mit `STO X`, `x<> X`) ersetzt den Inhalt von REGX durch
-`1` (solange REGX <> 0 ist) und lÃ¤sst den Rest des Stapels unversehrt,
+`1` (solange REGX <> 0 ist) und lässt den Rest des Stapels unversehrt,
 verbraucht (auf dem HP-35s) aber 6 Bytes mehr.
 
 ```assembly
@@ -66,10 +66,10 @@ x<> X
 
 
 <a name="7-2"></a>
-7-2 Inhalt von X bei gelÃ¶schtem Flag mit/durch Konstante multiplizieren/dividieren
+7-2 Inhalt von X bei gelöschtem Flag mit/durch Konstante multiplizieren/dividieren
 ----------------------------------------------------------------------------------
 
-gute LÃ¶sung:
+gute Lösung:
 
 ```assembly
   FS? 0
@@ -79,9 +79,9 @@ gute LÃ¶sung:
 @14:
 ```
 
-bessere LÃ¶sung:
+bessere Lösung:
 
-(fÃ¼r HP-41, jedoch nicht fÃ¼r HP-35s: braucht 3 Bytes mehr)
+(für HP-41, jedoch nicht für HP-35s: braucht 3 Bytes mehr)
 
 ```assembly
 5
@@ -93,9 +93,9 @@ FS? 0
   Rv
 ```
 
-beste LÃ¶sung:
+beste Lösung:
 
-(letzte LÃ¶sung mit der BeschrÃ¤nkung auf positive Konstanten).
+(letzte Lösung mit der Beschränkung auf positive Konstanten).
 
 ```assembly
 5
@@ -106,10 +106,10 @@ FS? 0
 
 
 <a name="7-3"></a>
-7-3 REGX-REGY ins X-Register bei unverÃ¤ndertem Y-Register
+7-3 REGX-REGY ins X-Register bei unverändertem Y-Register
 ---------------------------------------------------------
 
-a) `%CHG`, `%`; Rundungsfehler sind mÃ¶glich.
+a) `%CHG`, `%`; Rundungsfehler sind möglich.
 
 ```assembly
 %CHG
@@ -136,13 +136,13 @@ eqn 'REGY'
 Alle 4 Funktionen belegen auf dem HP-35s jeweils 38 Bytes
 
 `eqn 'REGX'` wirkt wie `ENTER` (XYZT => XXYZ), doch wird
-beim nÃ¤chsten Eintrag der Stapel angehoben.
+beim nächsten Eintrag der Stapel angehoben.
 
 ```assembly
 eqn 'REGX'
 ```
 
-`eqn 'REGY'` wirkt Ã¤hnlich wie `x<>y` (XYZT => YXYZ) doch geht REGT verloren.
+`eqn 'REGY'` wirkt ähnlich wie `x<>y` (XYZT => YXYZ) doch geht REGT verloren.
 
 ```assembly
 eqn 'REGY'
@@ -155,7 +155,7 @@ eqn 'REGZ'
 ```
 
 `eqn 'REGT'` wirkt wie `R^` (XYZT => TXYZ), ausser nach einem `ENTER` oder `CLx`, wonach
-der Inhalt von REGX Ã¼berschrieben wird. - Vgl. auch [7-11](#7-11).
+der Inhalt von REGX überschrieben wird. - Vgl. auch [7-11](#7-11).
 
 ```assembly
 eqn 'REGT'
@@ -163,10 +163,10 @@ eqn 'REGT'
 
 
 <a name="7-5"></a>
-7-5 Den Inhalt von REGX in '1' Ã¤ndern, ohne den Stapel zu beeinflussen
+7-5 Den Inhalt von REGX in '1' ändern, ohne den Stapel zu beeinflussen
 ----------------------------------------------------------------------
 
-`STO X`, `STO/ X`, `x<> X` bewirkt das Beabsichtigte fÃ¼r jede Zahl ausser fÃ¼r `0`, 
+`STO X`, `STO/ X`, `x<> X` bewirkt das Beabsichtigte für jede Zahl ausser für `0`, 
 ersetzt aber den Inhalt von der Variable X durch das Ergebnis von `STO/ X`. - Vgl. auch [7-1](#7-1).
 
 ```assembly
@@ -175,7 +175,7 @@ STO/ X
 x<> X
 ```
 
-`SGN`, `ABS` Ã¤ndert _jede_ Zahl (<> `0`) in `1`, braucht X nicht und und benÃ¶tigt (auf dem HP-35s) 3 Bytes weniger.
+`SGN`, `ABS` ändert _jede_ Zahl (<> `0`) in `1`, braucht X nicht und und benötigt (auf dem HP-35s) 3 Bytes weniger.
 
 ```assembly
 SGN
@@ -190,14 +190,14 @@ COS
 ```
 
 >Quelle: PPC Melbourne Chapter.
->ErgÃ¤nzung: J.Schneider
+>Ergänzung: J.Schneider
 
 
 <a name="7-6"></a>
 7-6 REGX und REGY durch 10 dividieren
 -------------------------------------
 
-ordinÃ¤r:
+ordinär:
 
 ```assembly
 10
@@ -210,7 +210,7 @@ x<>y
 
 elegant:
 
-(nun nicht fÃ¼r den HP-35s, braucht 9 Bytes mehr und das Listung ist lÃ¤nger)
+(nun nicht für den HP-35s, braucht 9 Bytes mehr und das Listung ist länger)
 
 ```assembly
 10
@@ -230,9 +230,9 @@ elegant:
 7-7 Stapel-Analyse ("SA")
 -------------------------
 Die Routine "SA" kann dazu benutzt werden, die Wirkung einer anderen Routine auf den
-Stapel sichtbar zu machen. ZunÃ¤chst `XEQ A`, dann die zu testende Routine (z.B.
-`LASTx`, `STO T`, `x<>y`) ausfÃ¼hren. Anschliessend Stapel betrachten (mit `VIEW X, Y, Z, T`).
-"SA" (fÃ¼r den HP-35s) benutzt das Variablen X, Y, Z, T. - Vgl. auch [7-11](#7-11).
+Stapel sichtbar zu machen. Zunächst `XEQ A`, dann die zu testende Routine (z.B.
+`LASTx`, `STO T`, `x<>y`) ausführen. Anschliessend Stapel betrachten (mit `VIEW X, Y, Z, T`).
+"SA" (für den HP-35s) benutzt das Variablen X, Y, Z, T. - Vgl. auch [7-11](#7-11).
 
 ```assembly
 LBL A
@@ -254,7 +254,7 @@ RTN
 7-8 Automatischer Blick in den Stapel ("ST")
 --------------------------------------------
 `XEQ T`, und zwar zu beliebigem Zeitpunkt, um den Inhalt des Stapels, zu betrachten.
-"ST" benutzt (fÃ¼r den HP-35s) temporÃ¤r Variablen.
+"ST" benutzt (für den HP-35s) temporär Variablen.
 
 ```assembly
 LBL T
@@ -286,7 +286,7 @@ RTN
 
 
 <a name="7-9"></a>
-7-9 Stapel-Austausch, -Ablage und -RÃ¼ckruf ("STX", "STS" & "STR")
+7-9 Stapel-Austausch, -Ablage und -Rückruf ("STX", "STS" & "STR")
 -----------------------------------------------------------------
 
 "STX" (Aufruf `XEQ X`) vertauscht die Inhalte von REGX, REGY, REGZ und REGT mit denen der Variablen (-24)..(-26), (-20).
@@ -335,14 +335,14 @@ RTN
 
 
 <a name="7-10"></a>
-7-10 Indirektes Ablegen und RÃ¼ckrufen des Stapelinhaltes ("SM" & "MS")
+7-10 Indirektes Ablegen und Rückrufen des Stapelinhaltes ("SM" & "MS")
 ----------------------------------------------------------------------
 
 "SM" (Aufruf `XEQ S`) legt den Inhalt des Stapels (X, Y, Z, und T) in den 4-Variablen-Block, der durch
 den Wert in (1)..(4) bestimmt wird. Der Inhalt des Stapels geht jedoch verloren
 (kann aber mit dem folgenden "MS" wiedergewonnen werden).
 "MS" (Aufruf `XEQ M`) ruft den Inhalt des durch den Wert in (1)..(4) bestimmten 4-Variablen-Blocks
-in den Stapel zurÃ¼ck, und zwar in der Ordnung X, Y, Z und T. "MS" kann insbesondere
+in den Stapel zurück, und zwar in der Ordnung X, Y, Z und T. "MS" kann insbesondere
 nach einem zuvor erfolgten "SM" aufgerufen werden. 
 
 ```assembly
@@ -394,22 +394,22 @@ RTN
 
 Diese Routine kann dazu benutzt werden, die Wirkung verschiedener Kombinationen von
 Stapelfunktionen (`x<>y`, `ENTER`, `Rv` usw.) zu beobachten. `XEQ V` zeigt
-**X-Y-Z-T** an und fÃ¼llt die jeweiligen Stapelregister mit ihren Namen. Dann werden
-die Stapel-Funktionen aufgerufen. AnschlieÃŸend zeigt `R/S` ihre Wirkung (z.B. **YXZT**
+**X-Y-Z-T** an und füllt die jeweiligen Stapelregister mit ihren Namen. Dann werden
+die Stapel-Funktionen aufgerufen. Anschließend zeigt `R/S` ihre Wirkung (z.B. **YXZT**
 nach einem `x<>y`). Mit `R/S` beginnt man von vorn.
 >Quelle: John Dearing (2791). - Vgl. auch [7-7](#7-7).
 
-_Spielart 1_: ist mit dem HP-35s nicht mÃ¶glich
+_Spielart 1_: ist mit dem HP-35s nicht möglich
 
 _Spielart 2_: Wenn Sie die Wirkung auf den Stapel einzelschrittweise verfolgen
-wollen, ersetzen Sie Zeile 43 (`RTN`) durch `GTO V001`. Dann kÃ¶nnen Sie
+wollen, ersetzen Sie Zeile 43 (`RTN`) durch `GTO V001`. Dann können Sie
 im Anschluss an jeden einzelnen Befehl aus einer Folge von Stapelfunktionen die neue
 Zusammensetzung mit `R/S` abrufen.
 
-Die folgende Tabelle gibt Ihnen einige MÃ¶glichkeiten an die Hand, den Stapel nach
-Wunsch umzuordnen. Die Funktionen, die zur Umordnung benutzt werden kÃ¶nnen, sind:
-`R^`, `Rv`, `ENTER`, `x<>y`. In den meisten FÃ¤llen gibt es mehrere gangbare Wege, eine
-bestimmte Neuordnung zu erreichen. GewÃ¶hnlich wÃ¤hlt man den 'TastenÃ¤rmsten' Weg,
+Die folgende Tabelle gibt Ihnen einige Möglichkeiten an die Hand, den Stapel nach
+Wunsch umzuordnen. Die Funktionen, die zur Umordnung benutzt werden können, sind:
+`R^`, `Rv`, `ENTER`, `x<>y`. In den meisten Fällen gibt es mehrere gangbare Wege, eine
+bestimmte Neuordnung zu erreichen. Gewöhnlich wählt man den 'Tastenärmsten' Weg,
 also z.B. `Rv`, `Rv` (2 Taste) statt `R^`, `R^` (4 Tasten).
 
 ```
@@ -499,12 +499,12 @@ RTN
 
 
 <a name="7-12"></a>
-7-12 REGX*REGY oder REGX+REGY ohne VerÃ¤nderung von REGX, REGZ, REGT
+7-12 REGX*REGY oder REGX+REGY ohne Veränderung von REGX, REGZ, REGT
 -------------------------------------------------------------------
 
 `*` (bzw. `+`), `LASTx`, `Rv` multipliziert (bzw. addiert) die Inhalte von REGX und REGY, ohne den
-Inhalt vom REGX, REGZ und REGT zu verÃ¤ndern. Im Vergleich zum HP-41 bedingt nÃ¼tzlich, da der
-HP-35s kein L Regsiter besitzt ist, welches beim HP-41 fÃ¼r Kontrollzahlen verwendet werden kann.
+Inhalt vom REGX, REGZ und REGT zu verändern. Im Vergleich zum HP-41 bedingt nützlich, da der
+HP-35s kein L Regsiter besitzt ist, welches beim HP-41 für Kontrollzahlen verwendet werden kann.
 >Quelle: Kiyoshi Akima (3456).
 
 ```assembly
