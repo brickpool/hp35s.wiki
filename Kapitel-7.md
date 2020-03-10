@@ -3,10 +3,10 @@ Umgang mit dem Stapel
 =====================
 
 - [7 Umgang mit dem Stapel](#7)
-	- [7-1 X operiert auf REGX](#7-1)
-	- [7-2 Inhalt von X bei gelöschtem Flag mit/durch Konstante multiplizieren/dividieren](#7-2)
-	- [7-3 REGX-REGY ins X-Register bei unverändertem Y-Register](#7-3)
-	- [7-4 eqn REGX, REGY, REGZ oder REGT](#7-4)
+  - [7-1 X operiert auf REGX](#7-1)
+  - [7-2 Inhalt von X bei gelöschtem Flag mit/durch Konstante multiplizieren/dividieren](#7-2)
+  - [7-3 REGX-REGY ins X-Register bei unverändertem Y-Register](#7-3)
+  - [7-4 eqn REGX, REGY, REGZ oder REGT](#7-4)
   - [7-5 Den Inhalt von REGX in '1' ändern, ohne den Stapel zu beeinflussen](#7-5)
   - [7-6 REGX und REGY durch 10 dividieren](#7-6)
   - [7-7 Stapel-Analyse ("SA")](#7-7)
