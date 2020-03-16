@@ -24,7 +24,7 @@ Umgang mit dem Stapel
 -----------------------
 
 Alle folgenden Tipps nutzen die Variable `X` als Zwischenspeicher für das
-X-Register `REGX`.
+X-Register REGX.
 
 `STO+ X` (mit `STO X`, `x<> X`) verdoppelt den Inhalt von REGX. Es ist (auf dem
 HP-35s) nicht schneller als `2`, `*`, verbraucht aber 32 Bytes weniger und lässt
@@ -97,7 +97,8 @@ FS? 0
 ```
 
 beste Lösung:  
-(letzte Lösung mit der Beschränkung auf positive Konstanten).
+(letzte Lösung mit der Beschränkung auf positive Konstanten, denn beim
+HP-41 liefert der Befehl 'SIGN' für das Argument 0 den Wert 1 statt 0).
 
 ```assembly
 5
@@ -105,6 +106,8 @@ FS? 0
   SGN
 *             ; oder /
 ```
+
+>Quelle: Bill Kolb (265)
 
 
 <a name="7-3"></a>
@@ -295,11 +298,7 @@ RTN
 -----------------------------------------------------------------
 
 "STX" (Aufruf `XEQ X`) vertauscht die Inhalte von REGX, REGY, REGZ und REGT mit
-denen der Variablen (-24)..(-26), (-20).  
-"STS" (Aufruf `XEQ S`) legt die Inhalte von REGX bis REGT in (-24)..(-26), (-20)
-ab.  
-"STR" (Aufruf `XEQ R`) bring die Inhalte der Variablen (-24)..(-26), (-20) nach
-`REGX` bis `REGT`.
+denen der Variablen (-24)..(-26), (-20).
 
 ```assembly
 LBL X
@@ -315,6 +314,9 @@ RTN
 ```
 >LN=30
 
+"STS" (Aufruf `XEQ S`) legt die Inhalte von REGX bis REGT in (-24)..(-26), (-20)
+ab.
+
 ```assembly
 LBL S
   STO X
@@ -328,6 +330,9 @@ LBL S
 RTN
 ```
 >LN=30
+
+"STR" (Aufruf `XEQ R`) bring die Inhalte der Variablen (-24)..(-26), (-20) nach
+REGX` bis REGT.
 
 ```assembly
 LBL R
@@ -513,7 +518,7 @@ RTN
 -------------------------------------------------------------------
 
 `*` (bzw. `+`), `LASTx`, `Rv` multipliziert (bzw. addiert) die Inhalte von
-`REGX` und `REGY`, ohne den Inhalt vom REGX, REGZ und REGT zu verändern. Im
+REGX und REGY, ohne den Inhalt vom REGX, REGZ und REGT zu verändern. Im
 Vergleich zum HP-41 bedingt nützlich, da der HP-35s kein L Regsiter besitzt ist,
 welches beim HP-41 für Kontrollzahlen verwendet werden kann.
 >Quelle: Kiyoshi Akima (3456).

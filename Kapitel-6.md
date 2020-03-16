@@ -6,12 +6,16 @@ Flags
   - [6-1 Flagschaltungen "FT"](#6-1)
   - [6-2 Flag setzen oder löschen in Abhängigkeit vom Wert in X](#6-2)
   - [6-3 Massenlöschung von Flags ("CFX" & "CFA")](#6-3)
-  - [6-4 Synthetisches Umschalten von Flags ("IF")](#6-4)
+  - 6-4 Synthetisches Umschalten von Flags ("IF")
   - [6-5 Blick auf die Flags ("VF")](#6-5)
-  - [6-6 Synthetisches Umschalten von Flag 55 ("55")](#6-6)
+  - 6-6 Synthetisches Umschalten von Flag 55 ("55")
   - [6-7 Rücksetzen der Flags ("RF")](#6-7)
   - [6-8 Massensteuerung von Flags](#6-8)
-  - [6-9 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen](#6-9)
+  - 6-13 Flag 12 stets bei Bedarf setzen
+  - 6-14 Flag 21
+  - 6-15 Beliebiges Flag synthetisch setzen oder löschen ("SET" & "CLR")
+  - 6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen
+  - [6-18 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen](#6-18)
 
 ---
 
@@ -24,9 +28,9 @@ Die Befehlsfolge `FC?C <nm>, SF <nm>` setzt ein Flag, wenn es gelöscht war und
 löscht es, wenn es gesetzt war. Sie kann auf einem HP-35s nicht gewinnbringend
 eingesetzt werden.
 
-Die Umsetzung erfolgt mit 'GTO' (Methode 4) in Zusammenhang mit den
-Flag-Befehlen 'FS?, SF, CF', bewahrt andere Flags, Stapel und Register, benötigt
-5 Schritte auf dem HP-35s.
+Die Umsetzung erfolgt mit `GTO` (Methode 4) in Zusammenhang mit den
+Flag-Befehlen `FS?`, `SF`, `CF`, bewahrt andere Flags, Stapel und Register,
+benötigt 5 Schritte auf dem HP-35s.
 
 ```assembly
 @IF:
@@ -40,13 +44,13 @@ Flag-Befehlen 'FS?, SF, CF', bewahrt andere Flags, Stapel und Register, benötigt
 @END_IF:
 ```
 
-"FT" (Aufruf `XEQ T`) schaltet das Flag, dessen Nummer (0-5) in `REGX` liegt,
-um: `LBL "FT", FC?C IND X, SF IND X, RTN`.
+"FT" (Aufruf `XEQ T`) schaltet das Flag, dessen Nummer (0-5) in REGX liegt, um:
+`LBL "FT", FC?C IND X, SF IND X, RTN`.
 
 Eine _direkte_ Übersetzung ist nicht möglich, da die Flag-Befehle vom HP-35s
 keine indirekte Adressierung unterstützen. Die "FT" Umsetzung nutzt den Stapel
 (Methode 2), die Statistikregister (Kontrollzahl `n`), und die Variable `T` zur
-Sicherung von `REGT`.
+Sicherung von REGT.
 
 ```assembly
 LBL T
@@ -135,9 +139,8 @@ bestimmten 'Block' von Flags, z.B. die Flags 1-3 durch '1.003, XEQ X'.
 Der Inhalt von X und REGT (sowie REGZ bei "CFA") gehen verloren.
 
 Eine einfache Übersetzung der HP-41 Befehlsfolge
-'LBL "CFA", .025, LBL "CFX", CF IND X, ISG X, GTO "CFX", RDN, RTN'
-ist für den HP-35s nicht möglich, der direkte Einsatz von 'CF <n>' ist hier
-effizienter.
+`LBL "CFA", .025, LBL "CFX", CF IND X, ISG X, GTO "CFX", RDN, RTN` ist für den
+HP-35s nicht möglich, der direkte Einsatz von 'CF <n>' ist hier effizienter.
 
 ```assembly
 LBL A
@@ -182,13 +185,6 @@ RTN
 > LBL X, LN=84
 
 >Quelle: William Cheeseman (4381) (PPC CJ, V7N5P7).
-
-
-<a name="6-4"></a>
-6-4 Synthetisches Umschalten von Flags ("IF")
----------------------------------------------
-
-Synthetische Programmierung ist beim HP-35s nicht möglich. Vgl. [6-2](#6-2)
 
 
 <a name="6-5"></a>
@@ -269,14 +265,6 @@ RTN
 >Quelle: Roger Hill (4940) (PPC ROM).
 
 
-<a name="6-6"></a>
-6-6 Synthetisches Umschalten von Flag 55 ("55")
------------------------------------------------
-
-Auf dem HP-41 kann mit Flag 55 das Druckerflag 55 an- bzw. ausgeschaltet werden. 
-Der Anschluss eines Druckers ist jedoch beim HP-35s nicht möglich.
-
-
 <a name="6-7"></a>
 6-7 Rücksetzen der Flags ("RF")
 -------------------------------
@@ -310,7 +298,7 @@ CF 11
 
 Eine wichtige Anwendung ist die Massensteuerung von Flags, so dass alle 12 Flags
 auf einen Schlag in den gewünschten Zustand versetzt werden können. Die
-zugrundeliegende Befehlsfolge lautet `"XXXXXXX", XEQ E003`, worin _"XXXXXXX"_
+zugrundeliegende Befehlsfolge lautet _"XXXXXXX"_, `XEQ E003`, worin _"XXXXXXX"_
 die binäre Zeile zur Herstellung der Flags bedeuten soll. Diese Befehlsfolge
 benutzt im Hauptprogramm 40 Bytes, also ebensoviele! wie für 1 Zahl und 1 Befehl
 nötig sind; mithin werden Bytes eingespart, sobald die binäre Zahl _"XXXXXXX"_
@@ -342,15 +330,15 @@ XEQ STOFLAGS  ; XEQ E061
 ; ...
 ```
 
-### Unterprogramme
+### Unterprogramme "RCLFLAG" und "STOFLAG"
 
-Man ruft einfach 'RCLFLAG' auf, um den Zustand der Flags in Form einer binären
-Zahl geliefert zu bekommen. Die Variable `M` wird für das Auslesen der Flags und
-`Z` zur Sicherung von `REGZ` genutzt.
+Man ruft einfach `XEQ RCLFLAG` auf, um den Zustand der Flags in Form einer
+binären Zahl geliefert zu bekommen. Die Variable `M` wird für das Auslesen der
+Flags und `Z` zur Sicherung von REGZ genutzt.
 
-Mit 'STOFLAG' können Sie den Zustand der Flags wiederherstellen. Die Variable
-`M` wird für das Setzen der Flags und `Y`, `Z` und `T` zur Sicherung von `REGY`,
-`REGZ` und `REGT` genutzt.
+Mit `XEQ STOFLAG` können Sie den Zustand der Flags wiederherstellen. Die
+Variable `M` wird für das Setzen der Flags und `Y`, `Z` und `T` zur Sicherung
+von REGY, REGZ und REGT genutzt.
 
 ```assembly
 LBL E
@@ -557,9 +545,75 @@ RTN
 >Quelle: Erweiterte Funktionen des HP-41 - leicht gemacht von Keith Jarett, Bearb. Heinz Dalkowski
 
 
-<a name="6-9"></a>
+<a name="6-17"></a>
+6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen
+--------------------------------------------------------------------
+
+1. Sollen zwei Bedingungen, die durch logisches Und verbunden sind, abgefragt
+werden, muss die zweite Abfrage invertiert werden. Beispiel: Soll "SUB" genau
+dann ausgeführt werden, wenn 'x=0' gilt und _gleichzeitig_ Flag 0 gesetzt ist,
+kann dies mit der Befehlsfolge
 ```
-6-9 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen
+;...
+; x=0?
+;   FC? 0       ; nicht unterstützt vom HP-35s
+;     GTO @50
+; XEQ SUB
+; @50:
+  x=0?
+    GTO @40
+      GTO @50
+    @40:
+    FS? 0
+  XEQ SUB
+  @50:
+;...
+```
+oder mit der logisch gleichwertigen Befehlsfolge
+```
+;...
+FS? 0
+  x!=0?
+    GTO @60
+XEQ SUB
+@60:
+;...
+```
+erreicht werden.
+
+2. Sollen zwei Bedingungen, die durch logisches Oder (also
+'nichtausschliessendes Oder', nicht zu verwechseln mit dem umgangssprachlichen
+'entweder-oder', bei dem eine Bedingung die andere ausschliesst) verbunden sind,
+abgefragt werden, muss die erste Abfrage invertiert werden. Beispiel: Soll "SUB"
+genau dann ausgeführt werden, wenn _mindestens eine_ der beiden Bedingungen
+'x=0' oder 'Flag 0 gesetzt' ist erfüllt ist (logisches Oder), kann dies mit der
+Befehlsfolge
+```
+;...
+x!=0?
+  FS? 0
+    XEQ SUB
+;...
+```
+oder mit der logisch gleichwertigen Befehlsfolge (Vgl. auch 2-8)
+```
+;...
+; FC? 0         ; nicht unterstützt vom HP-35s
+;   x=0?
+;     XEQ SUB
+  FS? 0
+    XEQ SUB
+  x=0?
+    XEQ SUB
+;...
+```
+erreicht werden.
+
+>Quelle: HP Key Notes V5N2P12.
+
+
+<a name="6-18"></a>
+6-18 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen
 ----------------------------------------------------------------------------
 
 Die drei folgenden Flag-Funktion sind zwar nicht auf dem HP-35s verfügbar,
