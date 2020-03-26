@@ -6,15 +6,10 @@ Flags
   - [6-1 Flagschaltungen "FT"](#6-1)
   - [6-2 Flag setzen oder löschen in Abhängigkeit vom Wert in X](#6-2)
   - [6-3 Massenlöschung von Flags ("CFX" & "CFA")](#6-3)
-  - 6-4 Synthetisches Umschalten von Flags ("IF")
   - [6-5 Blick auf die Flags ("VF")](#6-5)
-  - 6-6 Synthetisches Umschalten von Flag 55 ("55")
   - [6-7 Rücksetzen der Flags ("RF")](#6-7)
   - [6-8 Massensteuerung von Flags](#6-8)
-  - 6-13 Flag 12 stets bei Bedarf setzen
-  - 6-14 Flag 21
-  - 6-15 Beliebiges Flag synthetisch setzen oder löschen ("SET" & "CLR")
-  - 6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen
+  - [6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen](#6-17)
   - [6-18 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen](#6-18)
 
 ---
@@ -44,7 +39,7 @@ benötigt 5 Schritte auf dem HP-35s.
 @END_IF:
 ```
 
-"FT" (Aufruf `XEQ T`) schaltet das Flag, dessen Nummer (0-5) in REGX liegt, um:
+"FT" (Aufruf `XEQ T`) schaltet das Flag, dessen Nummer (0-4) in REGX liegt, um:
 `LBL "FT", FC?C IND X, SF IND X, RTN`.
 
 Eine _direkte_ Übersetzung ist nicht möglich, da die Flag-Befehle vom HP-35s
@@ -132,19 +127,19 @@ CF 1
 6-3 Massenlöschung von Flags ("CFX" & "CFA")
 --------------------------------------------
 
-"CFX" löscht den durch die im X-Register liegende Kontrollzahl 'abc.lmn'
-bestimmten 'Block' von Flags, z.B. die Flags 1-3 durch '1.003, XEQ X'.
-
-"CFA" (Aufruf mit 'XEQ A') stellt 0.004 voran, um die Flags 0-4 zu löschen.
-Der Inhalt von X und REGT (sowie REGZ bei "CFA") gehen verloren.
+"CFX" löscht den durch die im REGX liegende Kontrollzahl 'abc.lmn'
+bestimmten 'Block' von Flags, z.B. die Flags 1-3 durch `1.003`, `XEQ X`.  
+"CFA" (Aufruf mit `XEQ A`) stellt 0.011 voran, um die Flags 0-11 zu löschen. Der
+Inhalt von Variable `X` und REGT (sowie REGZ bei "CFA") gehen verloren.
 
 Eine einfache Übersetzung der HP-41 Befehlsfolge
 `LBL "CFA", .025, LBL "CFX", CF IND X, ISG X, GTO "CFX", RDN, RTN` ist für den
-HP-35s nicht möglich, der direkte Einsatz von 'CF <n>' ist hier effizienter.
+HP-35s nicht möglich, der direkte Einsatz von `CF` ist oft effizienter (Vgl.
+auch [6-7](6-7)).
 
 ```assembly
 LBL A
-  0.004
+  0.011
 
 LBL X
   STO X
@@ -172,6 +167,27 @@ LBL X
     Z+
     x=y?
       CF 4
+    Z+
+    x=y?
+      CF 5
+    Z+
+    x=y?
+      CF 6
+    Z+
+    x=y?
+      CF 7
+    Z+
+    x=y?
+      CF 8
+    Z+
+    x=y?
+      CF 9
+    Z+
+    x=y?
+      CF 10
+    Z+
+    x=y?
+      CF 11
 
     Rv
     ISG X       ; X=X+1
@@ -289,7 +305,7 @@ CF 11
 ```
 
 >Quelle: Valentin Albillo (4747) & Carter Buck (4783) (PPC ROM).  
->Quelle: HP Benutzeranleitung F2215AA-90002
+>Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
 
 
 <a name="6-8"></a>
@@ -553,7 +569,7 @@ RTN
 werden, muss die zweite Abfrage invertiert werden. Beispiel: Soll "SUB" genau
 dann ausgeführt werden, wenn 'x=0' gilt und _gleichzeitig_ Flag 0 gesetzt ist,
 kann dies mit der Befehlsfolge
-```
+```assembly
 ;...
 ; x=0?
 ;   FC? 0       ; nicht unterstützt vom HP-35s
@@ -570,7 +586,7 @@ kann dies mit der Befehlsfolge
 ;...
 ```
 oder mit der logisch gleichwertigen Befehlsfolge
-```
+```assembly
 ;...
 FS? 0
   x!=0?
@@ -588,7 +604,7 @@ abgefragt werden, muss die erste Abfrage invertiert werden. Beispiel: Soll "SUB"
 genau dann ausgeführt werden, wenn _mindestens eine_ der beiden Bedingungen
 'x=0' oder 'Flag 0 gesetzt' ist erfüllt ist (logisches Oder), kann dies mit der
 Befehlsfolge
-```
+```assembly
 ;...
 x!=0?
   FS? 0
@@ -596,7 +612,7 @@ x!=0?
 ;...
 ```
 oder mit der logisch gleichwertigen Befehlsfolge (Vgl. auch 2-8)
-```
+```assembly
 ;...
 ; FC? 0         ; nicht unterstützt vom HP-35s
 ;   x=0?

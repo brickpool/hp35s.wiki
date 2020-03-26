@@ -39,14 +39,15 @@ Offset | Data Type | Size | Name     | Content
 
 ## Display
 
-Offset | Data Type | Size | Name     | Content
------- | --------- | ---- | -------- | -----------------------------
-1272   | Byte      | 1    | bStartId | Start: 47h
-1273   | unknown   | 1403 | -        | binary
-2676   | Word      | 2    | wTimer2  | Elapsed seconds since last on
-2678   | Word      | 2    | wTimer3  | Elapsed seconds since last on
-2680   | unknown   | 513  | -        | binary
-3193   | Byte      | 1    | bEndId   | End: 47h
+Offset | Data Type | Size | Name      | Content
+------ | --------- | ---- | --------- | ---------------------------------
+1272   | Byte      | 1    | bStartId  | Start: 47h
+1273   | unknown   | 1403 | -         | binary
+2676   | Word      | 2    | wTimer2   | Elapsed seconds since last on
+2678   | Word      | 2    | wTimer3   | Elapsed seconds since last on
+2680   | unknown   | 96   | -         | (Display Cache?)
+2776   | unknown   | 417  | -         | binary
+3193   | Byte      | 1    | bEndId    | End: 47h
 
 ## Program Index
 
@@ -64,12 +65,19 @@ Offset | Data Type | Size | Name      | Content
 3608   | unknown   | 150  | -         | binary
 3758   | ByteArray | 3    | rgbInstr  | Last or current program instruction
 
-## Unknown
+## Program Control
 
-Offset | Data Type | Size | Name    | Content
------- | --------- | ---- | ------- | -----------------------------
-3761   | unknown   | 1407 | -       | binary
-5168   | Word      | 2    | wTimer4 | Elapsed seconds since last on
+Offset | Data Type | Size | Name        | Content
+------ | --------- | ---- | ----------- | --------------------------------------------
+3761   | unknown   | 250  | -           | binary
+3912   | C-String  | 41   | szLstLitter | Last Litterals (EQN strings or const values)
+3953   | unknown   | 58   | -           |
+3954   | Byte      | 1    | -           |
+4011   | String    | 5    | usLstLetter | Last Letter Key/s (Opcode or C-String)
+3953   | Byte      | 1    | -           |
+4018   | C-String  | 5    | szPrgmTop   | Top of program memory (ASCII character)
+4023   | unknown   | 1145 | -           | binary
+5168   | Word      | 2    | wTimer4     | Elapsed seconds since last on
 
 ## Code and Data Segment
 
@@ -107,6 +115,7 @@ Offset | Data Type | Size   | Name        | Content
 
 ## Links
 - [HP33S Checksum](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv016.cgi?read=93972)
+- [HP 35s Checksum explained](https://www.hpmuseum.org/forum/thread-3041-post-26925.html)
 - [HP-33s keystroke encoding and checksums](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv016.cgi?read=94346)
 - [Internal view of the HP 35s](http://www.finetune.jp/~lyuka/interests/calc/hp35s/)
 - [HP35S assembly methods](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv017.cgi?read=124908)

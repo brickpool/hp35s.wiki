@@ -1,6 +1,21 @@
 # Opcodes
 
-Opcodes used by the Emulation software.
+Opcodes used by the HP-35s (Emulation) software.
+
+Each instruction is stored in a block of 3 bytes.
+
+On the simulator, if you save the state and check the produced \*.ep file,
+the programs are stored at the very end of the file, in reverse order
+(last 3 bytes are the 1st op code).
+
+Example:
+
+Byte | Description
+---- | ---------------------------------------------------------------
+  01 | is apparently a multi purposes bitset of flags
+  01 | is a parameter, here it means `A` (`LBL B` would be `01 02 7B`)
+  7B | is the op code of `LBL`
+
 
 ## Instruction `01`
 
