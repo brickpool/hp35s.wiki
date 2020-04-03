@@ -1,4 +1,4 @@
-* [Home](Home)
+* [HP-35s Startpage](Home)
 * Assembler
   * [Directives](Directives)
   * [Symbols](Symbols)
@@ -10,9 +10,10 @@
   * [Key Layout](Key-Layout)
   * [File Format](File-Format)
   * [Macros](Macros)
-* Miscellaneous
-  * [Character Set](Character-Set)
-* Tricks, Tipps für den HP-35-s (de)
-  * [1 - Elementare Funktionen und Operationen](Kapitel-1)
-  * [6 - Flags](Kapitel-6)
-  * [7 - Umgang mit dem Stapel](Kapitel-7)
+* Applications Book (en|de)
+  * [Angle Conversation](Angle-Conversation)
+  * [Base Conversations](Base-Conversations)
+  * [Elementare Funktionen u. Operationen (de)](Kapitel-1)
+  * [Flags (de)](Kapitel-6)
+  * [Umgang mit dem Stapel (de)](Kapitel-7)
+  * [Apendix - Character Set](Character-Set)

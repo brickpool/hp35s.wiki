@@ -45,7 +45,7 @@ globale Marke (mit 4 Ziffern) können nicht angesteuert werden.
 
 ### Verlust offener Rücksprünge
 Sämtliche von `RTN`-Befehlen auszulösenden Rücksprünge gehen verloren, wenn ein
-Unterprogramm von Hand über `XEQ` aufgerufen oder wenn `\<.`, `RTN` gedrückt
+Unterprogramm von Hand über `XEQ` aufgerufen oder wenn `\<+`, `RTN` gedrückt
 wird.
 
 ### Dezimalpunkte und Exponenten
