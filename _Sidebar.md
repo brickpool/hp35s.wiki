@@ -16,4 +16,5 @@
   * [Elementare Funktionen u. Operationen (de)](Kapitel-1)
   * [Flags (de)](Kapitel-6)
   * [Umgang mit dem Stapel (de)](Kapitel-7)
+  * [Weekday](Weekday)
   * [Apendix - Character Set](Character-Set)
