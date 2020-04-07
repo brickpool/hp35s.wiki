@@ -127,7 +127,7 @@ LINE  | DATA        | OPERATIONS              | DISPLAY | REMARKS
 ----- | ----------- | ----------------------- | ------- | -----------------
 1     |             | `⮣` `BASE` `2'HEX`      |         | hexadecimal input
 2     | 7D0Fh       | `7` `SIN` `0` `1/x` `⮣` |         |
-&nbsp;|             | `BASE` `6'h`             | 7D0Fh  |
+&nbsp;|             | `BASE` `6'h`            | 7D0Fh   |
 3     |             | `⮣` `BASE` `1'DEC`      | 32015   | decimal mode
 
 

@@ -99,9 +99,9 @@ LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 1     | x     | `⮣` `→DEG`          |         | 
 2     |       | `1` `0` `0` `0` `÷` |         | 
 
->One circle has 6283 mils.
->The US use 6400 divisions instead.
->The Russians use 6000 mil divisions.
+>One circle has 6283 mils.  
+>The US use 6400 divisions instead.  
+>The Russians use 6000 mil divisions.  
 >The French use 6280 mils, the Swedens use 6300 mils.
 
 
@@ -111,9 +111,9 @@ _Note:_ x = input data in degrees
 
 _Example:_ 90° = 1571 mils
 
-LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
------ | ----- | ------------------------- | ------- | -------
-1     | x     | `⮢` `→RAD`       |         | 
+LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
+----- | ----- | ------------------- | ------- | -------
+1     | x     | `⮢` `→RAD`          |         | 
 2     |       | `1` `0` `0` `0` `×` |         | 
 
 

@@ -15,6 +15,7 @@
   * [Base Conversations](Base-Conversations)
   * [Elementare Funktionen u. Operationen (de)](Kapitel-1)
   * [Flags (de)](Kapitel-6)
+  * [Register Operations](Register-Operations)
   * [Umgang mit dem Stapel (de)](Kapitel-7)
   * [Weekday](Weekday)
   * [Apendix - Character Set](Character-Set)
