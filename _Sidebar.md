@@ -13,6 +13,7 @@
 * Applications Book (en|de)
   * [Angle Conversation](Angle-Conversation)
   * [Base Conversations](Base-Conversations)
+  * [Complex Hyperbolic Functions](Complex-Hyperbolic-Functions)
   * [Elementare Funktionen u. Operationen (de)](Kapitel-1)
   * [Flags (de)](Kapitel-6)
   * [Register Operations](Register-Operations)

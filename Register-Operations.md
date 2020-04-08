@@ -2,7 +2,7 @@ Register Operations
 ===================
 
 In the following eighteen routines, x, y, z, t and r<sub>k</sub> denote the
-contents of registers X, Y, Z, T and R<sub>k</sub>, respectively. (k = A, B,
+contents of registers X, Y, Z, T and R<sub>a</sub>, respectively. (a = A, B,
 &hellip;, Z)
 
 1 Clear stack; retain all storage registers
@@ -39,9 +39,9 @@ x -._ '---> X
      '----> lost
 ```
 
-LINE  | DATA  | OPERATIONS            | DISPLAY | REMARKS
------ | ----- | --------------------- | ------- | -------
-1     |       | `⮣` `CLEAR` `1'X` `+` |         | 
+LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
+----- | ----- | ----------- | ------- | -------
+1     |       | `🄲` `+`     |         | 
 
 
 3 Delete y
@@ -59,9 +59,9 @@ x ----)---> X
       '---> lost
 ```
 
-LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
------ | ----- | ----------------------------- | ------- | -------
-1     |       | `x<>y` `⮣` `CLEAR` `1'X` `+`  |         | 
+LINE  | DATA  | OPERATIONS      | DISPLAY | REMARKS
+----- | ----- | --------------- | ------- | -------
+1     |       | `x<>y` `🄲` `+`  |         | 
 
 
 4 Reverse the stack
@@ -214,10 +214,9 @@ y ---/-'--> Y
 x --'-----> X
 ```
 
-LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
------ | ----- | --------------------------------- | ------- | -------
-1     |       | `ENTER` `ENTER` `⮣` `CLEAR` `1'X` |         | 
-2     |       | `+` `R↓`                          |         | 
+LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
+----- | ----- | ----------------------------- | ------- | -------
+1     |       | `ENTER` `ENTER` `🄲` `+` `R↓`  |         | 
 
 
 12 Copy y and x into T and Z, respectively
@@ -235,16 +234,15 @@ y ---'-/--> Y
 x ----'---> X
 ```
 
-LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
------ | ----- | --------------------------------- | ------- | -------
-1     |       | `ENTER` `ENTER` `⮣` `R↑` `ENTER`  |         | 
-2     |       | `R↓` `x<>y`                       |         | 
+LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
+----- | ----- | ------------------------------- | ------- | -------
+1     |       | `x<>y` `ENTER` `ENTER` `🄲` `+`  |         | 
+2     |       | `R↓` `x<>y`                     |         | 
 
-
-13a Swap x and r<sub>k</sub> (z into T)
+13a Swap x and r<sub>a</sub> (z into T)
 ---------------------------------------
 
-(Exchange x and r<sub>k</sub>, t is lost), where k = A, B, &hellip;, Z.
+(Exchange x and r<sub>a</sub>, t is lost), where a = A, B, &hellip;, Z.
 
 _xyzt &rarr; RYZZ_
 
@@ -254,20 +252,20 @@ t --'  .--> T
 z ----'---> Z
 y --------> Y
 x ---._.--> X
-rk --' '--> Rk
+ra --' '--> Ra
 ```
 
-LINE  | DATA  | OPERATIONS            | DISPLAY | REMARKS
------ | ----- | --------------------- | ------- | -----------------
-1     |       | `RCL`                 |         | k is an alpha and
-2     | k     | `x<>y` `⮣` `STO`      |         | A &le; k &le; Z
-3     | k     | `⮣` `CLEAR` `1'X` `+` |         | 
+LINE  | DATA  | OPERATIONS        | DISPLAY | REMARKS
+----- | ----- | ----------------- | ------- | -----------------
+1     |       | `RCL`             |         | a is an alpha and
+2     | a     | `x<>y` `⮣` `STO`  |         | A &le; k &le; Z
+3     | a     | `🄲` `+`           |         | 
 
 
-13b Swap x and r<sub>k</sub>
+13b Swap x and r<sub>a</sub>
 ----------------------------
 
-(Exchange x and r<sub>k</sub>, t is retained), where k = A, B, &hellip;, Z.
+(Exchange x and r<sub>a</sub>, t is retained), where a = A, B, &hellip;, Z.
 
 _xyzt &rarr; RYZT_
 
@@ -276,13 +274,13 @@ t --------> T
 z --------> Z
 y --------> Y
 x ---._.--> X
-rk --' '--> Rk
+ra --' '--> Ra
 ```
 
 LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 ----- | ----- | ----------- | ------- | -----------------
-1     |       | `⮢` `x≶`    |         | k is an alpha and
-2     | k     |             |         | A &le; k &le; Z
+1     |       | `⮢` `x≶`    |         | a is an alpha and
+2     | a     |             |         | A &le; k &le; Z
 
 
 14 Swap y and z
@@ -331,9 +329,9 @@ y ---/-\---> Y
 x --'   '--> X
 ```
 
-LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
------ | ----- | --------------------------- | ------- | -------
-1     |       | `R↓` `R↓` `x<>y` `R↓` `R↓`  |         | 
+LINE  | DATA  | OPERATIONS            | DISPLAY | REMARKS
+----- | ----- | --------------------- | ------- | -------
+1     |       | `⮣` `R↑` `x<>y` `R↓`  |         | 
 
 
 17 Swap x and z

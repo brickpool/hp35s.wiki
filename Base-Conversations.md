@@ -27,11 +27,11 @@ d<sub>f+1</sub>)<sub>b</sub> * b<sup>f</sup>, see example 3.
 LINE  | DATA              | OPERATIONS                        | DISPLAY             | REMARKS
 ----- | ----------------- | --------------------------------- | ------------------- | ---------------------------------------------
 1     | b                 | `ENTER` `ENTER`                   |                     |
-2     | I                 | `⮣` `STO` `I` `⮣` `LN`            |                    |
+2     | I                 | `⮣` `STO` `A` `⮣` `LN`            |                    |
 3     |                   | `x<>y` `LN` `÷`                   | D                   |
 4     |                   | `⮢` `INTG` `6'IP`                 | f                   | Let f be the largest
 &nbsp;|                   |                                   |                     | integer &les; D
-5     |                   | `x<>y` `ENTER` `ENTER` `RCL` `I`  |                     |
+5     |                   | `x<>y` `ENTER` `ENTER` `RCL` `A`  |                     |
 6     |                   | `R↓` `R↓` `x<>y` `y˟` `÷`         | E<sub>1</sub>       | d<sub>i</sub> = integer part of E<sub>i</sub>
 &nbsp;|                   |                                   |                     | (i=1, &hellip;, f)
 7     | d<sub>1</sub>     | `-` `×`                           | E<sub>2</sub>       | 
@@ -80,11 +80,11 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 ----- | ----- | --------------------------------- | ------- | --------------------------------
 1     | 8     | `ENTER` `ENTER` `6` `.` `0`       |         |
 2     |       | `2` `3` `E` `2` `3`               |         |
-3     |       | `⮣` `STO` `I` `⮣` `LN`            |         |
+3     |       | `⮣` `STO` `A` `⮣` `LN`            |         |
 4     |       | `x<>y` `⮣` `LN` `÷`               | 26.33   | 
 5     |       | `⮢` `INTG` `6'IP`                 | 26      | f=26 (Note: this gives
 &nbsp;|       |                                   |         | the exponent in base 8)
-6     |       |  `x<>y` `ENTER` `ENTER` `RCL` `I` |         |
+6     |       |  `x<>y` `ENTER` `ENTER` `RCL` `A` |         |
 7     |       | `R↓` `R↓` `x<>y` `y˟` `÷`         | 1.99    | d<sub>1</sub>=1
 8     | 1     | `-` `×`                           | 7.94    | d<sub>2</sub>=7
 9     | 7     | `-` `×`                           | 7.54    | d<sub>3</sub>=7
