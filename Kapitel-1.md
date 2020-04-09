@@ -9,7 +9,7 @@ Elementare Funktionen und Operationen
   - [1-5 Benutzung von Alpha-Marken](#1-5)
   - [1-6 Fehlende bedingte Verzweigungen](#1-6)
   - [1-7 Letzte Ziffern bei 'SCI'-Darstellung sichtbar machen](#1-7)
-  - [1-9 Totallöschunq](#1-9)
+  - [1-9 TotallÃ¶schunq](#1-9)
   - [1-10 Bytes](#1-10)
   - [1-20 Eintasten von Exponenten](#1-20)
   - [1-23 GAUs](#1-23)
@@ -22,42 +22,42 @@ Elementare Funktionen und Operationen
 <a name="1-1"></a>
 1-1 Standardzeichen zur Anzeige bringen
 ---------------------------------------
-Das setzen von Flag 10 ist erforderlich. Die gewünschte Zeichenkette wird per
+Das setzen von Flag 10 ist erforderlich. Die gewÃ¼nschte Zeichenkette wird per
 `EQN` Befehl erzeugt. Zahlen, Klammern und Operatoren lassen sich direkt
-auswählen. Für Alpha-Zeichen führen Sie zuerst den Befehl `RCL` aus und
-anschließend drücken Sie eine Alpha-Taste (rote Beschriftung). Entnehmen Sie 
-andere (Mathematische oder Sonder-)Zeichen, die sich erzeugen lassen, über
+auswÃ¤hlen. FÃ¼r Alpha-Zeichen fÃ¼hren Sie zuerst den Befehl `RCL` aus und
+anschlieÃŸend drÃ¼cken Sie eine Alpha-Taste (rote Beschriftung). Entnehmen Sie 
+andere (Mathematische oder Sonder-)Zeichen, die sich erzeugen lassen, Ã¼ber
 Funktionen oder Konstanten und bearbeiten Sie diese bei Bedarf mittels Pfeil-
-und Rücktaste (![\BS]). Entnehmen Sie die Zeichen, die sich erzeugen
-lassen, der ![Zeichen-Tabelle].
+und RÃ¼cktaste (![\BS]). Entnehmen Sie die Zeichen, die sich erzeugen
+lassen, der [Zeichen-Tabelle].
 
 
 <a name="1-2"></a>
 1-2 Positionierung
 ------------------
 Im Run- oder Prgm-Modus positioniert `GTO.` gefolgt von einer _globalen Marke_
-(z.B. `A`) mit abgeschlossen `ENTER`, den Programmzeiger auf die zugehörige
-`LBL`-Marke im Programmspeicher (der `.` ist im RUN-Modus nicht nötig).
+(z.B. `A`) mit abgeschlossen `ENTER`, den Programmzeiger auf die zugehÃ¶rige
+`LBL`-Marke im Programmspeicher (der `.` ist im RUN-Modus nicht nÃ¶tig).
 `GTO.`, gefolgt von einem Buchstaben und einer 3-ziffrigen Zahl setzt den Zeiger
 auf genau die angegebene Zeilen-Nummer in dem Programm, welche sich im
-Rechner befinden muss. Programme können nicht mehr als 999 Zeilen haben.
-Zeilen-Nummern ohne globale Marke (mit 4 Ziffern) können nicht angesteuert
+Rechner befinden muss. Programme kÃ¶nnen nicht mehr als 999 Zeilen haben.
+Zeilen-Nummern ohne globale Marke (mit 4 Ziffern) kÃ¶nnen nicht angesteuert
 werden.
 
-### Verlust offener Rücksprünge
-Sämtliche von `RTN`-Befehlen auszulösenden Rücksprünge gehen verloren, wenn ein
-Unterprogramm von Hand über `XEQ` aufgerufen oder wenn ![\<+], `RTN` gedrückt
+### Verlust offener RÃ¼cksprÃ¼nge
+SÃ¤mtliche von `RTN`-Befehlen auszulÃ¶senden RÃ¼cksprÃ¼nge gehen verloren, wenn ein
+Unterprogramm von Hand Ã¼ber `XEQ` aufgerufen oder wenn ![\<+], `RTN` gedrÃ¼ckt
 wird.
 
 ### Dezimalpunkte und Exponenten
 Wenn (im Prgm-Modus) eine Zahl eingetastet werden soll, die mehr als 12 Zeichen
-(inkl. Exponenten) enthält, signalisiert ein Pfeil, dass zusätzliche Zeichen
-vorhanden sind. Beim HP-35s sind beleibig viele Zeichen möglich, solange noch
-genügend Speicher vorhanden ist.
+(inkl. Exponenten) enthÃ¤lt, signalisiert ein Pfeil, dass zusÃ¤tzliche Zeichen
+vorhanden sind. Beim HP-35s sind beleibig viele Zeichen mÃ¶glich, solange noch
+genÃ¼gend Speicher vorhanden ist.
 
 ### 'R/S' verglichen mit 'STOP'
 Ein laufendes Programm kann mit `R/S` angehalten werden. Wenn kein Programm
-läuft, startet ein `R/S` das Programm auf der Zeile, auf die der Rechner
+lÃ¤uft, startet ein `R/S` das Programm auf der Zeile, auf die der Rechner
 positioniert ist.
 
 >Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002  
@@ -68,17 +68,17 @@ positioniert ist.
 <a name="1-3"></a>
 1-3 Symbolbezeichnungen
 -----------------------
-Die beim HP-41 typischen Symbole sind auf dem HP-35s nicht verfügbar.
+Die beim HP-41 typischen Symbole sind auf dem HP-35s nicht verfÃ¼gbar.
 
 ```assembly
 LBL A
   SF 10
 
-  ; 'Graugans': ist als Zeichen nicht verfügbar, 
+  ; 'Graugans': ist als Zeichen nicht verfÃ¼gbar, 
   ; folgend das Equivalant
   eqn ')-'
 
-  ; 'verkehrte Graugans': ist als Zeichen nicht verfügbar, 
+  ; 'verkehrte Graugans': ist als Zeichen nicht verfÃ¼gbar, 
   ; folgend das Equivalant
   eqn '-('
 
@@ -87,14 +87,14 @@ LBL A
   ; folgend das Equivalant
   eqn '\^t'
 
-  ; Text-Folge-Zeichen oder 'faules T': ist als Zeichen nicht verfügbar, 
+  ; Text-Folge-Zeichen oder 'faules T': ist als Zeichen nicht verfÃ¼gbar, 
   ; folgend das Equivalant
   eqn '[-'
 
   ; 'Vollzeichen':
   ; ist als Zeichen '\[]' vorhanden, aber am HP-35s nicht aufrufbar
 
-  ; nützliche HP-35s Symbole
+  ; nÃ¼tzliche HP-35s Symbole
   ; 'Pfeil rechts':
   eqn '\->'
 
@@ -113,7 +113,7 @@ Programm-Marke aufzunehmen, ist der Befehl `LBL` mit einer Bezeichnung bestehend
 aus einem Alpha-Zeichen zu versehen (Eine Programm-Marke nutzt 3 Bytes). Das
 Alpha-Zeichen ist ein einzelner Buchstabe von A bis Z. Einer Prgramm-Marke kann
 nicht mehr als einmal zugewiesen werden. Beim Versuch verursacht eine Meldung
-`DUPLICAT.LBL`. Dardurch ist der HP-35s auf maximal 26 Marken beschränkt.
+`DUPLICAT.LBL`. Dardurch ist der HP-35s auf maximal 26 Marken beschrÃ¤nkt.
 
 >Quelle: [Program boundaries](https://support.hp.com/us-en/document/c01747644#boundary)
 
@@ -122,24 +122,24 @@ nicht mehr als einmal zugewiesen werden. Beim Versuch verursacht eine Meldung
 1-6 Fehlende bedingte Verzweigungen
 -----------------------------------
 Im Gegensatz zum HP-41 stehen auf dem HP-35s die Befehle `x>=0?` bzw. `x>=y?`
-und `x<=0?` bzw. `x<=y?` zur Verfügung. Für `x>0?` kann man trotzdem `x!=0?`,
-`x>0?` aufeinanderfolgend; und für `x>=y?` alternativ `x!=y?`, `x>y?` weiterhin
-nutzen. Es werden aber jeweils 3 Bytes mehr benötigt.
+und `x<=0?` bzw. `x<=y?` zur VerfÃ¼gung. FÃ¼r `x>0?` kann man trotzdem `x!=0?`,
+`x>0?` aufeinanderfolgend; und fÃ¼r `x>=y?` alternativ `x!=y?`, `x>y?` weiterhin
+nutzen. Es werden aber jeweils 3 Bytes mehr benÃ¶tigt.
 
 
 <a name="1-7"></a>
 1-7 Letzte Ziffern bei 'SCI'-Darstellung sichtbar machen
 --------------------------------------------------------
-Um die maximale Anzahl Ziffern sichtbar zu machen ist SCI 11 zu wählen. Mit den
+Um die maximale Anzahl Ziffern sichtbar zu machen ist SCI 11 zu wÃ¤hlen. Mit den
 Pfeiltasten kann auch eine mehrstellige Exponenten angezeigt werden.
 
 
 <a name="1-9"></a>
-1-9 Totallöschunq
+1-9 TotallÃ¶schunq
 -----------------
-Um den gesamten Speicher zu löschen, halten Sie die Taste Löschen/Abbrechen
-(![\CC]) gedrückt, anschließend halten Sie die `R/S`-Taste gedrückt und betätigen
-sie zusätzlich `i` (![\im]). Wenn Sie anschliessend alle drei Tasten loslassen,
+Um den gesamten Speicher zu lÃ¶schen, halten Sie die Taste LÃ¶schen/Abbrechen
+(![\CC]) gedrÃ¼ckt, anschlieÃŸend halten Sie die `R/S`-Taste gedrÃ¼ckt und betÃ¤tigen
+sie zusÃ¤tzlich `i` (![\im]). Wenn Sie anschliessend alle drei Tasten loslassen,
 erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich war.
 
 >Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
@@ -148,10 +148,10 @@ erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich war.
 <a name="1-10"></a>
 1-10 Bytes
 ----------
-Die HP-35s Befehle benötigen jeweils nur 3 Bytes, während Zahlen (z.B. `0`) und
-Gleichungen (`EQN`) mindestens 38 Bytes (35 + 3 für den Befehl) verbrauchen.
+Die HP-35s Befehle benÃ¶tigen jeweils nur 3 Bytes, wÃ¤hrend Zahlen (z.B. `0`) und
+Gleichungen (`EQN`) mindestens 38 Bytes (35 + 3 fÃ¼r den Befehl) verbrauchen.
 Sind in einem Programm gleiche Zahlen (oder Gleichungen bzw. Texte) enthalten,
-erspart man sich jeweils 33 Bytes, wenn man dies über ein Unterprogramm aufruft.
+erspart man sich jeweils 33 Bytes, wenn man dies Ã¼ber ein Unterprogramm aufruft.
 Bei dieser Betrachtung ist vorausgesetzt, dass das Unterprogramm aus einer Zeile
 mit einem abschliessden `RTN` besteht.
 
@@ -159,7 +159,7 @@ mit einem abschliessden `RTN` besteht.
 <a name="1-20"></a>
 1-20 Eintasten von Exponenten
 -----------------------------
-Es ist überflüssig, im Anschluss an `E` mehr als die notwendigen Anzahl von
+Es ist Ã¼berflÃ¼ssig, im Anschluss an `E` mehr als die notwendigen Anzahl von
 Ziffer einzugeben.
 
 >Quelle: Bill Kolb (265).
@@ -168,43 +168,43 @@ Ziffer einzugeben.
 <a name="1-23"></a>
 1-23 GAUs
 ---------
-Sofern Tasten funktionsunfähig sind, wirkt dies für den Nutzer wie ein GAU
-(größter anzunehmende Unfall). Bevor der Rechner zurückgesetzt wird, sollte
-geprüft werden, ob nur eine bzw. wenige Taste gestorben sind, da der HP-35s nur
-über Tastatur programmierbar ist.
+Sofern Tasten funktionsunfÃ¤hig sind, wirkt dies fÃ¼r den Nutzer wie ein GAU
+(grÃ¶ÃŸter anzunehmende Unfall). Bevor der Rechner zurÃ¼ckgesetzt wird, sollte
+geprÃ¼ft werden, ob nur eine bzw. wenige Taste gestorben sind, da der HP-35s nur
+Ã¼ber Tastatur programmierbar ist.
 
 Es gibt Erfolge (zumindest ist es ein Versuch wert) beim "Reparieren" einer
-Taste mit einer Spülung Alkohol (reines Isopropanol). Hierzu wird die
-Flüssigkeit einige Male mit einer Spritze zwischen Kappe und Frontplatte
-gebracht, anchliessend den überschüssige Alkohol abschütteln und trocknen
+Taste mit einer SpÃ¼lung Alkohol (reines Isopropanol). Hierzu wird die
+FlÃ¼ssigkeit einige Male mit einer Spritze zwischen Kappe und Frontplatte
+gebracht, anchliessend den Ã¼berschÃ¼ssige Alkohol abschÃ¼tteln und trocknen
 lassen.
 
 Wenn dies kein Erfolg hat und die einzige Alternative darin besteht, einen neue
-Rechner zu kaufen, ist der folgende Reperaturversuch möglicherweise die letzte
-Rettung für den Rechner. Die Beschreibung für die lautet wie folgt:
+Rechner zu kaufen, ist der folgende Reperaturversuch mÃ¶glicherweise die letzte
+Rettung fÃ¼r den Rechner. Die Beschreibung fÃ¼r die lautet wie folgt:
 
 1. Entfernen Sie die Gummistopfen in den vier Ecken des Batteriefachs, ziehen
   Sie dann den Gummistreifen an der Unterseite des Rechners ab und entfernen Sie
-  die sechs Schrauben. Die vordere und hintere Gehäusehälfte werden ebenfalls
-  von fünf Kunststoffverschlüssen zusammengehalten, einer in der Mitte an der
-  Oberkante, einer in der Mitte auf jeder Seite und einer in der Nähe des Bodens
+  die sechs Schrauben. Die vordere und hintere GehÃ¤usehÃ¤lfte werden ebenfalls
+  von fÃ¼nf KunststoffverschlÃ¼ssen zusammengehalten, einer in der Mitte an der
+  Oberkante, einer in der Mitte auf jeder Seite und einer in der NÃ¤he des Bodens
   auf jeder Seite.
-2. Ein leichtes Ziehen an den Gehäusehälften und vorsichtiges Aushebeln trennt
-  die Vorder- und Rückseite. Entfernen Sie die 25 kleinen Schrauben, die die
+2. Ein leichtes Ziehen an den GehÃ¤usehÃ¤lften und vorsichtiges Aushebeln trennt
+  die Vorder- und RÃ¼ckseite. Entfernen Sie die 25 kleinen Schrauben, die die
   Leiterplatte festhalten, aber dadurch ist diese noch nicht frei. Bei genauem
   Hinsehen wird sich herausstellen, dass die Pfosten, in die Schrauben
-  eingeschraubt wurden. Schneiden Sie die Pfosten bündig mit der Leiterplatte
+  eingeschraubt wurden. Schneiden Sie die Pfosten bÃ¼ndig mit der Leiterplatte
   ab, und mit ein wenig vorsichtigem Aufhebeln wird die Leiterplatte
-  freigegeben. Sobald die Platine herauskommt, kommt als nächstes eine dünne
+  freigegeben. Sobald die Platine herauskommt, kommt als nÃ¤chstes eine dÃ¼nne
   Gummimembran zu Vorschein, dann die Tasten selbst. Die Tasten sind in zwei
   Gruppen mit einem Kunststoffrahmen verbunden sind,  wobei die vier Pfeiltasten
   an einer separaten Gummimembran befestigt sind.
-3. Die Vorderseite der Hauptplatine ist mit einer dünnen Folie aus weißem
+3. Die Vorderseite der Hauptplatine ist mit einer dÃ¼nnen Folie aus weiÃŸem
   Kunststoff bedeckt. Durch den Kunststoff sind kleine Unebenheiten sichtbar,
-  die als Kontakte erscheinen. Die weiße Plastikfolie klebt flächig an der
+  die als Kontakte erscheinen. Die weiÃŸe Plastikfolie klebt flÃ¤chig an der
   Leiterplatte und die Metallkuppeln kleben zwischen der Folie und  der
-  Leiterplatte. Die Folie muss abgezogen werden, damit störende Unebenheiten auf
-  Leiterplatte gereinigt werdenkönnen. Der Zusammenbau erfolgt in umgekehrter
+  Leiterplatte. Die Folie muss abgezogen werden, damit stÃ¶rende Unebenheiten auf
+  Leiterplatte gereinigt werdenkÃ¶nnen. Der Zusammenbau erfolgt in umgekehrter
   Reihenfolge, Plastikfolie muss hierzu wieder aufgeklebt sein.
 
 >Quelle [MoHPC - (HP-35s) Are bad keys fixable?](https://www.hpmuseum.org/forum/thread-6722.html)
@@ -213,9 +213,9 @@ Rettung für den Rechner. Die Beschreibung für die lautet wie folgt:
 <a name="1-25"></a>
 1-25 SGN
 --------
-Die Funktion `SGN` ist beim HP-35 im Gegensatz zum HP-41 funktionell. Für das
-Argument 0 liefert es den korrekten Wert 0, für negative Zahlen den Wert -1 und
-für positive Zahlen den Wert 1.
+Die Funktion `SGN` ist beim HP-35 im Gegensatz zum HP-41 funktionell. FÃ¼r das
+Argument 0 liefert es den korrekten Wert 0, fÃ¼r negative Zahlen den Wert -1 und
+fÃ¼r positive Zahlen den Wert 1.
 
 >Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
 
