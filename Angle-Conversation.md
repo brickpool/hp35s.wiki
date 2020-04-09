@@ -13,7 +13,7 @@ LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
 ----- | ----- | ------------------------- | ------- | ---------------------------
 1     | x     | `MODE` `1'DEG`            |         | If x is in decimal degrees,
 &nbsp;|       |                           |         | go to 3
-2     |       | `⮢` `HMS→`                | D       |
+2     |       | ![\<+] `HMS→`             | D       |
 3     |       |                           |         | If Sx° E, go to 4,
 &nbsp;|       |                           |         | If Sx° W, go to 5,
 &nbsp;|       |                           |         | If Nx° W, go to 6,
@@ -27,7 +27,7 @@ LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
 7     |       |                           |         | For degrees, minutes,
 &nbsp;|       |                           |         | seconds, go to 8.
 &nbsp;|       |                           |         | Otherwise, stop.
-8     |       | `⮣` `→HMS`                |         |
+8     |       | ![\+>] `→HMS`             |         |
 
 
 Azimuth to bearing
@@ -48,7 +48,7 @@ LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 ----- | ----- | ----------------------- | ------- | ---------------------------
 1     | x     | `MODE` `1'DEC`          |         | If x is in decimal degrees,
 &nbsp;|       |                         |         | go to 3
-2     |       | `⮢` `HMS→`              | D       |
+2     |       | ![\<+] `HMS→`           | D       |
 3     |       |                         |         | If 0 < x < 90, go to 7,
 &nbsp;|       |                         |         | If 90 < x < 180, go to 4,
 &nbsp;|       |                         |         | If 180 < x < 270, go to 5,
@@ -61,7 +61,7 @@ LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 7     |       |                         |         | For degrees, minutes,
 &nbsp;|       |                         |         | seconds, go to 8.
 &nbsp;|       |                         |         | Otherwise, stop.
-8     |       | `⮣` `→HMS`              |         |
+8     |       | ![\+>] `→HMS`           |         |
 
 
 Radians to degrees
@@ -69,12 +69,12 @@ Radians to degrees
 _Note:_ x = input data in radians
 
 _Example:_  
-1. 1 radians = 57,30° (To see full display, press `&lsh;` `DISPLAY` `4'ALL`)
+1. 1 radians = 57,30° (To see full display, press ![\<+] `DISPLAY` `4'ALL`)
 2. <sup>3</sup>&frasl;<sub>4</sub> &pi; radians = 135°
 
-LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
------ | ----- | ----------- | ------- | -------
-1     | x     | `⮣` `→DEG`  |         | 
+LINE  | DATA  | OPERATIONS    | DISPLAY | REMARKS
+----- | ----- | ------------- | ------- | -------
+1     | x     | ![\+>] `→DEG` |         | 
 
 
 Degrees to radians
@@ -82,12 +82,12 @@ Degrees to radians
 _Note:_ x = input data in degrees
 
 _Example:_  
-1. 1° = 0.02 radians (To see full display, press `&lsh;` `DISPLAY` `4'ALL`)
+1. 1° = 0.02 radians (To see full display, press ![\<+] `DISPLAY` `4'ALL`)
 2. 266° = 4.64° radians
 
-LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
------ | ----- | ----------- | ------- | -------
-1     | x     | `⮢` `→RAD`  |         | 
+LINE  | DATA  | OPERATIONS    | DISPLAY | REMARKS
+----- | ----- | ------------- | ------- | -------
+1     | x     | ![\<+] `→RAD` |         | 
 
 
 Mils to degrees
@@ -96,7 +96,7 @@ _Example:_ 1571 mils = 90°
 
 LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 ----- | ----- | ------------------- | ------- | -------
-1     | x     | `⮣` `→DEG`          |         | 
+1     | x     | ![\+>] `→DEG`       |         | 
 2     |       | `1` `0` `0` `0` `÷` |         | 
 
 >One circle has 6283 mils.  
@@ -113,7 +113,7 @@ _Example:_ 90° = 1571 mils
 
 LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 ----- | ----- | ------------------- | ------- | -------
-1     | x     | `⮢` `→RAD`          |         | 
+1     | x     | ![\<+] `→RAD`       |         | 
 2     |       | `1` `0` `0` `0` `×` |         | 
 
 
@@ -138,3 +138,6 @@ LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 ----- | ----- | ------------------- | ------- | -------
 1     | x     | `ENTER` `.` `9` `÷` |         | 
 
+
+[\<+]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/lsh.png
+[\+>]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/rsh.png

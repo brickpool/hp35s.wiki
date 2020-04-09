@@ -239,8 +239,8 @@ länger)
 Die Routine "SA" kann dazu benutzt werden, die Wirkung einer anderen Routine auf
 den Stapel sichtbar zu machen. Zunächst `XEQ A`, dann die zu testende Routine
 (z.B. `LASTx`, `STO T`, `x<>y`) ausführen. Anschliessend Stapel betrachten (mit
-`VIEW X, Y, Z, T`). "SA" (für den HP-35s) benutzt das Variablen `X, `Y`, `Z` und
-`T`. - Vgl. auch [7-11](#7-11).
+`VIEW X, Y, Z, T`). "SA" (für den HP-35s) benutzt das Variablen `X`, `Y`, `Z`
+und `T`. - Vgl. auch [7-11](#7-11).
 
 ```assembly
 LBL A
@@ -332,7 +332,7 @@ RTN
 >LN=30
 
 "STR" (Aufruf `XEQ R`) bring die Inhalte der Variablen (-24)..(-26), (-20) nach
-REGX` bis REGT.
+REGX bis REGT.
 
 ```assembly
 LBL R

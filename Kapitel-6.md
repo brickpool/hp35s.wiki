@@ -320,7 +320,7 @@ benutzt im Hauptprogramm 40 Bytes, also ebensoviele! wie für 1 Zahl und 1 Befehl
 nötig sind; mithin werden Bytes eingespart, sobald die binäre Zahl _"XXXXXXX"_
 im X-Register (3 Bytes) oder in einer Variablen (6 Bytes) vorliegt.
 
-\- Um die den gewünschten Flagzustand herstellende binäre Zahl festzulegen,
+Um die den gewünschten Flagzustand herstellende binäre Zahl festzulegen,
 schreibt man die Standorte aller 12 Flags als binäre 12-Bit-Zahl auf, mit Einsen
 für gesetzte und Nullen für gelöschte Flags, und gruppiert dann die Bits in
 Bytes zu je 8 Bits. Das folgende Beispiel setzt die Flags `1`, `2`, `3`, `10`
@@ -567,7 +567,7 @@ RTN
 
 1. Sollen zwei Bedingungen, die durch logisches Und verbunden sind, abgefragt
 werden, muss die zweite Abfrage invertiert werden. Beispiel: Soll "SUB" genau
-dann ausgeführt werden, wenn 'x=0' gilt und _gleichzeitig_ Flag 0 gesetzt ist,
+dann ausgeführt werden, wenn `x=0?` gilt und _gleichzeitig_ Flag 0 gesetzt ist,
 kann dies mit der Befehlsfolge
 ```assembly
 ;...
@@ -598,11 +598,11 @@ XEQ SUB
 erreicht werden.
 
 2. Sollen zwei Bedingungen, die durch logisches Oder (also
-'nichtausschliessendes Oder', nicht zu verwechseln mit dem umgangssprachlichen
-'entweder-oder', bei dem eine Bedingung die andere ausschliesst) verbunden sind,
+_nichtausschliessendes Oder_, nicht zu verwechseln mit dem umgangssprachlichen
+_entweder-oder_, bei dem eine Bedingung die andere ausschliesst) verbunden sind,
 abgefragt werden, muss die erste Abfrage invertiert werden. Beispiel: Soll "SUB"
 genau dann ausgeführt werden, wenn _mindestens eine_ der beiden Bedingungen
-'x=0' oder 'Flag 0 gesetzt' ist erfüllt ist (logisches Oder), kann dies mit der
+`x=0?` oder _Flag 0 gesetzt_ ist erfüllt ist (logisches Oder), kann dies mit der
 Befehlsfolge
 ```assembly
 ;...

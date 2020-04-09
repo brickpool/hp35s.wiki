@@ -27,20 +27,20 @@ d<sub>f+1</sub>)<sub>b</sub> * b<sup>f</sup>, see example 3.
 LINE  | DATA              | OPERATIONS                        | DISPLAY             | REMARKS
 ----- | ----------------- | --------------------------------- | ------------------- | ---------------------------------------------
 1     | b                 | `ENTER` `ENTER`                   |                     |
-2     | I                 | `⮣` `STO` `A` `⮣` `LN`            |                    |
+2     | I                 | ![\+>] `STO` `A` ![\+>] `LN`      |                     |
 3     |                   | `x<>y` `LN` `÷`                   | D                   |
-4     |                   | `⮢` `INTG` `6'IP`                 | f                   | Let f be the largest
+4     |                   | ![\<+] `INTG` `6'IP`              | f                   | Let f be the largest
 &nbsp;|                   |                                   |                     | integer &les; D
 5     |                   | `x<>y` `ENTER` `ENTER` `RCL` `A`  |                     |
 6     |                   | `R↓` `R↓` `x<>y` `y˟` `÷`         | E<sub>1</sub>       | d<sub>i</sub> = integer part of E<sub>i</sub>
 &nbsp;|                   |                                   |                     | (i=1, &hellip;, f)
 7     | d<sub>1</sub>     | `-` `×`                           | E<sub>2</sub>       | 
 **8** | **d<sub>i</sub>** | `-` `×`                           | **E<sub>i+1</sub>** | **Perform 8 for i=2, &hellip;, f**
-9     |                   | `⮢` `DISPLAY` `4'ALL`             | E<sub>f+1</sub>     |
+9     |                   | ![\<+] `DISPLAY` `4'ALL`          | E<sub>f+1</sub>     |
 
 
 _Example 1:_
-Convert 1206 to hexadecimal (base 16).
+Convert 1206 to hexadecimal (base 16).  
 (The hexadecimal digits are 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F)
 
 _Answer:_
@@ -48,7 +48,7 @@ _Answer:_
 
 LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 ----- | ----- | ----------------------- | ------- | ----------------
-1     |       | `⮣` `BASE` `2'HEX`      |         | hexadecimal mode
+1     |       | ![\+>] `BASE` `2'HEX`   |         | hexadecimal mode
 2     | 1206  | `1` `2` `0` `6` `ENTER` | 4B6h    |
 
 
@@ -60,7 +60,7 @@ _Answer:_
 
 LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 ----- | ----- | ----------------------- | ------- | ----------
-1     |       | `⮣` `BASE` `3'OCT`      |         | octal mode
+1     |       | ![\+>] `BASE` `3'OCT`   |         | octal mode
 2     | 513   | `1` `2` `0` `6` `ENTER` | 1001o   |
 
 
@@ -80,11 +80,11 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 ----- | ----- | --------------------------------- | ------- | --------------------------------
 1     | 8     | `ENTER` `ENTER` `6` `.` `0`       |         |
 2     |       | `2` `3` `E` `2` `3`               |         |
-3     |       | `⮣` `STO` `A` `⮣` `LN`            |         |
-4     |       | `x<>y` `⮣` `LN` `÷`               | 26.33   | 
-5     |       | `⮢` `INTG` `6'IP`                 | 26      | f=26 (Note: this gives
+3     |       | ![\+>] `STO` `A` ![\+>] `LN`      |         |
+4     |       | `x<>y` ![\+>] `LN` `÷`            | 26.33   | 
+5     |       | ![\<+] `INTG` `6'IP`              | 26      | f=26 (Note: this gives
 &nbsp;|       |                                   |         | the exponent in base 8)
-6     |       |  `x<>y` `ENTER` `ENTER` `RCL` `A` |         |
+6     |       | `x<>y` `ENTER` `ENTER` `RCL` `A`  |         |
 7     |       | `R↓` `R↓` `x<>y` `y˟` `÷`         | 1.99    | d<sub>1</sub>=1
 8     | 1     | `-` `×`                           | 7.94    | d<sub>2</sub>=7
 9     | 7     | `-` `×`                           | 7.54    | d<sub>3</sub>=7
@@ -116,24 +116,20 @@ hexadecimal mode)
 
 LINE  | DATA        | OPERATIONS              | DISPLAY     | REMARKS
 ----- | ----------- | ----------------------- | ----------- | -----------
-1     |             | `⮣` `BASE` `3'OCT`      |             | octal input
+1     |             | ![\+>] `BASE` `3'OCT`   |             | octal input
 2     | 730020461o  | `7` `3` `0` `0` `2`     |             |
-&nbsp;|             | `0` `4` `6` `1` `⮣`     |             |
+&nbsp;|             | `0` `4` `6` `1` ![\+>]  |             |
 &nbsp;|             | `BASE` `7'o`            | 730020461o  |
-3     |             | `⮣` `BASE` `1'DEC`      |             | decimal mode
+3     |             | ![\+>] `BASE` `1'DEC`   |             | decimal mode
 
 
-LINE  | DATA        | OPERATIONS              | DISPLAY | REMARKS
------ | ----------- | ----------------------- | ------- | -----------------
-1     |             | `⮣` `BASE` `2'HEX`      |         | hexadecimal input
-2     | 7D0Fh       | `7` `SIN` `0` `1/x` `⮣` |         |
-&nbsp;|             | `BASE` `6'h`            | 7D0Fh   |
-3     |             | `⮣` `BASE` `1'DEC`      | 32015   | decimal mode
+LINE  | DATA        | OPERATIONS                  | DISPLAY | REMARKS
+----- | ----------- | --------------------------- | ------- | -----------------
+1     |             | ![\+>] `BASE` `2'HEX`       |         | hexadecimal input
+2     | 7D0Fh       | `7` `SIN` `0` `1/x` ![\+>]  |         |
+&nbsp;|             | `BASE` `6'h`                | 7D0Fh   |
+3     |             | ![\+>] `BASE` `1'DEC`       | 32015   | decimal mode
 
 
-
-
-
-
-
-
+[\<+]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/lsh.png
+[\+>]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/rsh.png

@@ -19,9 +19,9 @@ x --'  /--> X
 0 ----'
 ```
 
-LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
------ | ----- | ------------------- | ------- | -------
-1     |       | `⮣` `CLEAR` `5'STK` |         | 
+LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
+----- | ----- | ----------------------- | ------- | -------
+1     |       | ![\+>] `CLEAR` `5'STK`  |         | 
 
 
 2 Delete x
@@ -41,7 +41,7 @@ x -._ '---> X
 
 LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 ----- | ----- | ----------- | ------- | -------
-1     |       | `🄲` `+`     |         | 
+1     |       | ![\CC] `+`  |         | 
 
 
 3 Delete y
@@ -59,9 +59,9 @@ x ----)---> X
       '---> lost
 ```
 
-LINE  | DATA  | OPERATIONS      | DISPLAY | REMARKS
------ | ----- | --------------- | ------- | -------
-1     |       | `x<>y` `🄲` `+`  |         | 
+LINE  | DATA  | OPERATIONS        | DISPLAY | REMARKS
+----- | ----- | ----------------- | ------- | -------
+1     |       | `x<>y` ![\CC] `+` |         | 
 
 
 4 Reverse the stack
@@ -98,7 +98,7 @@ x ----\-'
 
 LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 ----- | ----- | ----------- | ------- | -------
-1     |       | `⮣` `R↑`    |         | 
+1     |       | ![\+>] `R↑` |         | 
 
 
 6 Fetch t to Y
@@ -116,9 +116,9 @@ y ---\-'
 x --------> X
 ```
 
-LINE  | DATA  | OPERATIONS      | DISPLAY | REMARKS
------ | ----- | --------------- | ------- | -------
-1     |       | `⮣` `R↑` `x<>y` |         | 
+LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
+----- | ----- | ------------------- | ------- | -------
+1     |       | ![\+>] `R↑` `x<>y`  |         | 
 
 
 7 Fetch z
@@ -193,9 +193,9 @@ y ----'---> Y
 x --------> X
 ```
 
-LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
------ | ----- | ------------------------------- | ------- | -------
-1     |       | `x<>y` `ENTER` `ENTER` `⮣` `R↑` |         | 
+LINE  | DATA  | OPERATIONS                          | DISPLAY | REMARKS
+----- | ----- | ----------------------------------- | ------- | -------
+1     |       | `x<>y` `ENTER` `ENTER` ![\+>] `R↑`  |         | 
 
 
 11 Copy y and x into Z and T, respectively
@@ -214,9 +214,9 @@ y ---/-'--> Y
 x --'-----> X
 ```
 
-LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
------ | ----- | ----------------------------- | ------- | -------
-1     |       | `ENTER` `ENTER` `🄲` `+` `R↓`  |         | 
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     |       | `ENTER` `ENTER` ![\CC] `+` `R↓`   |         | 
 
 
 12 Copy y and x into T and Z, respectively
@@ -234,10 +234,10 @@ y ---'-/--> Y
 x ----'---> X
 ```
 
-LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
------ | ----- | ------------------------------- | ------- | -------
-1     |       | `x<>y` `ENTER` `ENTER` `🄲` `+`  |         | 
-2     |       | `R↓` `x<>y`                     |         | 
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     |       | `x<>y` `ENTER` `ENTER` ![\CC] `+` |         | 
+2     |       | `R↓` `x<>y`                       |         | 
 
 13a Swap x and r<sub>a</sub> (z into T)
 ---------------------------------------
@@ -255,11 +255,11 @@ x ---._.--> X
 ra --' '--> Ra
 ```
 
-LINE  | DATA  | OPERATIONS        | DISPLAY | REMARKS
------ | ----- | ----------------- | ------- | -----------------
-1     |       | `RCL`             |         | a is an alpha and
-2     | a     | `x<>y` `⮣` `STO`  |         | A &le; k &le; Z
-3     | a     | `🄲` `+`           |         | 
+LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
+----- | ----- | ------------------- | ------- | -----------------
+1     |       | `RCL`               |         | a is an alpha and
+2     | a     | `x<>y` ![\+>] `STO` |         | A &le; k &le; Z
+3     | a     | ![\CC] `+`          |         | 
 
 
 13b Swap x and r<sub>a</sub>
@@ -279,7 +279,7 @@ ra --' '--> Ra
 
 LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 ----- | ----- | ----------- | ------- | -----------------
-1     |       | `⮢` `x≶`    |         | a is an alpha and
+1     |       | ![\<+] `x≶` |         | a is an alpha and
 2     | a     |             |         | A &le; k &le; Z
 
 
@@ -295,9 +295,9 @@ y ---' '--> Y
 x --------> X
 ```
 
-LINE  | DATA  | OPERATIONS            | DISPLAY | REMARKS
------ | ----- | --------------------- | ------- | -------
-1     |       | `R↓` `x<>y` `⮣` `R↑`  |         | 
+LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
+----- | ----- | ----------------------- | ------- | -------
+1     |       | `R↓` `x<>y` ![\+>] `R↑` |         | 
 
 
 15 Swap z and t
@@ -329,9 +329,9 @@ y ---/-\---> Y
 x --'   '--> X
 ```
 
-LINE  | DATA  | OPERATIONS            | DISPLAY | REMARKS
------ | ----- | --------------------- | ------- | -------
-1     |       | `⮣` `R↑` `x<>y` `R↓`  |         | 
+LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
+----- | ----- | ----------------------- | ------- | -------
+1     |       | ![\+>] `R↑` `x<>y` `R↓` |         | 
 
 
 17 Swap x and z
@@ -371,3 +371,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 ----- | ----- | ----------------------------- | ------- | -------
 1     |       | `R↓` `x<>y` `R↓` `R↓` `x<>y`  |         | 
 
+
+[\<+]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/lsh.png
+[\+>]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/rsh.png
+[\CC]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/cancel.png

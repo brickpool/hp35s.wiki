@@ -25,33 +25,34 @@ Elementare Funktionen und Operationen
 Das setzen von Flag 10 ist erforderlich. Die gewünschte Zeichenkette wird per
 `EQN` Befehl erzeugt. Zahlen, Klammern und Operatoren lassen sich direkt
 auswählen. Für Alpha-Zeichen führen Sie zuerst den Befehl `RCL` aus und
-anschließend drücken Sie eine alpha-Taste (rote Beschriftung). Entnehmen Sie die
+anschließend drücken Sie eine Alpha-Taste (rote Beschriftung). Entnehmen Sie 
 andere (Mathematische oder Sonder-)Zeichen, die sich erzeugen lassen, über
 Funktionen oder Konstanten und bearbeiten Sie diese bei Bedarf mittels Pfeil-
-und Rücktaste (_'\BS'_). Entnehmen Sie die Zeichen, die sich erzeugen lassen,
-der [Zeichen-Tabelle](https://github.com/brickpool/hp35s/wiki/Character-Set#equation-character).
+und Rücktaste (![\BS]). Entnehmen Sie die Zeichen, die sich erzeugen
+lassen, der ![Zeichen-Tabelle].
 
 
 <a name="1-2"></a>
 1-2 Positionierung
 ------------------
-Im RUN- oder PRGM-Modus positioniert `GTO.` gefolgt von einer _globalen Marke_
-(z.B. `A`) und abgeschlossen mit `ENTER`, den HP-35s auf eben diese Marke im
-Programmspeicher (der `.` ist im RUN-Modus nicht nötig). `GTO.`, gefolgt von
-einem Buchstaben und einer 3-ziffrigen Zahl setzt den Zeiger auf genau die
-angegebene Zeilen-Nummer in dem Programm, in welchem sich im Rechner befinden
-muss. Programme können nicht mehr als 999 Zeilen haben. Zeilen-Nummern ohne
-globale Marke (mit 4 Ziffern) können nicht angesteuert werden.
+Im Run- oder Prgm-Modus positioniert `GTO.` gefolgt von einer _globalen Marke_
+(z.B. `A`) mit abgeschlossen `ENTER`, den Programmzeiger auf die zugehörige
+`LBL`-Marke im Programmspeicher (der `.` ist im RUN-Modus nicht nötig).
+`GTO.`, gefolgt von einem Buchstaben und einer 3-ziffrigen Zahl setzt den Zeiger
+auf genau die angegebene Zeilen-Nummer in dem Programm, welche sich im
+Rechner befinden muss. Programme können nicht mehr als 999 Zeilen haben.
+Zeilen-Nummern ohne globale Marke (mit 4 Ziffern) können nicht angesteuert
+werden.
 
 ### Verlust offener Rücksprünge
 Sämtliche von `RTN`-Befehlen auszulösenden Rücksprünge gehen verloren, wenn ein
-Unterprogramm von Hand über `XEQ` aufgerufen oder wenn `\<+`, `RTN` gedrückt
+Unterprogramm von Hand über `XEQ` aufgerufen oder wenn ![\<+], `RTN` gedrückt
 wird.
 
 ### Dezimalpunkte und Exponenten
-Wenn (im PRGM-Modus) eine Zahl eingetastet werden soll, die mehr als 12 Zeichen
+Wenn (im Prgm-Modus) eine Zahl eingetastet werden soll, die mehr als 12 Zeichen
 (inkl. Exponenten) enthält, signalisiert ein Pfeil, dass zusätzliche Zeichen
-vorhanden sind. Beim HP35s sind beleibig viele Zeichen möglich, solange noch
+vorhanden sind. Beim HP-35s sind beleibig viele Zeichen möglich, solange noch
 genügend Speicher vorhanden ist.
 
 ### 'R/S' verglichen mit 'STOP'
@@ -137,8 +138,8 @@ Pfeiltasten kann auch eine mehrstellige Exponenten angezeigt werden.
 1-9 Totallöschunq
 -----------------
 Um den gesamten Speicher zu löschen, halten Sie die Taste Löschen/Abbrechen
-('\CC') gedrückt, anschließend halten Sie die `R/S`-Taste gedrückt und betätigen
-sie zusätzlich `i` ('\im'). Wenn Sie anschliessend alle drei Tasten loslassen,
+(![\CC]) gedrückt, anschließend halten Sie die `R/S`-Taste gedrückt und betätigen
+sie zusätzlich `i` (![\im]). Wenn Sie anschliessend alle drei Tasten loslassen,
 erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich war.
 
 >Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
@@ -147,18 +148,18 @@ erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich war.
 <a name="1-10"></a>
 1-10 Bytes
 ----------
-Die HP-35s Befehle benötigen jeweils nur 3 Bytes, während Zahlen (z.B. '0') und
-Gleichungen ('EQN') mindestens 38 Bytes (35 + 3 für den Befehl) verbrauchen.
+Die HP-35s Befehle benötigen jeweils nur 3 Bytes, während Zahlen (z.B. `0`) und
+Gleichungen (`EQN`) mindestens 38 Bytes (35 + 3 für den Befehl) verbrauchen.
 Sind in einem Programm gleiche Zahlen (oder Gleichungen bzw. Texte) enthalten,
 erspart man sich jeweils 33 Bytes, wenn man dies über ein Unterprogramm aufruft.
 Bei dieser Betrachtung ist vorausgesetzt, dass das Unterprogramm aus einer Zeile
-mit einem abschliessden 'RTN' besteht.
+mit einem abschliessden `RTN` besteht.
 
 
 <a name="1-20"></a>
 1-20 Eintasten von Exponenten
 -----------------------------
-Es ist überflüssig, im Anschluss an 'E' mehr als die notwendigen Anzahl von
+Es ist überflüssig, im Anschluss an `E` mehr als die notwendigen Anzahl von
 Ziffer einzugeben.
 
 >Quelle: Bill Kolb (265).
@@ -212,9 +213,14 @@ Rettung für den Rechner. Die Beschreibung für die lautet wie folgt:
 <a name="1-25"></a>
 1-25 SGN
 --------
-Die Funktion 'SGN' ist beim HP-35 im Gegensatz zum HP-41 funktionell. Für das
+Die Funktion `SGN` ist beim HP-35 im Gegensatz zum HP-41 funktionell. Für das
 Argument 0 liefert es den korrekten Wert 0, für negative Zahlen den Wert -1 und
 für positive Zahlen den Wert 1.
 
 >Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
 
+[\im]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/iscr.png
+[\BS]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/bksp.png
+[\<+]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/lsh.png
+[\CC]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/cancel.png
+[Zeichen-Tabelle]: https://github.com/brickpool/hp35s/wiki/Character-Set#equation-character

@@ -17,10 +17,10 @@ _Example:_
 
 sinh(3+2&iscr;) = -4.17 - 9.15&iscr;
 
-LINE  | DATA    | OPERATIONS                    | DISPLAY | REMARKS
------ | ------- | ----------------------------- | ------- | -------
-1     | _x_     | `ENTER` `⮣` `e˟` `x<>y` `+/-` |         | 
-2     |         | `⮣` `e˟` `-` `2` `÷`          | _z_     |
+LINE  | DATA    | OPERATIONS                        | DISPLAY | REMARKS
+----- | ------- | --------------------------------- | ------- | -------
+1     | _x_     | `ENTER` ![\+>] `e˟` `x<>y` `+/-`  |         | 
+2     |         | ![\+>] `e˟` `-` `2` `÷`           | _z_     |
 
 
 Complex hyperbolic cosine
@@ -34,10 +34,10 @@ _Example:_
 
 cosh(1+2&iscr;) = -0.64 + 1.07&iscr;
 
-LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
------ | ----- | ----------------------------- | ------- | -------
-1     | _x_   | `ENTER` `⮣` `e˟` `x<>y` `+/-` |         | 
-2     |       | `⮣` `e˟` `+` `2` `÷`          | _z_     |
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     | _x_   | `ENTER` ![\+>] `e˟` `x<>y` `+/-`  |         | 
+2     |       | ![\+>] `e˟` `+` `2` `÷`           | _z_     |
 
 
 Complex hyperbolic tangent
@@ -53,7 +53,7 @@ tanh(1+2&iscr;) = 1.17 - 0.24&iscr;
 
 LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 ----- | ----- | --------------------------- | ------- | -------
-1     | _x_   | `2` `×` `⮣` `e˟` `1`        |         | 
+1     | _x_   | `2` `×` ![\+>] `e˟` `1`     |         | 
 2     |       | `-` `ENTER` `ENTER` `2` `+` |         |
 3     |       | `÷`                         | _z_     |
 
@@ -71,7 +71,7 @@ coth(1+2&iscr;) = 0.82 + 0.17&iscr;
 
 LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 ----- | ----- | --------------------------- | ------- | -------
-1     | _x_   | `2` `×` `⮣` `e˟` `1`        |         | 
+1     | _x_   | `2` `×` ![\+>] `e˟` `1`     |         | 
 2     |       | `+` `ENTER` `ENTER` `2` `-` |         |
 3     |       | `÷`                         | _z_     |
 
@@ -87,11 +87,11 @@ _Example:_
 
 csch(1+2&iscr;) = -0.22 - 0.64&iscr;
 
-LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
------ | ----- | --------------------------- | ------- | -------
-1     | _x_   | `⮣` `e˟` `⮣` `LASTx` `+/-` |         | 
-2     |       | `⮣` `e˟` `-` `2` `x<>y`     |         |
-3     |       | `÷`                         | _z_     |
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     | _x_   | ![\+>] `e˟` ![\+>] `LASTx` `+/-`  |         | 
+2     |       | ![\+>] `e˟` `-` `2` `x<>y`        |         |
+3     |       | `÷`                               | _z_     |
 
 
 Complex hyperbolic secant
@@ -105,11 +105,11 @@ _Example:_
 
 sech(1+2&iscr;) = -0.41 - 0.69&iscr;
 
-LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
------ | ----- | --------------------------- | ------- | -------
-1     | _x_   | `⮣` `e˟` `⮣` `LASTx` `+/-` |         | 
-2     |       | `⮣` `e˟` `+` `2` `x<>y`     |         |
-3     |       | `÷`                         | _z_     |
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     | _x_   | ![\+>] `e˟` ![\+>] `LASTx` `+/-`  |         | 
+2     |       | ![\+>] `e˟` `+` `2` `x<>y`        |         |
+3     |       | `÷`                               | _z_     |
 
 
 Complex inverse hyperbolic sine
@@ -126,7 +126,7 @@ arsinh(8+5&iscr;) = 2.94 - 0.56&iscr;
 LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 ----- | ----- | --------------------------- | ------- | -------
 1     | _x_   | `ENTER` `ENTER` `×` `1` `+` |         |
-2     |       | `2` `1/x` `y˟` `+` `⮣`      |         |
+2     |       | `2` `1/x` `y˟` `+` ![\+>]   |         |
 3     |       | `ln`                        | _z_     | 
 
 
@@ -144,7 +144,7 @@ arcosh(5+8&iscr;) = 2.94 + 1.01&iscr;
 LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 ----- | ----- | --------------------------- | ------- | -------
 1     | _x_   | `ENTER` `ENTER` `×` `1` `-` |         |
-2     |       | `2` `1/x` `y˟` `+` `⮣`      |         |
+2     |       | `2` `1/x` `y˟` `+` ![\+>]   |         |
 3     |       | `ln`                        | _z_     | 
 
 
@@ -162,7 +162,7 @@ artanh(8-5&iscr;) = 0.09 - 1.51&iscr;
 LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
 ----- | ----- | ------------------------------- | ------- | -------
 1     | _x_   | `ENTER` `1` `+` `ENTER` `ENTER` |         |
-2     |       | `2` `x<>y` `-`  `÷` `⮣`         |         |
+2     |       | `2` `x<>y` `-`  `÷` ![\+>]      |         |
 3     |       | `ln` `2` `÷`                    | _z_     | 
 
 
@@ -180,7 +180,7 @@ arcoth(8-5&iscr;) = 0.09 - 0.06&iscr;
 LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
 ----- | ----- | ------------------------------- | ------- | -------
 1     | _x_   | `ENTER` `1` `+` `ENTER` `ENTER` |         |
-2     |       | `2` `-` `÷` `⮣` `ln`            |         |
+2     |       | `2` `-` `÷` ![\+>] `ln`         |         |
 3     |       | `2` `÷`                         | _z_     | 
 
 
@@ -198,7 +198,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 ----- | ----- | ----------------------------- | ------- | -------
 1     | _x_   | `1/x` `ENTER` `ENTER` `×` `1` |         |
 2     |       | `+` `2` `1/x` `y˟` `+`        |         |
-3     |       | `⮣` `ln`                      | _z_     | 
+3     |       | ![\+>] `ln`                   | _z_     | 
 
 
 Complex inverse hyperbolic secant
@@ -215,5 +215,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 ----- | ----- | ----------------------------- | ------- | -------
 1     | _x_   | `1/x` `ENTER` `ENTER` `×` `1` |         |
 2     |       | `-` `2` `1/x` `y˟` `+`        |         |
-3     |       | `⮣` `ln`                      | _z_     | 
+3     |       | ![\+>] `ln`                   | _z_     | 
 
+
+[\+>]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/rsh.png
