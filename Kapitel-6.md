@@ -286,7 +286,7 @@ RTN
 -------------------------------
 
 Diese Routine versetzt die Flags in den Zustand, den sie nach einer Löschung
-("MEMORY CLEAR") hätten. Der Standardstatus aller 12 Flags ist beim HP-35s
+(`MEMORY CLEAR`) hätten. Der Standardstatus aller 12 Flags ist beim HP-35s
 gelöscht.
  
 ```assembly
