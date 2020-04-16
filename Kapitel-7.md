@@ -428,37 +428,40 @@ gangbare Wege, eine bestimmte Neuordnung zu erreichen. Gewöhnlich wählt man den
 _Tastenärmsten_ Weg, also z.B. `Rv`, `Rv` (2 Taste) statt `R^`, `R^` (4 Tasten).
 
 ```
---------------------------------
 XYZT  (Ausgangsordnung)
 YXZT  x<>y
 ZYXT  x<>y, Rv, Rv, x<>y, Rv
 TXYZ  R^
---------------------------------
+```
+```
 XYTZ  Rv, Rv, x<>y, Rv, Rv
 YXTZ  x<>y, Rv, Rv, x<>y, Rv, Rv
 ZXTY  x<>y, Rv, x<>y
 TXZY  Rv, x<>y, Rv, Rv
---------------------------------
+```
+```
 XZYT  Rv, x<>y, R^
 YZXT  R^, x<>y, Rv, Rv
 ZXYT  Rv, Rv, x<>y, Rv
 TYXZ  x<>y, R^
---------------------------------
+```
+```
 XZTY  x<>y, Rv
 YZTX  Rv
 ZYTX  Rv, x<>y
 TYZX  R^, x<>y, Rv
---------------------------------
+```
+```
 XTYZ  R^, x<>y
 YTXZ  Rv, x<>y, Rv
 ZTXY  Rv, Rv
 XTZY  x<>y, Rv, Rv, x<>y, R^
---------------------------------
+```
+```
 TZXY  Rv, Rv, x<>y
 YTZX  Rv, Rv, x<>y, R^
 ZTYX  x<>y, Rv, Rv
 TZYX  x<>y, Rv, Rv, x<>y
---------------------------------
 ```
 
 ```assembly

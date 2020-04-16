@@ -3,7 +3,7 @@ Complex Hyperbolic Functions
 
 _Note:_
 
-In this section, _x_ and _z_ are complex numbers (with _x_ = a+b&iscr; and _z_ = u+v&iscr;).
+In this section, _x_ and _z_ are complex numbers (with _x_ = a+&iscr;b and _z_ = u+&iscr;v).
 
 
 Complex hyperbolic sine
