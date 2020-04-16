@@ -1,3 +1,17 @@
+Number Theory and Algebra
+=========================
+
+- [Base Conversations](#21-25)
+  - [Decimal integer to any base](#21)
+  - [Integer without exponent in base b to decimal](#23)
+  - Integer with exponent in base b to decimal
+  - Fractional decimal number to base b
+  - Fractional number in base b to decimal
+
+
+---
+
+<a name="21-25"></a>
 Base Conversations
 ==================
 
@@ -5,7 +19,7 @@ _Note:_
 Base conversation algorithms are given for positive values only. To convert a
 negative number, change sign, convert, and change sign result.
 
-
+<a name="21"></a>
 Decimal integer to integer in any base
 --------------------------------------
 
@@ -92,6 +106,7 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 11    | 4     | `-` `×`                           | 2.69    | d<sub>5</sub>=5 (rounded), stop
 
 
+<a name="23"></a>
 Integer without exponent in base b to decimal
 ---------------------------------------------
 

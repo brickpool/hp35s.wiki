@@ -1,3 +1,30 @@
+Machine Related Operations
+==========================
+
+- [Stack Register Operations](#168-174)
+  - [Clear stack](#168-1)
+  - [Delete x](#168-2)
+  - [Delete y](#169-1)
+  - [Reverse the stack](#169-2)
+  - [Fetch t or roll up](#169-3)
+  - [Fetch t to Y](#170-1)
+  - [Fetch z](#170-2)
+  - [Copy x into Z and T](#170-3)
+  - [Copy y into Z](#171-1)
+  - [Copy x into Z and T](#171-2)
+  - [Copy y and x into Z and T respectively](#172-1)
+  - [Copy y and x into T and Z respectively](#172-2)
+  - [Swap x and r<sub>a</sub>](#172-3)
+  - [Swap y and z](#172-4)
+  - [Swap z and t](#173-1)
+  - [Swap x and t](#173-2)
+  - [Swap x and z](#173-3)
+  - [Swap y and t](#174)
+
+
+---
+
+<a name="168-174"></a>
 Register Operations
 ===================
 
@@ -5,6 +32,7 @@ In the following eighteen routines, x, y, z, t and r<sub>a</sub> denote the
 contents of registers X, Y, Z, T and R<sub>a</sub>, respectively. (a = A, B,
 &hellip;, Z)
 
+<a name="168-1"></a>
 1 Clear stack; retain all storage registers
 -------------------------------------------
 
@@ -29,6 +57,7 @@ LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 | **X**   | _x_     | `CLSTK` | _0_     |
 
 
+<a name="168-2"></a>
 2 Delete x
 ----------
 
@@ -54,6 +83,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 | **X**   | _x_     | `CLx`   | _0_     | `+`     | _y_     |
 
 
+<a name="169-1"></a>
 3 Delete y
 ----------
 
@@ -79,6 +109,7 @@ LINE  | DATA  | OPERATIONS        | DISPLAY | REMARKS
 | **X**   | _x_     | `x<>y`  | _y_     | `CLx`   | _0_     | `+`     | _x_     |
 
 
+<a name="169-2"></a>
 4 Reverse the stack
 -------------------
 
@@ -101,6 +132,7 @@ LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 | **X**   | _x_     | `x<>y`  | _y_     | `R↓`    | _x_     | `R↓`    | _z_     | `x<>y`  | _t_     |
 
 
+<a name="169-3"></a>
 5 Fetch t or roll up
 --------------------
 
@@ -126,6 +158,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 | **X**   | _x_     | `R↑`    | _t_     |
 
 
+<a name="170-1"></a>
 6 Fetch t to Y
 --------------
 
@@ -151,6 +184,7 @@ LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 | **X**   | _x_     | `R↑`    | _t_     | `x<>y`  | _x_     |
 
 
+<a name="170-2"></a>
 7 Fetch z
 ---------
 
@@ -176,6 +210,7 @@ LINE  | DATA  | OPERATIONS            | DISPLAY | REMARKS
 | **X**   | _x_     | `R↓`    | _y_     | `R↓`    | _z_     | `x<>y`  | _t_     | `R↓`    | _z_     |
 
 
+<a name="170-3"></a>
 8 Copy x into Z and T
 ---------------------
 
@@ -199,6 +234,7 @@ LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
 | **X**   | _x_     | `ENTER` | _x_     | `ENTER` | _x_     | `R↓`    | _x_     | `R↓`    | _x_     |
 
 
+<a name="171-1"></a>
 9 Copy y into Z
 ---------------
 
@@ -225,6 +261,7 @@ LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
 | **X**   | _x_     | `ENTER` | _x_     | `ENTER` | _x_     | `-`     | _0_     | `R↓`    | _x_     |
 
 
+<a name="171-2"></a>
 10 Copy y into Z and T
 ---------------------
 
@@ -248,6 +285,7 @@ LINE  | DATA  | OPERATIONS                          | DISPLAY | REMARKS
 | **X**   | _x_     | `x<>y`  | _y_     | `ENTER` | _y_     | `ENTER` | _y_     | `R↑`    | _x_     |
 
 
+<a name="172-1"></a>
 11 Copy y and x into Z and T, respectively
 ------------------------------------------
 
@@ -274,6 +312,7 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 | **X**   | _x_     | `ENTER` | _x_     | `ENTER` | _x_     | ![\CC]  | _0_     | `+`     | _x_     | `R↓`    | _x_     |
 
 
+<a name="172-2"></a>
 12 Copy y and x into T and Z, respectively
 ------------------------------------------
 
@@ -300,6 +339,7 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 | **X**   | _x_     | `x<>y`  | _y_     | `ENTER` | _y_     | `ENTER` | _y_     | ![\CC]  | _0_     | `+`     | _y_     | `R↓`    | _y_     | `x<>y`  | _x_     |
 
 
+<a name="172-3"></a>
 13a Swap x and r<sub>a</sub> (z into T)
 ---------------------------------------
 
@@ -355,6 +395,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 | **X**   | _x_     | `x≶ a`  | _r_     |
 
 
+<a name="172-4"></a>
 14 Swap y and z
 ---------------
 
@@ -377,6 +418,7 @@ LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 | **X**   | _x_     | `R↓`    | _y_     | `x<>y`  | _z_     | `R↑`    | _x_     |
 
 
+<a name="173-1"></a>
 15 Swap z and t
 ---------------
 
@@ -399,6 +441,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 | **X**   | _x_     | `R↓`    | _y_     | `R↓`    | _z_     | `x<>y`  | _t_     | `R↓`    | _z_     | `R↓`    | _x_     |
 
 
+<a name="173-2"></a>
 16 Swap x and t
 ---------------
 
@@ -421,6 +464,7 @@ LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 | **X**   | _x_     | `R↑`    | _t_     | `x<>y`  | _x_     | `R↓`    | _t_     |
 
 
+<a name="173-3"></a>
 17 Swap x and z
 ---------------
 
@@ -445,6 +489,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 | **X**   | _x_     | `x<>y`  | _y_     | `R↓`    | _x_     | `R↓`    | _z_     | `x<>y`  | _t_     | `R↓`    | _z_     |
 
 
+<a name="174"></a>
 18 Swap y and t
 ---------------
 

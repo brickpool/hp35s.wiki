@@ -1,3 +1,24 @@
+Geometry and Trigonometry
+=========================
+
+- [Complex Hyperbolic Functions](#38-46)
+  - [Complex hyperbolic sine](#39-1)
+  - [Complex hyperbolic cosine](#39-2)
+  - [Complex hyperbolic tangent](#40-1)
+  - [Complex hyperbolic cotangent](#40-2)
+  - [Complex hyperbolic cosecant](#41-1)
+  - [Complex hyperbolic secant](#41-2)
+  - [Complex inverse hyperbolic sine](#42-1)
+  - [Complex inverse hyperbolic cosine](#42-2)
+  - [Complex inverse hyperbolic tangent](#43)
+  - [Complex inverse hyperbolic cotangent](#44-1)
+  - [Complex inverse hyperbolic cosecant](#44-2)
+  - [Complex inverse hyperbolic secant](#46)
+
+
+---
+
+<a name="38-46"></a>
 Complex Hyperbolic Functions
 ============================
 
@@ -6,6 +27,7 @@ _Note:_
 In this section, _x_ and _z_ are complex numbers (with _x_ = a+&iscr;b and _z_ = u+&iscr;v).
 
 
+<a name="39-1"></a>
 Complex hyperbolic sine
 -----------------------
 
@@ -23,6 +45,7 @@ LINE  | DATA    | OPERATIONS                        | DISPLAY | REMARKS
 2     |         | ![\+>] `e˟` `-` `2` `÷`           | _z_     |
 
 
+<a name="39-2"></a>
 Complex hyperbolic cosine
 -------------------------
 
@@ -40,6 +63,7 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 2     |       | ![\+>] `e˟` `+` `2` `÷`           | _z_     |
 
 
+<a name="40-1"></a>
 Complex hyperbolic tangent
 --------------------------
 
@@ -58,6 +82,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 3     |       | `÷`                         | _z_     |
 
 
+<a name="40-2"></a>
 Complex hyperbolic cotangent
 ----------------------------
 
@@ -76,6 +101,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 3     |       | `÷`                         | _z_     |
 
 
+<a name="41-1"></a>
 Complex hyperbolic cosecant
 ---------------------------
 
@@ -94,6 +120,7 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 3     |       | `÷`                               | _z_     |
 
 
+<a name="41-2"></a>
 Complex hyperbolic secant
 -------------------------
 
@@ -112,6 +139,7 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 3     |       | `÷`                               | _z_     |
 
 
+<a name="42-1"></a>
 Complex inverse hyperbolic sine
 -------------------------------
 
@@ -130,6 +158,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 3     |       | `ln`                        | _z_     | 
 
 
+<a name="42-2"></a>
 Complex inverse hyperbolic cosine
 ---------------------------------
 
@@ -148,6 +177,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 3     |       | `ln`                        | _z_     | 
 
 
+<a name="43"></a>
 Complex inverse hyperbolic tangent
 ----------------------------------
 
@@ -166,6 +196,7 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
 3     |       | `ln` `2` `÷`                    | _z_     | 
 
 
+<a name="44-1"></a>
 Complex inverse hyperbolic cotangent
 ------------------------------------
 
@@ -184,6 +215,7 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
 3     |       | `2` `÷`                         | _z_     | 
 
 
+<a name="44-2"></a>
 Complex inverse hyperbolic cosecant
 -----------------------------------
 _Formula:_
@@ -201,6 +233,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 3     |       | ![\+>] `ln`                   | _z_     | 
 
 
+<a name="46"></a>
 Complex inverse hyperbolic secant
 ---------------------------------
 _Formula:_

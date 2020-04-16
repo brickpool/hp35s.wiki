@@ -1,6 +1,24 @@
+Geometry and Trigonometry
+=========================
+
+- [Angle Conversation](#17-20)
+  - [Bearing to azimuth](#18)
+  - [Azimuth to bearing](#19-1)
+  - [Radians to degrees](#19-2)
+  - [Degrees to radians](#19-3)
+  - |Mils to degrees](#19-4)
+  - [Degrees to mils](#19-5)
+  - [Grads to degrees](#20-1)
+  - [Degrees to grads](#20-2)
+
+
+---
+
+<a name="17-20"></a>
 Angle Conversation
 ==================
 
+<a name="18"></a>
 Bearing to azimuth
 ------------------
 
@@ -30,6 +48,7 @@ LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
 8     |       | ![\+>] `→HMS`             |         |
 
 
+<a name="19-1"></a>
 Azimuth to bearing
 ------------------
 
@@ -64,6 +83,7 @@ LINE  | DATA  | OPERATIONS              | DISPLAY | REMARKS
 8     |       | ![\+>] `→HMS`           |         |
 
 
+<a name="19-2"></a>
 Radians to degrees
 ------------------
 _Note:_ x = input data in radians
@@ -77,6 +97,7 @@ LINE  | DATA  | OPERATIONS    | DISPLAY | REMARKS
 1     | x     | ![\+>] `→DEG` |         | 
 
 
+<a name="19-3"></a>
 Degrees to radians
 ------------------
 _Note:_ x = input data in degrees
@@ -90,6 +111,7 @@ LINE  | DATA  | OPERATIONS    | DISPLAY | REMARKS
 1     | x     | ![\<+] `→RAD` |         | 
 
 
+<a name="19-4"></a>
 Mils to degrees
 ---------------
 _Example:_ 1571 mils = 90°
@@ -105,6 +127,7 @@ LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 >The French use 6280 mils, the Swedens use 6300 mils.
 
 
+<a name="19-5"></a>
 Degrees to mils
 ---------------
 _Note:_ x = input data in degrees
@@ -117,6 +140,7 @@ LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 2     |       | `1` `0` `0` `0` `×` |         | 
 
 
+<a name="20-1"></a>
 Grad to degrees
 ---------------
 _Note:_ x = input data in grads
@@ -128,6 +152,7 @@ LINE  | DATA  | OPERATIONS          | DISPLAY | REMARKS
 1     | x     | `ENTER` `.` `9` `×` |         | 
 
 
+<a name="20-2"></a>
 Degrees to grad
 ---------------
 _Note:_ x = input data in degrees

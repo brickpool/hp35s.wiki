@@ -20,4 +20,5 @@
   * [Register Operations](Register-Operations)
   * [Umgang mit dem Stapel (de)](Kapitel-7)
   * [Weekday](Weekday)
-  * [Apendix - Character Set](Character-Set)
+  * Appendix
+    * [Character Set](Character-Set)

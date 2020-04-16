@@ -138,9 +138,10 @@ Pfeiltasten kann auch eine mehrstellige Exponenten angezeigt werden.
 1-9 Totallöschunq
 -----------------
 Um den gesamten Speicher zu löschen, halten Sie die Taste Löschen/Abbrechen
-(![\CC]) gedrückt, anschließend halten Sie die `R/S`-Taste gedrückt und betätigen
-sie zusätzlich `i` (![\im]). Wenn Sie anschliessend alle drei Tasten loslassen,
-erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich war.
+(![\CC]) gedrückt, anschließend halten Sie die `R/S`-Taste gedrückt und
+betätigen sie zusätzlich `i` (![\im]). Wenn Sie anschliessend alle drei Tasten
+loslassen, erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich
+war.
 
 >Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
 
@@ -186,26 +187,26 @@ Rettung für den Rechner. Die Beschreibung für die lautet wie folgt:
 1. Entfernen Sie die Gummistopfen in den vier Ecken des Batteriefachs, ziehen
   Sie dann den Gummistreifen an der Unterseite des Rechners ab und entfernen Sie
   die sechs Schrauben. Die vordere und hintere Gehäusehälfte werden ebenfalls
-  von fünf Kunststoffverschlüssen zusammengehalten, einer in der Mitte an der
+  von fünf Kunststoffverschlüssen zusammengehalten, zwei mittig an der
   Oberkante, einer in der Mitte auf jeder Seite und einer in der Nähe des Bodens
   auf jeder Seite.
 2. Ein leichtes Ziehen an den Gehäusehälften und vorsichtiges Aushebeln trennt
   die Vorder- und Rückseite. Entfernen Sie die 25 kleinen Schrauben, die die
-  Leiterplatte festhalten, aber dadurch ist diese noch nicht frei. Bei genauem
-  Hinsehen wird sich herausstellen, dass die Pfosten, in die Schrauben
-  eingeschraubt wurden. Schneiden Sie die Pfosten bündig mit der Leiterplatte
-  ab, und mit ein wenig vorsichtigem Aufhebeln wird die Leiterplatte
-  freigegeben. Sobald die Platine herauskommt, kommt als nächstes eine dünne
-  Gummimembran zu Vorschein, dann die Tasten selbst. Die Tasten sind in zwei
-  Gruppen mit einem Kunststoffrahmen verbunden sind,  wobei die vier Pfeiltasten
-  an einer separaten Gummimembran befestigt sind.
+  Leiterplatte festhalten. Jedoch ist diese dadurch noch nicht freigegeben. Bei
+  genauem Hinsehen erkennt man, dass die Leiterplatte von den Pfosten festhalten
+  werden, in die die Schrauben eingeschraubt wurden. Schneiden Sie die Pfosten
+  bündig mit der Leiterplatte ab, und mit ein wenig vorsichtigem Aufhebeln wird
+  die Leiterplatte freigegeben. Sobald die Platine herausgenommen wurde, kommt
+  als nächstes eine dünne Gummimembran zu Vorschein und dann die Tasten selbst.
+  Die Tasten sind in zwei Gruppen mit einem Kunststoffrahmen verbunden sind,
+  wobei die vier Pfeiltasten an einer separaten Gummimembran befestigt sind.
 3. Die Vorderseite der Hauptplatine ist mit einer dünnen Folie aus weißem
   Kunststoff bedeckt. Durch den Kunststoff sind kleine Unebenheiten sichtbar,
   die als Kontakte erscheinen. Die weiße Plastikfolie klebt flächig an der
-  Leiterplatte und die Metallkuppeln kleben zwischen der Folie und  der
+  Leiterplatte und die Metallkuppeln kleben zwischen der Folie und der
   Leiterplatte. Die Folie muss abgezogen werden, damit störende Unebenheiten auf
   Leiterplatte gereinigt werdenkönnen. Der Zusammenbau erfolgt in umgekehrter
-  Reihenfolge, Plastikfolie muss hierzu wieder aufgeklebt sein.
+  Reihenfolge. Die Plastikfolie muss hierzu wieder aufgeklebt sein.
 
 >Quelle [MoHPC - (HP-35s) Are bad keys fixable?](https://www.hpmuseum.org/forum/thread-6722.html)
 

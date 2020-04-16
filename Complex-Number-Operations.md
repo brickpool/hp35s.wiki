@@ -1,3 +1,30 @@
+Number Theory and Algebra
+=========================
+
+- [Complex Number Operations](#47-55)
+  - [Complex add](#47-1)
+  - [Complex subtract](#47-2)
+  - [Complex multiply](#48-1)
+  - [Multiplication of n complex numbers](#48-2)
+  - [Complex divide](#49-1)
+  - [Complex reciprocal](#49-2)
+  - [Complex absolute value](#50-1)
+  - [Complex square](#50-2)
+  - [Complex square root](#50-3)
+  - [Complex natural logarithm (base e)](#51-1)
+  - [Complex exponential](#51-2)
+  - [Complex exponential (t<sup>a + &iscr;b</sup>)](#52-1)
+  - [Integral power of a complex number](#52-2)
+  - [Integral roots of a complex number](#53)
+  - [Complex number to a complex power](#54-1)
+  - [Complex root of a complex number](#54-2)
+  - [Logarithm of a complex number to a complex base](#55)
+
+
+---
+
+
+<a name="47-55"></a>
 Complex Number Operations
 =========================
 
@@ -7,6 +34,7 @@ In this section, _x_ and _z_ are complex numbers (with _x_ = a+&iscr;b and _z_
 = u+&iscr;v) and _r_ and _&theta;_ are used for polar decomposition of a complex
 number.
 
+<a name="47-1"></a>
 Complex add
 -----------
 
@@ -26,6 +54,7 @@ LINE  | DATA            | OPERATIONS  | DISPLAY | REMARKS
 2     | _x_<sub>2</sub> | `+`         | _z_     |
 
 
+<a name="47-2"></a>
 Complex subtract
 ----------------
 
@@ -45,6 +74,7 @@ LINE  | DATA            | OPERATIONS  | DISPLAY | REMARKS
 2     | _x_<sub>2</sub> | `-`         | _z_     |
 
 
+<a name="48-1"></a>
 Complex multiply
 ----------------
 
@@ -65,6 +95,7 @@ LINE  | DATA            | OPERATIONS  | DISPLAY | REMARKS
 2     | _x_<sub>2</sub> | `×`         | _z_     |
 
 
+<a name="48-2"></a>
 Multiplication of n complex numbers
 -----------------------------------
 
@@ -84,6 +115,7 @@ LINE  | DATA                | OPERATIONS  | DISPLAY | REMARKS
 **2** | **_x_<sub>k</sub>** | `×`         | **_z_** | **Perform 2 for k=2,3, &hellip;, n**
 
 
+<a name="49-1"></a>
 Complex divide
 --------------
 
@@ -108,6 +140,7 @@ LINE  | DATA            | OPERATIONS  | DISPLAY | REMARKS
 2     | _x_<sub>2</sub> | `÷`         | _z_     |
 
 
+<a name="49-2"></a>
 Complex reciprocal
 ------------------
 
@@ -126,6 +159,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 1     | _x_   | `1/x`       | _z_     |
 
 
+<a name="50-1"></a>
 Complex absolute value
 ----------------------
 
@@ -142,6 +176,7 @@ LINE  | DATA  | OPERATIONS    | DISPLAY | REMARKS
 1     | _x_   | ![\+>] `ABS`  | r       |
 
 
+<a name="50-2"></a>
 Complex square
 --------------
 
@@ -159,6 +194,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 1     | _x_   | `ENTER` `×` | _z_     |
 
 
+<a name="50-3"></a>
 Complex square root
 -------------------
 
@@ -179,6 +215,7 @@ LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
 1     | _x_   | `ENTER` `0` `.` `5` `y˟`  | _z_     |
 
 
+<a name="51-1"></a>
 Complex natural logarithm (base e)
 ----------------------------------
 
@@ -199,6 +236,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 1     | _x_   | ![\+>] `ln` | _z_     |
 
 
+<a name="51-2"></a>
 Complex exponential
 -------------------
 
@@ -215,6 +253,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 1     | _x_   | ![\+>] `e˟` | _z_     |
 
 
+<a name="52-1"></a>
 Complex exponential (t<sup>a + &iscr;b</sup>)
 ---------------------------------------------
 
@@ -232,6 +271,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 2     | _x_   | `y˟`        | _z_     |
 
 
+<a name="52-2"></a>
 Integral power of a complex number
 ----------------------------------
 
@@ -253,6 +293,7 @@ LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 2     | n     | `y˟`        | _z_     |
 
 
+<a name="53"></a>
 Integral roots of a complex number
 ----------------------------------
 
@@ -281,6 +322,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY             | REMARKS
 6     |       | ![\+>] `LASTx` `×`            | **_z<sub>k</sub>_** | **Perform 6 for k=2,3, &hellip;, n-1**
 
 
+<a name="54-1"></a>
 Complex number to a complex power
 ---------------------------------
 
@@ -302,6 +344,7 @@ LINE  | DATA            | OPERATIONS  | DISPLAY | REMARKS
 2     | _x<sub>2</sub>_ | `y˟`        | _z_     |
 
 
+<a name="54-2"></a>
 Complex root of a complex number
 --------------------------------
 
@@ -327,6 +370,7 @@ LINE  | DATA            | OPERATIONS  | DISPLAY | REMARKS
 2     | _x<sub>2</sub>_ | `1/x` `y˟`  | _z_     |
 
 
+<a name="55"></a>
 Logarithm of a complex number to a complex base
 -----------------------------------------------
 

@@ -1,3 +1,13 @@
+Miscellany
+==========
+
+- [Weekday](#213)
+  - Day of the week for any date since September 14, 1752
+
+---
+
+
+<a name="213"></a>
 Weekday
 =======
 
