@@ -8,12 +8,12 @@ Number Theory and Algebra
   - [Compose complex number from argument and polar angle](#3-156)
   - [Decompose complex number into real and imaginary part](#3-39)
   - [Extract the imaginary part of a complex number](#3-83)
-  - [Extract the polar angle of a complex number `ARG`](#3-11)
-  - [Extract the real part of a complex number `RE`](#3-143)
+  - [Extract the polar angle of a complex number](#3-11)
+  - [Extract the real part of a complex number](#3-143)
   - [Sign Function for a complex number](#3-163)
 
 
->Source: Advanced User’s Reference Manual HP part number F2228-90010
+>Source: Advanced User's Reference Manual HP part number F2228-90010
 
 ---
 
