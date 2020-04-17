@@ -9,6 +9,9 @@ Number Theory and Algebra
   - Fractional number in base b to decimal
 
 
+>Source: HP-45 Applications Book (HP 00045-90320 Rev. B Reorder 00045-66001,
+Dec 1974)
+
 ---
 
 <a name="21-25"></a>

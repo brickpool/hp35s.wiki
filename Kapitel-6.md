@@ -12,6 +12,10 @@ Flags
   - [6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen](#6-17)
   - [6-18 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen](#6-18)
 
+
+>Quelle: Tricks, Tips und Routinen für Taschenrechenr der Serie HP-41,
+Heldermann Verlag Berlin, ISBN 3-88538-801-4
+
 ---
 
 

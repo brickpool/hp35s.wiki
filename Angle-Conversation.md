@@ -6,11 +6,14 @@ Geometry and Trigonometry
   - [Azimuth to bearing](#19-1)
   - [Radians to degrees](#19-2)
   - [Degrees to radians](#19-3)
-  - |Mils to degrees](#19-4)
+  - [Mils to degrees](#19-4)
   - [Degrees to mils](#19-5)
   - [Grads to degrees](#20-1)
   - [Degrees to grads](#20-2)
 
+
+>Source: HP-45 Applications Book (HP 00045-90320 Rev. B Reorder 00045-66001,
+Dec 1974)
 
 ---
 

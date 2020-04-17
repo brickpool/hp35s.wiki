@@ -11,14 +11,20 @@
   * [File Format](File-Format)
   * [Macros](Macros)
 * Applications Book (en|de)
-  * [Angle Conversation](Angle-Conversation)
-  * [Base Conversations](Base-Conversations)
-  * [Complex Number Operations](Complex-Number-Operations)
-  * [Complex Hyperbolic Functions](Complex-Hyperbolic-Functions)
-  * [Elementare Funktionen u. Operationen (de)](Kapitel-1)
-  * [Flags (de)](Kapitel-6)
-  * [Register Operations](Register-Operations)
-  * [Umgang mit dem Stapel (de)](Kapitel-7)
-  * [Weekday](Weekday)
+  * Introduction
+    * [Elementare Funktionen u. Operationen (de)](Kapitel-1)
+  * Machine Related Operations
+    * [Register Operations](Register-Operations)
+    * [Umgang mit dem Stapel (de)](Kapitel-7)
+    * [Flags (de)](Kapitel-6)
+  * Number Theory and Algebra
+    * [Base Conversations](Base-Conversations)
+    * [Complex Number Commands](Complex-Number-Commands)
+    * [Complex Number Operations](Complex-Number-Operations)
+  * Geometry and Trigonometry
+    * [Angle Conversation](Angle-Conversation)
+    * [Complex Hyperbolic Functions](Complex-Hyperbolic-Functions)
+  * Miscellany
+    * [Weekday](Weekday)
   * Appendix
     * [Character Set](Character-Set)

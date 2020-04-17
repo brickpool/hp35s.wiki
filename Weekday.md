@@ -4,6 +4,10 @@ Miscellany
 - [Weekday](#213)
   - Day of the week for any date since September 14, 1752
 
+
+>Source: HP-45 Applications Book (HP 00045-90320 Rev. B Reorder 00045-66001,
+Dec 1974)
+
 ---
 
 

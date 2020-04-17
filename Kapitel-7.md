@@ -16,6 +16,10 @@ Umgang mit dem Stapel
   - [7-11 Stapel-Umordnungen ("STACK")](#7-11)
   - [7-12 REGX*REGY oder REGX+REGY ohne Veränderung von REGX, REGZ, REGT](#7-12)
 
+
+>Quelle: Tricks, Tips und Routinen für Taschenrechenr der Serie HP-41,
+Heldermann Verlag Berlin, ISBN 3-88538-801-4
+
 ---
 
 

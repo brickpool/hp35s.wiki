@@ -16,6 +16,9 @@ Geometry and Trigonometry
   - [Complex inverse hyperbolic secant](#46)
 
 
+>Source: HP-45 Applications Book (HP 00045-90320 Rev. B Reorder 00045-66001,
+Dec 1974)
+
 ---
 
 <a name="38-46"></a>

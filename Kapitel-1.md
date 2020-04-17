@@ -16,6 +16,9 @@ Elementare Funktionen und Operationen
   - [1-25 SGN](#1-25)
 
 
+>Quelle: Tricks, Tips und Routinen für Taschenrechenr der Serie HP-41,
+Heldermann Verlag Berlin, ISBN 3-88538-801-4
+
 ---
 
 
