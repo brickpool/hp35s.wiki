@@ -72,7 +72,7 @@ Complex hyperbolic tangent
 
 _Formula:_
 
-tanh(_x_) = (e<sup>2&middot;_x_</sup> - 1)/(e<sup>2&middot;_x_</sup> + 1) = _z_
+tanh(_x_) = (e<sup>2&middot;_x_</sup> - 1) &div; (e<sup>2&middot;_x_</sup> + 1) = _z_
 
 _Example:_
 
@@ -91,7 +91,7 @@ Complex hyperbolic cotangent
 
 _Formula:_
 
-coth(_x_) = (e<sup>2&middot;_x_</sup> + 1)/(e<sup>2&middot;_x_</sup> - 1) = _z_
+coth(_x_) = (e<sup>2&middot;_x_</sup> + 1) &div; (e<sup>2&middot;_x_</sup> - 1) = _z_
 
 _Example:_
 
@@ -110,7 +110,7 @@ Complex hyperbolic cosecant
 
 _Formula:_
 
-csch(_x_) = 2/(e<sup>_x_</sup> - e<sup>-_x_</sup>) = _z_
+csch(_x_) = 2 &div; (e<sup>_x_</sup> - e<sup>-_x_</sup>) = _z_
 
 _Example:_
 
@@ -129,7 +129,7 @@ Complex hyperbolic secant
 
 _Formula:_
 
-sech(_x_) = 2/(e<sup>_x_</sup> + e<sup>-_x_</sup>) = _z_
+sech(_x_) = 2 &div; (e<sup>_x_</sup> + e<sup>-_x_</sup>) = _z_
 
 _Example:_
 
@@ -186,7 +186,7 @@ Complex inverse hyperbolic tangent
 
 _Formula:_
 
-artanh(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln((1 + _x_)/(1 - _x_)) = _z_
+artanh(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln((1 + _x_) &div; (1 - _x_)) = _z_
 
 _Example:_
 
@@ -205,7 +205,7 @@ Complex inverse hyperbolic cotangent
 
 _Formula:_
 
-arcoth(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln((_x_ + 1)/(_x_ - 1)) = _z_
+arcoth(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln((_x_ + 1) &div; (_x_ - 1)) = _z_
 
 _Example:_
 

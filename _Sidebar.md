@@ -14,9 +14,9 @@
   * Introduction
     * [Elementare Funktionen u. Operationen (de)](Kapitel-1)
   * Machine Related Operations
+    * [Flags (de)](Kapitel-6)
     * [Register Operations](Register-Operations)
     * [Umgang mit dem Stapel (de)](Kapitel-7)
-    * [Flags (de)](Kapitel-6)
   * Number Theory and Algebra
     * [Base Conversations](Base-Conversations)
     * [Complex Number Commands](Complex-Number-Commands)
