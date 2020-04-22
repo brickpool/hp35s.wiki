@@ -16,7 +16,7 @@ Number Theory and Algebra
   - [Change sign of a complex number](#3-109)
   - [Sign Function for a complex number](#3-163)
 
->Source: Jeff O. ([122519](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv017.cgi?read=122519))
+>Source: Jeff O. ([122519](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv017.cgi?read=122519))  
 >Source: Advanced User's Reference Manual HP part number F2228-90010
 
 ---
@@ -49,7 +49,7 @@ LINE  | DATA      | OPERATIONS                  | DISPLAY | REMARKS
 
 >Source: [HP 35s Working with complex numbers – part 2](http://h20331.www2.hp.com/Hpsub/downloads/35_17_Complex_Numbers_2.pdf)
 
-```
+```assembly
 ; XEQ 2 ENTER
 LBL Y
   ABS
@@ -77,7 +77,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 1     | _x_   | ![\+>] `ARG`                | Ang     | Angle
 2     |       | ![\+>] `LASTx` ![\<+] `ABS` | Mag     | Magnitude
 
-```
+```assembly
 ; XEQ 3 ENTER
 LBL Z
   ARG
@@ -105,7 +105,7 @@ LINE  | DATA  | OPERATIONS          | DISPLAY   | REMARKS
 
 >Source: Barry More
 
-```
+```assembly
 ; XEQ 4 ENTER
 LBL U
   ABS		
@@ -139,7 +139,7 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY   | REMARKS
 
 >Source: Barry More
 
-```
+```assembly
 ; XEQ 5 ENTER
 LBL V
   ABS
@@ -172,6 +172,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 4     |       | ![\+>] `LASTx` ![\<+] `ABS` | Mag     | Magnitude
 
 ```assembly
+; XEQ 6 ENTER
 LBL W
   ABS
   CLx
@@ -202,14 +203,14 @@ _Example:_
 
 LINE  | DATA  | OPERATIONS                        | DISPLAY   | REMARKS
 ----- | ----- | --------------------------------- | --------- | -----------
-1     |       | `MODE` `1'DEG`                    |           | Degree mode
-2     | Ang   | `ENTER`                           |           | 
-3     | Mag   | `x<>y` `COS` ![\+>] `LASTx` `SIN` |           | 
-4     |       | `R↓` `R↓` `x<>y` `R↓`             |           | Bring z to X
-5     |       | `×`                               | b         | Imaginary part
-6     |       | `x<>y` ![\+>] `LASTx` `×`         | a         | Real part
+1     | Ang   | `ENTER`                           |           | 
+2     | Mag   | `x<>y` `COS` ![\+>] `LASTx` `SIN` |           | 
+3     |       | `R↓` `R↓` `x<>y` `R↓`             |           | Bring z to X
+4     |       | `×`                               | b         | Imaginary part
+5     |       | `x<>y` ![\+>] `LASTx` `×`         | a         | Real part
 
 ```assembly
+; XEQ 7 ENTER
 LBL R
   ABS
   Rv
@@ -240,7 +241,7 @@ LINE  | DATA      | OPERATIONS                        | DISPLAY   | REMARKS
 1     | a+&iscr;b | `ENTER` ![\+>] `ABS` ![\+>] `x²`  |           | 
 2     |           | `x<>y` `÷`                        | u+&iscr;v | 
 
-```
+```assembly
 ; XEQ 8 ENTER
 LBL S
   ABS

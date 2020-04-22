@@ -148,7 +148,7 @@ Complex inverse hyperbolic sine
 
 _Formula:_
 
-arsinh(_x_) = ln(_x_ + (_x_<sup>2</sup> + 1)<sup><sup>1</sup>&frasl;<sub>2</sub></sup>) = _z_
+arsinh(_x_) = ln[_x_ + &radic;(_x_<sup>2</sup> + 1)] = _z_
 
 _Example:_
 
@@ -167,7 +167,7 @@ Complex inverse hyperbolic cosine
 
 _Formula:_
 
-arcosh(_x_) = ln(_x_ + (_x_<sup>2</sup> - 1)<sup><sup>1</sup>&frasl;<sub>2</sub></sup>) = _z_
+arcosh(_x_) = ln[_x_ + &radic;(_x_<sup>2</sup> - 1)] = _z_
 
 _Example:_
 
@@ -186,7 +186,7 @@ Complex inverse hyperbolic tangent
 
 _Formula:_
 
-artanh(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln((1 + _x_) &div; (1 - _x_)) = _z_
+artanh(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln[(1 + _x_) &div; (1 - _x_)] = _z_
 
 _Example:_
 
@@ -205,11 +205,11 @@ Complex inverse hyperbolic cotangent
 
 _Formula:_
 
-arcoth(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln((_x_ + 1) &div; (_x_ - 1)) = _z_
+arcoth(_x_) = <sup>1</sup>&frasl;<sub>2</sub>&middot;ln[(_x_ + 1) &div; (_x_ - 1)] = _z_
 
 _Example:_
 
-arcoth(8-5&iscr;) = 0.09 - 0.06&iscr;
+arcoth(8-5&iscr;) = 0.09 + 0.06&iscr;
 
 LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
 ----- | ----- | ------------------------------- | ------- | -------
@@ -223,7 +223,7 @@ Complex inverse hyperbolic cosecant
 -----------------------------------
 _Formula:_
 
-arcsch(_x_) = ln(<sup>1</sup>&frasl;<sub>_x_</sub> + (<sup>1</sup>&frasl;<sub>_x_<sup>2</sup></sub> + 1)<sup><sup>1</sup>&frasl;<sub>2</sub></sup>) = _z_
+arcsch(_x_) = ln[<sup>1</sup>&frasl;<sub>_x_</sub> + &radic;(<sup>1</sup>&frasl;<sub>_x_<sup>2</sup></sub> + 1)] = _z_
 
 _Example:_
 
@@ -241,7 +241,7 @@ Complex inverse hyperbolic secant
 ---------------------------------
 _Formula:_
 
-arsech(_x_) = ln(<sup>1</sup>&frasl;<sub>_x_</sub> + (<sup>1</sup>&frasl;<sub>_x_<sup>2</sup></sub> - 1)<sup><sup>1</sup>&frasl;<sub>2</sub></sup>) = _z_
+arsech(_x_) = ln[<sup>1</sup>&frasl;<sub>_x_</sub> + &radic;(<sup>1</sup>&frasl;<sub>_x_<sup>2</sup></sub> - 1)] = _z_
 
 _Example:_
 
