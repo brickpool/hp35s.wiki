@@ -10,7 +10,7 @@ Flags
   - [6-7 Rücksetzen der Flags ("RF")](#6-7)
   - [6-8 Massensteuerung von Flags](#6-8)
   - [6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen](#6-17)
-  - [6-18 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen](#6-18)
+  - [6-18 Flag-Abfragen, welche HP-35s Befehl nicht zur Verfügung stehen](#6-18)
 
 
 >Quelle: Tricks, Tips und Routinen für Taschenrechenr der Serie HP-41,
@@ -43,15 +43,16 @@ benötigt 5 Schritte auf dem HP-35s.
 @END_IF:
 ```
 
-"FT" (Aufruf `XEQ T`) schaltet das Flag, dessen Nummer (0-4) in REGX liegt, um:
-`LBL "FT", FC?C IND X, SF IND X, RTN`.
+"FT" (Aufruf `XEQ T`) schaltet das Flag, dessen Nummer (0-4) in X Register
+liegt, um: `LBL "FT", FC?C IND X, SF IND X, RTN`.
 
 Eine _direkte_ Übersetzung ist nicht möglich, da die Flag-Befehle vom HP-35s
 keine indirekte Adressierung unterstützen. Die "FT" Umsetzung nutzt den Stapel
 (Methode 2), die Statistikregister (Kontrollzahl `n`), und die Variable `T` zur
-Sicherung von REGT.
+Sicherung von Register T.
 
 ```assembly
+FT:
 LBL T
   R^
   STO T
@@ -111,7 +112,7 @@ RTN
 ```
 
 > Quelle: Ron Knapp (618) (PPC J, V6N5T6) & Jake Schwartz (1820) (PPC J, V6N8P26).  
-> Quelle: https://hpmuseum.org/forum/thread-10589-post-96201.html
+> Quelle: Thibault [96174](https://hpmuseum.org/forum/thread-10589-post-96174.html#pid96174)
 
 
 <a name="6-2"></a>
@@ -131,10 +132,11 @@ CF 1
 6-3 Massenlöschung von Flags ("CFX" & "CFA")
 --------------------------------------------
 
-"CFX" löscht den durch die im REGX liegende Kontrollzahl 'abc.lmn'
+"CFX" löscht den durch die im X Regsiter liegende Kontrollzahl 'abc.lmn'
 bestimmten 'Block' von Flags, z.B. die Flags 1-3 durch `1.003`, `XEQ X`.  
 "CFA" (Aufruf mit `XEQ A`) stellt 0.011 voran, um die Flags 0-11 zu löschen. Der
-Inhalt von Variable `X` und REGT (sowie REGZ bei "CFA") gehen verloren.
+Inhalt von Variable `X` und Register T (sowie das Z Regsiter bei "CFA") gehen
+verloren.
 
 Eine einfache Übersetzung der HP-41 Befehlsfolge
 `LBL "CFA", .025, LBL "CFX", CF IND X, ISG X, GTO "CFX", RDN, RTN` ist für den
@@ -142,9 +144,11 @@ HP-35s nicht möglich, der direkte Einsatz von `CF` ist oft effizienter (Vgl.
 auch [6-7](6-7)).
 
 ```assembly
+CFA:
 LBL A
   0.011
 
+CFX:
 LBL X
   STO X
 
@@ -195,7 +199,7 @@ LBL X
 
     Rv
     ISG X       ; X=X+1
-  GTO @10       ; IF (X .LT. REGX) GOTO ...
+  GTO @10       ; IF (X .LT. REGX) GOTO CONTINUE
 
   CLZ
   Rv
@@ -215,6 +219,7 @@ RTN
 bis 4 im Display sichbar, daher werden nur die Flags 5-11 angezeigt.
 
 ```assembly
+VF:
 LBL F
   ; J = 5.011
   ; I = J
@@ -231,7 +236,7 @@ LBL F
     ISG I       ; I=I+1
   GTO @20       ; IF (I < 11) GOTO CONTINUE
 
-  ; R(12) = -1
+  ; REG(12) = -1
   NOT
   STO (I)
 
@@ -274,7 +279,7 @@ LBL F
     VIEW (I)    ; WRITE REG(I)
     PSE
     ISG I       ; I=I+1
-  GTO @30       ; IF (I < 11) GOTO ...
+  GTO @30       ; IF (I < 11) GOTO CONTINUE
 
   Rv
 RTN
@@ -294,6 +299,7 @@ Diese Routine versetzt die Flags in den Zustand, den sie nach einer Löschung
 gelöscht.
  
 ```assembly
+RF:
 CF 0
 CF 1
 CF 2
@@ -354,15 +360,15 @@ XEQ STOFLAGS  ; XEQ E061
 
 Man ruft einfach `XEQ RCLFLAG` auf, um den Zustand der Flags in Form einer
 binären Zahl geliefert zu bekommen. Die Variable `M` wird für das Auslesen der
-Flags und `Z` zur Sicherung von REGZ genutzt.
+Flags und `Z` zur Sicherung von Register Z genutzt.
 
 Mit `XEQ STOFLAG` können Sie den Zustand der Flags wiederherstellen. Die
 Variable `M` wird für das Setzen der Flags und `Y`, `Z` und `T` zur Sicherung
-von REGY, REGZ und REGT genutzt.
+der Register Y, Z und T genutzt.
 
 ```assembly
 LBL E
-RTN             ; Abbruch bei direktem Aufruf
+STOP            ; Stop bei direktem Aufruf
 
 RCLFLAGS:
   ;XYZT
@@ -573,6 +579,7 @@ RTN
 werden, muss die zweite Abfrage invertiert werden. Beispiel: Soll "SUB" genau
 dann ausgeführt werden, wenn `x=0?` gilt und _gleichzeitig_ Flag 0 gesetzt ist,
 kann dies mit der Befehlsfolge
+
 ```assembly
 ;...
 ; x=0?
@@ -589,7 +596,9 @@ kann dies mit der Befehlsfolge
   @50:
 ;...
 ```
+
 oder mit der logisch gleichwertigen Befehlsfolge
+
 ```assembly
 ;...
 FS? 0
@@ -599,6 +608,7 @@ XEQ SUB
 @60:
 ;...
 ```
+
 erreicht werden.
 
 2. Sollen zwei Bedingungen, die durch logisches Oder (also
@@ -608,6 +618,7 @@ abgefragt werden, muss die erste Abfrage invertiert werden. Beispiel: Soll "SUB"
 genau dann ausgeführt werden, wenn _mindestens eine_ der beiden Bedingungen
 `x=0?` oder _Flag 0 gesetzt_ ist erfüllt ist (logisches Oder), kann dies mit der
 Befehlsfolge
+
 ```assembly
 ;...
 x!=0?
@@ -615,7 +626,9 @@ x!=0?
     XEQ SUB
 ;...
 ```
+
 oder mit der logisch gleichwertigen Befehlsfolge (Vgl. auch 2-8)
+
 ```assembly
 ;...
 ; FC? 0         ; nicht unterstützt vom HP-35s
@@ -627,20 +640,20 @@ oder mit der logisch gleichwertigen Befehlsfolge (Vgl. auch 2-8)
     XEQ SUB
 ;...
 ```
+
 erreicht werden.
 
 >Quelle: HP Key Notes V5N2P12.
 
 
 <a name="6-18"></a>
-6-18 HP-41 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen
-----------------------------------------------------------------------------
+6-18 Flag-Abfragen, welche HP-35s Befehl nicht zur Verfügung stehen
+-------------------------------------------------------------------
 
-Die drei folgenden Flag-Funktion sind zwar nicht auf dem HP-35s verfügbar,
-können aber mit weiteren Befehlen nachgebildet werden. Diese Flag-Funktionen
-sind:
+Die drei folgenden Flag-Funktion sind auf dem HP-35s nicht verfügbar, können
+aber mit weiteren Befehlen nachgebildet werden. Diese Flag-Funktionen sind:
 
-- `FC?` Flag prüfen. ob es gelöscht ist
+- `FC?` Flag prüfen, ob es gelöscht ist
 - `FS?C` Flag prüfen, ob es gesetzt ist, und anschließend löschen.
 - `FC?C` Flag prüfen, ob es gelöscht ist, und anschließend löschen.
 
@@ -648,33 +661,46 @@ Die beiden letzten Befehle `FS?C` und `FC?C` enthalten neben der Prüffunktion
 noch eine zusätzliche Funktion. Diese löscht das bezeichnete Flag im Anschluss
 an die Prüfung.
 
-
-### FC? _<n>_
+Beispiele:
 
 ```assembly
-FS? 0
-  GTO @40
-  1
-  GTO @50
-@40:
-  0
-@50:
+; FC? 1         ; nicht unterstützt vom HP-35s
+;   WAHR
+; FALSCH
+
+FS? 1
+  GTO @NOT_FC_1
+  ; WAHR
+@NOT_FC_1:
+; FALSCH
 ```
 
-### FS?C _<n>_
+```assembly
+; FS?C 2        ; nicht unterstützt vom HP-35s
+;   WAHR
+; FALSCH
+
+FS? 2
+  GTO @FSC_2
+  GTO @NOT_FSC_2
+  @FSC_2:
+  CF 2
+  ; WAHR
+@NOT_FSC_2:
+; FALSCH
+```
 
 ```assembly
-FS? 2
-  GTO @80
-GTO @90
-@80:
-  CF 2
-  1
-  GTO @100
-@90:
-  CF 2
-  0
-@100:
+; FC?C 3        ; nicht unterstützt vom HP-35s
+;   WAHR
+; FALSCH
+
+FS? 3
+  GTO @NOT_FCC_3
+  ; WAHR
+@NOT_FCC_3:
+CF 3
+; FALSCH
 ```
 
 >Quelle: Anwenderhandbuch HP-41 C/CV von Karl-Heinz Gosmann

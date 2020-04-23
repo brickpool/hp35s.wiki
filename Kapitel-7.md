@@ -28,47 +28,41 @@ Heldermann Verlag Berlin, ISBN 3-88538-801-4
 -----------------------
 
 Alle folgenden Tipps nutzen die Variable `X` als Zwischenspeicher für das
-X-Register REGX.
+X-Register `REGX`.
 
-`STO+ X` (mit `STO X`, `x<> X`) verdoppelt den Inhalt von REGX. Es ist (auf dem
-HP-35s) nicht schneller als `2`, `*`, verbraucht aber 32 Bytes weniger und lässt
+`STO X`, `RCL+ X` verdoppelt den Inhalt von Regeister X. Es ist auf dem
+HP-35s schneller als `2`, `*`, verbraucht 35 Bytes weniger und lässt
 den Rest des Stapels unberührt.
 
 ```assembly
 STO X
-STO+ X
-x<> X
+RCL+ X
 ```
 
-`STO- X` (mit `STO X`, `x<> X`) wirkt wie `CLx`, veranlasst aber die Anhebung
-des Stapels bei der nächsten Eingabe; es verbraucht (auf dem HP-35s) jedoch 6
-Bytes mehr.
+`STO X`, `RCL- X` wirkt wie `CLx`, veranlasst aber die Anhebung des Stapels bei
+der nächsten Eingabe; es verbraucht auf dem HP-35s jedoch 6 Bytes mehr.
 
 ```assembly
 STO X
-STO- X
-x<> X
+RCL- X
 ```
 
-`STO* X` (mit `STO X`, `x<> X`) wirkt wie `eqn 'REGX^2'`, verbraucht (auf dem
-HP-35s) 29 Bytes weniger, lässt aber Variable X nicht unberührt.
+`STO X`, `RCL* X` wirkt wie `eqn 'REGX^2'`, ist auf dem HP-35s schneller und
+verbraucht 32 Bytes weniger.
 
 ```assembly
 STO X
-STO* X
-x<> X
+RCL* X
 ```
 
-`STO/ X` (mit `STO X`, `x<> X`) ersetzt den Inhalt von REGX durch `1` (solange
-REGX <> 0 ist) und lässt den Rest des Stapels unversehrt, verbraucht (auf dem
-HP-35s) 29 Bytes weniger, lässt aber Variable X nicht unberührt.
+`STO X`, `RCL/ X` ersetzt den Inhalt von Register X durch 1 (solange
+REGX &ne; 0 ist), lässt den Rest des Stapels unversehrt und verbraucht auf dem
+HP-35s 32 Bytes weniger.
 
 ```assembly
 STO X
 STO/ X
-x<> X
 ```
-
 
 >Quelle: Valentin Albillo (4747).
 
@@ -101,8 +95,7 @@ FS? 0
 ```
 
 beste Lösung:  
-(letzte Lösung mit der Beschränkung auf positive Konstanten, denn beim
-HP-41 liefert der Befehl 'SIGN' für das Argument 0 den Wert 1 statt 0).
+(letzte Lösung mit der Beschränkung auf positive Konstanten).
 
 ```assembly
 5
@@ -125,7 +118,7 @@ a) `%CHG`, `%`; Rundungsfehler sind möglich.
 %
 ```
 
-b) `RCL Y`, `-`; der Inhalt von REGT geht verloren.  
+b) `RCL Y`, `-`; der Inhalt von Regsiter T geht verloren.  
 (diese Variante braucht auf dem HP-35s 35 Bytes mehr als Variante a)
 
 ```assembly
@@ -150,13 +143,13 @@ beim nächsten Eintrag der Stapel angehoben.
 eqn 'REGX'
 ```
 
-`eqn 'REGY'` wirkt ähnlich wie `x<>y` (XYZT => YXYZ) doch geht REGT verloren.
+`eqn 'REGY'` wirkt ähnlich wie `x<>y` (XYZT => YXYZ) doch geht Regsiter T verloren.
 
 ```assembly
 eqn 'REGY'
 ```
 
-`eqn 'REGZ'` (XYZT+ ZXYZ) beseitigt ebenfalls den Inhalt von REGT.
+`eqn 'REGZ'` (XYZT => ZXYZ) beseitigt ebenfalls den Inhalt von Regsiter T.
 
 ```assembly
 eqn 'REGZ'
@@ -220,7 +213,7 @@ x<>y
 ```
 
 elegant:  
-(gilt nicht für den HP-35s, da es 9 Bytes mehr braucht und das Listung ist
+(gilt nicht für den HP-35s, da es 9 Bytes mehr braucht und das Listing ist
 länger)
 
 ```assembly
@@ -247,6 +240,7 @@ den Stapel sichtbar zu machen. Zunächst `XEQ A`, dann die zu testende Routine
 und `T`. - Vgl. auch [7-11](#7-11).
 
 ```assembly
+SA:
 LBL A
   R^
   STO T
@@ -269,6 +263,7 @@ RTN
 betrachten. "ST" benutzt (für den HP-35s) temporär Variablen.
 
 ```assembly
+ST:
 LBL T
   x<> X
   VIEW X
@@ -301,10 +296,11 @@ RTN
 7-9 Stapel-Austausch, -Ablage und -Rückruf ("STX", "STS" & "STR")
 -----------------------------------------------------------------
 
-"STX" (Aufruf `XEQ X`) vertauscht die Inhalte von REGX, REGY, REGZ und REGT mit
+"STX" (Aufruf `XEQ X`) vertauscht die Inhalte von Regsiter X, Y, Z und T mit
 denen der Variablen (-24)..(-26), (-20).
 
 ```assembly
+STX:
 LBL X
   x<> X
   Rv
@@ -318,10 +314,11 @@ RTN
 ```
 >LN=30
 
-"STS" (Aufruf `XEQ S`) legt die Inhalte von REGX bis REGT in (-24)..(-26), (-20)
-ab.
+"STS" (Aufruf `XEQ S`) legt die Inhalte der Resister X bis T in (-24)..(-26),
+(-20) ab.
 
 ```assembly
+STS:
 LBL S
   STO X
   Rv
@@ -336,9 +333,10 @@ RTN
 >LN=30
 
 "STR" (Aufruf `XEQ R`) bring die Inhalte der Variablen (-24)..(-26), (-20) nach
-REGX bis REGT.
+Register X bis T.
 
 ```assembly
+STR:
 LBL R
   RCL T
   RCL Z
@@ -365,6 +363,7 @@ werden).
 "MS" kann insbesondere nach einem zuvor erfolgten "SM" aufgerufen werden. 
 
 ```assembly
+SM:
 LBL S
   STO I
   CLx
@@ -390,6 +389,7 @@ RTN
 >LN=22
 
 ```assembly
+MS:
 LBL M
   4
   STO I
@@ -469,6 +469,7 @@ TZYX  x<>y, Rv, Rv, x<>y
 ```
 
 ```assembly
+STACK:
 LBL V
   ; "X", ASTO X, "Y", ASTO Y, ..., ASTO T
   STO X

@@ -113,7 +113,7 @@ Complex cosecant
 
 _Formula:_
 
-csc(a+&iscr;b) = 1 &div; sin(a+&iscr;b) = u+&iscr;v
+csc(a+&iscr;b) = <sup>1</sup>&frasl;<sub>sin(a+&iscr;b)</sub> = u+&iscr;v
 
 _Example:_
 
@@ -131,7 +131,7 @@ Complex secant
 
 _Formula:_
 
-sec(a+&iscr;b) = 1 &div; cos(a+&iscr;b) = u+&iscr;v
+sec(a+&iscr;b) = <sup>1</sup>&frasl;<sub>cos(a+&iscr;b)</sub> = u+&iscr;v
 
 _Example:_
 
@@ -195,11 +195,11 @@ _Example:_
 
 arctan(5+8&iscr;) = 1.51 + 0.09&iscr;
 
-LINE  | DATA  | OPERATIONS                          | DISPLAY | REMARKS
------ | ----- | ----------------------------------- | ------- | -------
-1     | _x_   | `ENTER` `ENTER` `![\im] `+` `x<>y`  |         |
-2     |       | `![\im] `x<>y` `-` `÷` ![\+>]       |         |
-3     |       | `ln` ![\im] `×` `2` `÷`             | _z_     | 
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     | _x_   | `ENTER` `ENTER` ![\im] `+` `x<>y` |         |
+2     |       | ![\im] `x<>y` `-` `÷` ![\+>]      |         |
+3     |       | `ln` ![\im] `×` `2` `÷`           | _z_     | 
 
 
 <a name="62"></a>
@@ -214,11 +214,11 @@ _Example:_
 
 arccot(5+8&iscr;) = 0.06 - 0.09&iscr;
 
-LINE  | DATA  | OPERATIONS                          | DISPLAY | REMARKS
------ | ----- | ----------------------------------- | ------- | -------
-1     | _x_   | `ENTER` `ENTER` `![\im] `-` `x<>y`  |         |
-2     |       | `![\im] `+` `÷` ![\+>] `ln`         |         |
-3     |       | ![\im] `×` `2` `÷`                  | _z_     | 
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     | _x_   | `ENTER` `ENTER` ![\im] `-` `x<>y` |         |
+2     |       | ![\im] `+` `÷` ![\+>] `ln`        |         |
+3     |       | ![\im] `×` `2` `÷`                | _z_     | 
 
 
 <a name="63"></a>

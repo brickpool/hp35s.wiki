@@ -142,7 +142,7 @@ Pfeiltasten kann auch eine mehrstellige Exponenten angezeigt werden.
 -----------------
 Um den gesamten Speicher zu löschen, halten Sie die Taste Löschen/Abbrechen
 (![\CC]) gedrückt, anschließend halten Sie die `R/S`-Taste gedrückt und
-betätigen sie zusätzlich `i` (![\im]). Wenn Sie anschliessend alle drei Tasten
+betätigen sie zusätzlich ![\im]. Wenn Sie anschliessend alle drei Tasten
 loslassen, erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich
 war.
 
