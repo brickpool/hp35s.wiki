@@ -10,7 +10,7 @@ Flags
   - [6-7 Rücksetzen der Flags ("RF")](#6-7)
   - [6-8 Massensteuerung von Flags](#6-8)
   - [6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen](#6-17)
-  - [6-18 Flag-Abfragen, welche HP-35s Befehl nicht zur Verfügung stehen](#6-18)
+  - [6-18 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen](#6-18)
 
 
 >Quelle: Tricks, Tips und Routinen für Taschenrechenr der Serie HP-41,
@@ -647,8 +647,8 @@ erreicht werden.
 
 
 <a name="6-18"></a>
-6-18 Flag-Abfragen, welche HP-35s Befehl nicht zur Verfügung stehen
--------------------------------------------------------------------
+6-18 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen
+-----------------------------------------------------------------------
 
 Die drei folgenden Flag-Funktion sind auf dem HP-35s nicht verfügbar, können
 aber mit weiteren Befehlen nachgebildet werden. Diese Flag-Funktionen sind:

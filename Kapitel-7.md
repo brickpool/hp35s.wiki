@@ -167,30 +167,28 @@ eqn 'REGT'
 7-5 Den Inhalt von REGX in '1' ändern, ohne den Stapel zu beeinflussen
 ----------------------------------------------------------------------
 
-`STO X`, `STO/ X`, `x<> X` bewirkt das Beabsichtigte für jede Zahl ausser für
-`0`, ersetzt aber den Inhalt von der Variable X durch das Ergebnis von
-`STO/ X`. - Vgl. auch [7-1](#7-1).
+`STO X`, `RCL/ X` bewirkt das Beabsichtigte für jede Zahl ausser für `0`,
+verändert aber den Inhalt von der Variable X. - Vgl. auch [7-1](#7-1).
 
 ```assembly
 STO X
-STO/ X
-x<> X
+RCL/ X
 ```
 
-`SGN`, `ABS` ändert _jede_ Zahl (<> `0`) in `1`, braucht X nicht und und
-benötigt (auf dem HP-35s) 3 Bytes weniger.
+`SGN`, `ABS` ändert _jede_ Zahl (ausser `0`) in `1`, braucht keine zusätzliche
+Variable und benötigt auf dem HP-35s gleich viel Bytes.
 
 ```assembly
 SGN
 ABS
 ```
 
-`CLx`, `!` (Fakultät von 0 gleich 1) generiert die Zahl `1` im REGX, ohne den
+`CLx`, `!` (Fakultät von 0 => 1) generiert die Zahl `1` im Register X, ohne den
 Rest zu beeinflussen.
 
 ```assembly
 CLx
-!
+!   ; alternativ e^x, 10^x oder COS
 ```
 
 >Quelle: PPC Melbourne Chapter.
