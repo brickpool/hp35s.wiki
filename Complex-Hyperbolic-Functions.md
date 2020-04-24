@@ -72,7 +72,7 @@ Complex hyperbolic tangent
 
 _Formula:_
 
-tanh(_x_) = (e<sup>2_x_</sup> - 1) &div; (e<sup>2_x_</sup> + 1) = _z_
+tanh(_x_) = (e<sup>2&middot;_x_</sup> - 1) &div; (e<sup>2&middot;_x_</sup> + 1) = _z_
 
 _Example:_
 
