@@ -70,7 +70,7 @@ respectively (`C→P`).
 
 _Example:_
 
-1 + 1&iscr; = 45, 1.41
+1 + 1&iscr; = 45.00, 1.41
 
 LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 ----- | ----- | --------------------------- | ------- | ---------
@@ -219,8 +219,8 @@ LBL R
   ENTER
   Rv
   Rv
-  eqn 'ABS(REGZ)*SIN(ARG(REGZ))
-  eqn 'ABS(REGT)*COS(ARG(REGT))
+  eqn 'ABS(REGZ)*SIN(ARG(REGZ))'
+  eqn 'ABS(REGT)*COS(ARG(REGT))'
 RTN
 ```
 

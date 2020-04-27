@@ -1,7 +1,7 @@
 Geometry and Trigonometry
 =========================
 
-- [Complex Hyperbolic Functions](#56-64)
+- [Complex Trigonometric Functions](#56-64)
   - [Complex sine](#56-1)
   - [Complex cosine](#56-2)
   - [Complex tangent](#57-1)
@@ -46,7 +46,7 @@ sin(2+3&iscr;) = 9.15 - 4.17&iscr;
 LINE  | DATA  | OPERATIONS  | DISPLAY   | REMARKS
 ----- | ----- | ----------- | --------- | -------
 1     | a     | ![\im]      |           |
-2     | b     | `sin`       | u+&iscr;v |
+2     | b     | `SIN`       | u+&iscr;v |
 
 
 <a name="56-2"></a>
@@ -64,7 +64,7 @@ cos(2+3&iscr;) = -4.19 - 9.11&iscr;
 LINE  | DATA  | OPERATIONS  | DISPLAY   | REMARKS
 ----- | ----- | ----------- | --------- | -------
 1     | a     | ![\im]      |           |
-2     | b     | `cos`       | u+&iscr;v |
+2     | b     | `COS`       | u+&iscr;v |
 
 
 <a name="57-1"></a>
@@ -85,7 +85,7 @@ tan(2+3&iscr;) = -0.004 + 1.003&iscr;
 LINE  | DATA  | OPERATIONS  | DISPLAY   | REMARKS
 ----- | ----- | ----------- | --------- | -------
 1     | a     | ![\im]      |           |
-2     | b     | `tan`       | u+&iscr;v |
+2     | b     | `TAN`       | u+&iscr;v |
 
 
 <a name="57-2"></a>
@@ -104,7 +104,7 @@ cot(2+3&iscr;) = -0.004 - 0.997&iscr;
 LINE  | DATA  | OPERATIONS  | DISPLAY   | REMARKS
 ----- | ----- | ----------- | --------- | -------
 1     | a     | ![\im]      |           |
-2     | b     | `tan` `1/x` | u+&iscr;v |
+2     | b     | `TAN` `1/x` | u+&iscr;v |
 
 
 <a name="58-1"></a>
@@ -122,7 +122,7 @@ csc(2+3&iscr;) = 0.09 + 0.04&iscr;
 LINE  | DATA  | OPERATIONS  | DISPLAY   | REMARKS
 ----- | ----- | ----------- | --------- | -------
 1     | a     | ![\im]      |           |
-2     | b     | `sin` `1/x` | u+&iscr;v |
+2     | b     | `SIN` `1/x` | u+&iscr;v |
 
 
 <a name="58-2"></a>
@@ -140,7 +140,7 @@ sec(2+3&iscr;) = -0.04 + 0.09&iscr;
 LINE  | DATA  | OPERATIONS  | DISPLAY   | REMARKS
 ----- | ----- | ----------- | --------- | -------
 1     | a     | ![\im]      |           |
-2     | b     | `cos` `1/x` | u+&iscr;v |
+2     | b     | `COS` `1/x` | u+&iscr;v |
 
 
 <a name="59"></a>
@@ -159,7 +159,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 ----- | ----- | ----------------------------- | ------- | -------
 1     | _x_   | `ENTER` `ENTER` `×` `+/-` `1` |         |
 2     |       | `+` `2` `1/x` `y˟` `x<>y`     |         |
-3     |       | ![\im] `×` `+` ![\+>] `ln`    |         | 
+3     |       | ![\im] `×` `+` ![\+>] `LN`    |         | 
 4     |       | ![\im] `×` `+/-`              | _z_     | 
 
 >Source: Bart (UK) ([154843](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv019.cgi?read=154843))
@@ -180,7 +180,7 @@ LINE  | DATA  | OPERATIONS                  | DISPLAY | REMARKS
 ----- | ----- | --------------------------- | ------- | -------
 1     | _x_   | `ENTER` `ENTER` `×` `1` `-` |         |
 2     |       | `2` `1/x` `y˟` `+` ![\+>]   |         |
-3     |       | `ln` ![\im] `×` `+/-`       | _z_     | 
+3     |       | `LN` ![\im] `×` `+/-`       | _z_     | 
 
 
 <a name="61"></a>
@@ -199,7 +199,7 @@ LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 ----- | ----- | --------------------------------- | ------- | -------
 1     | _x_   | `ENTER` `ENTER` ![\im] `+` `x<>y` |         |
 2     |       | ![\im] `x<>y` `-` `÷` ![\+>]      |         |
-3     |       | `ln` ![\im] `×` `2` `÷`           | _z_     | 
+3     |       | `LN` ![\im] `×` `2` `÷`           | _z_     | 
 
 
 <a name="62"></a>
@@ -217,7 +217,7 @@ arccot(5+8&iscr;) = 0.06 - 0.09&iscr;
 LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
 ----- | ----- | --------------------------------- | ------- | -------
 1     | _x_   | `ENTER` `ENTER` ![\im] `-` `x<>y` |         |
-2     |       | ![\im] `+` `÷` ![\+>] `ln`        |         |
+2     |       | ![\im] `+` `÷` ![\+>] `LN`        |         |
 3     |       | ![\im] `×` `2` `÷`                | _z_     | 
 
 
@@ -237,7 +237,7 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY | REMARKS
 1     | _x_   | `1/x` `ENTER` `ENTER` `×` `+/-` |         |
 2     |       | `1` `+` `2` `1/x` `y˟`          |         |
 3     |       | `x<>y` ![\im] `×` `+` ![\+>]    |         | 
-4     |       | `ln` ![\im] `×` `+/-`           | _z_     | 
+4     |       | `LN` ![\im] `×` `+/-`           | _z_     | 
 
 
 <a name="64"></a>
@@ -255,7 +255,7 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 ----- | ----- | ----------------------------- | ------- | -------
 1     | _x_   | `1/x` `ENTER` `ENTER` `×` `1` |         |
 2     |       | `-` `2` `1/x` `y˟` `+`        |         |
-3     |       | ![\+>] `ln` ![\im] `×` `+/-`  | _z_     | 
+3     |       | ![\+>] `LN` ![\im] `×` `+/-`  | _z_     | 
 
 
 [\.<]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/left.png

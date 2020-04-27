@@ -233,7 +233,7 @@ _Note:_ a + &iscr;b = r e<sup>&iscr;&theta;</sup> = r(cos &theta;+ &iscr; sin
 
 LINE  | DATA  | OPERATIONS  | DISPLAY | REMARKS
 ----- | ----- | ----------- | ------- | -------
-1     | _x_   | ![\+>] `ln` | _z_     |
+1     | _x_   | ![\+>] `LN` | _z_     |
 
 
 <a name="51-2"></a>
@@ -388,8 +388,8 @@ log<sub>(1 + &iscr;)</sub>(1.49 + 4.13&iscr;) = 2.00 - 1.00&iscr;
 
 LINE  | DATA            | OPERATIONS              | DISPLAY | REMARKS
 ----- | --------------- | ----------------------- | ------- | -------
-1     | _x<sub>1</sub>_ | ![\+>] `ln`             |         |
-2     | _x<sub>2</sub>_ | ![\+>] `ln` `x<>y` `÷`  | _z_     |
+1     | _x<sub>1</sub>_ | ![\+>] `LN`             |         |
+2     | _x<sub>2</sub>_ | ![\+>] `LN` `x<>y` `÷`  | _z_     |
 
 
 [\im]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/iscr.png

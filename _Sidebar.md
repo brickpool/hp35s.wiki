@@ -25,6 +25,7 @@
     * [Angle Conversation](Angle-Conversation)
     * [Complex Hyperbolic Functions](Complex-Hyperbolic-Functions)
     * [Complex Trigonometric Functions](Complex-Trigonometric-Functions)
+    * [Trigonometric Functions](Trigonometric-Functions)
   * Miscellany
     * [Weekday](Weekday)
   * Appendix
