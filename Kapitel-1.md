@@ -63,7 +63,7 @@ Ein laufendes Programm kann mit `R/S` angehalten werden. Wenn kein Programm
 läuft, startet ein `R/S` das Programm auf der Zeile, auf die der Rechner
 positioniert ist.
 
->Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002  
+>Quelle: HP 35s Benutzeranleitung HP Artikel-Nr F2215AA-90002  
 >Quelle: [Character code chart](https://github.com/brickpool/hp35s/wiki/Character-Set#character-code-chart)  
 >Quelle: [HP 35s Calculator - Programming](https://support.hp.com/us-en/document/c01747644)
 
@@ -146,7 +146,7 @@ betätigen sie zusätzlich ![\im]. Wenn Sie anschliessend alle drei Tasten
 loslassen, erscheint die Meldung `MEMORY CLEAR`, wenn die Oprtation erfolgreich
 war.
 
->Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
+>Quelle: HP 35s Benutzeranleitung HP Artikel-Nr F2215AA-90002
 
 
 <a name="1-10"></a>
@@ -221,7 +221,7 @@ Die Funktion `SGN` ist beim HP-35 im Gegensatz zum HP-41 funktionell. Für das
 Argument 0 liefert es den korrekten Wert 0, für negative Zahlen den Wert -1 und
 für positive Zahlen den Wert 1.
 
->Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
+>Quelle: HP 35s Benutzeranleitung HP Artikel-Nr F2215AA-90002
 
 [\im]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/iscr.png
 [\BS]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/bksp.png

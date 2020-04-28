@@ -17,7 +17,7 @@ Number Theory and Algebra
   - [Sign Function for a complex number](#3-163)
 
 >Source: Jeff O. ([122519](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv017.cgi?read=122519))  
->Source: Advanced User's Reference Manual HP part number F2228-90010
+>Source: HP 49g+ Advanced User's Reference Manual HP part number F2228-90010
 
 ---
 
@@ -36,7 +36,7 @@ those values placed in the stack X and stack Y registers, respectively (`C→R`)
 
 _Example:_
 
-2 + 3&iscr; = 3, 2
+2 + 3&iscr; = 3.00, 2.00
 
 LINE  | DATA      | OPERATIONS                  | DISPLAY | REMARKS
 ----- | --------- | --------------------------- | ------- | --------------
@@ -96,7 +96,7 @@ initially in the stack X and stack Y registers, respectively (`R→C`).
 
 _Example:_
 
--2, -7 = -7 - 2&iscr;
+-2, -7 = -7.00 - 2.00&iscr;
 
 LINE  | DATA  | OPERATIONS          | DISPLAY   | REMARKS
 ----- | ----- | ------------------- | --------- | -------
@@ -234,7 +234,7 @@ Conversion of a complex number in stack X to its complex conjugate in stack X
 
 _Example:_
 
-2 + 3&iscr; = 2 - 3&iscr;
+2 + 3&iscr; = 2.00 - 3.00&iscr;
 
 LINE  | DATA      | OPERATIONS                        | DISPLAY   | REMARKS
 ----- | --------- | --------------------------------- | --------- | -------
@@ -259,7 +259,7 @@ Return the real part of a complex argument (`RE`).
 
 _Example:_
 
-4 - 3&iscr; = 4
+4 - 3&iscr; = 4.00
 
 LINE  | DATA      | OPERATIONS                        | DISPLAY | REMARKS
 ----- | --------- | --------------------------------- | ------- | ---------
@@ -277,7 +277,7 @@ Return the imaginary part of a complex argument (`IM`).
 
 _Example:_
 
-4 - 3&iscr; = -3
+4 - 3&iscr; = -3.00
 
 LINE  | DATA      | OPERATIONS                        | DISPLAY | REMARKS
 ----- | --------- | --------------------------------- | ------- | --------------
@@ -327,7 +327,7 @@ Changes the sign or of a complex number (`NEG`).
 
 _Example:_
 
-2 - 1&iscr; = -2 + 1&iscr;
+2 - 1&iscr; = -2.00 + 1.00&iscr;
 
 LINE  | DATA      | OPERATIONS  | DISPLAY   | REMARKS
 ----- | --------- | ----------- | --------- | ---------

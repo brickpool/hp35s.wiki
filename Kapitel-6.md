@@ -315,7 +315,7 @@ CF 11
 ```
 
 >Quelle: Valentin Albillo (4747) & Carter Buck (4783) (PPC ROM).  
->Quelle: Benutzeranleitung HP Artikel-Nr F2215AA-90002
+>Quelle: HP 35s Benutzeranleitung HP Artikel-Nr F2215AA-90002
 
 
 <a name="6-8"></a>

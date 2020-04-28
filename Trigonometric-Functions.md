@@ -115,7 +115,9 @@ Cotangent
 
 _Formula:_
 
+<div align="center">
 cot x = <sup>1</sup>&frasl;<sub>tan x</sub>
+</div>
 
 _Example:_
 
@@ -138,7 +140,9 @@ Cosecant
 
 _Formula:_
 
+<div align="center">
 csc x = <sup>1</sup>&frasl;<sub>sin x</sub>
+</div>
 
 _Example:_
 
@@ -161,7 +165,9 @@ Secant
 
 _Formula:_
 
+<div align="center">
 sec x = <sup>1</sup>&frasl;<sub>cos x</sub>
+</div>
 
 _Example:_
 
@@ -184,7 +190,9 @@ Versine
 
 _Formula:_
 
+<div align="center">
 vers x = 1 - cos x
+</div>
 
 _Example:_
 
@@ -207,7 +215,9 @@ Coversine
 
 _Formula:_
 
-vers x = 1 - sin x
+<div align="center">
+covers x = 1 - sin x
+</div>
 
 _Example:_
 
@@ -230,7 +240,9 @@ Haversine
 
 _Formula:_
 
+<div align="center">
 hav x = <sup>1</sup>&frasl;<sub>2</sub>&middot;(1 - cos x)
+</div>
 
 _Example:_
 
@@ -248,13 +260,15 @@ LINE  | DATA  | OPERATIONS                | DISPLAY | REMARKS
 2     |       | `÷`                       |         | 
 
 
-<a name="203-1"></a>
+<a name="203-2"></a>
 Arc cotangent
 -------------
 
 _Formula:_
 
+<div align="center">
 arccot x = arctan(<sup>1</sup>&frasl;<sub>x</sub>)
+</div>
 
 _Example:_
 
@@ -274,7 +288,9 @@ Arc cosecant
 --------------------
 _Formula:_
 
+<div align="center">
 arccsc x = arcsin(<sup>1</sup>&frasl;<sub>x</sub>)
+</div>
 
 _Example:_
 
@@ -294,7 +310,9 @@ Arc secant
 ----------
 _Formula:_
 
+<div align="center">
 arcsec x = arccos(<sup>1</sup>&frasl;<sub>x</sub>)
+</div>
 
 _Example:_
 

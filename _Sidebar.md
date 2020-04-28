@@ -21,6 +21,8 @@
     * [Base Conversations](Base-Conversations)
     * [Complex Number Commands](Complex-Number-Commands)
     * [Complex Number Operations](Complex-Number-Operations)
+    * [Vector Commands](Vector-Commands)
+    * [Vector Operations](Vector-Operations)
   * Geometry and Trigonometry
     * [Angle Conversation](Angle-Conversation)
     * [Complex Hyperbolic Functions](Complex-Hyperbolic-Functions)

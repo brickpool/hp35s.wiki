@@ -80,7 +80,7 @@ _Example:_
 
 tan(2+3&iscr;) = -0.004 + 1.003&iscr;
 
-(Press ![\<+] ![\.<] `1'FIX` `4` to see the answeres.)
+(Press ![\<+] `DISPLAY` `1'FIX` `4` to see the answeres.)
 
 LINE  | DATA  | OPERATIONS  | DISPLAY   | REMARKS
 ----- | ----- | ----------- | --------- | -------
@@ -258,7 +258,6 @@ LINE  | DATA  | OPERATIONS                    | DISPLAY | REMARKS
 3     |       | ![\+>] `LN` ![\im] `×` `+/-`  | _z_     | 
 
 
-[\.<]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/left.png
 [\im]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/iscr.png
 [\<+]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/lsh.png
 [\+>]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/rsh.png
