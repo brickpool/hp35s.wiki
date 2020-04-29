@@ -32,3 +32,4 @@
     * [Weekday](Weekday)
   * Appendix
     * [Character Set](Character-Set)
+    * [Knowledge Base](Appendix)

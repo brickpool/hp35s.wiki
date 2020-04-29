@@ -22,6 +22,10 @@ Vector Operations
 Vector addition
 ---------------
 
+_Note:_
+
+The HP 35s cannot handle vectors with more than 3 dimensions.
+
 Suppose vector V<sub>k</sub> (in 2-dimensional space) has magnitude
 m<sub>k</sub> and direction &theta;<sub>k</sub> (k = 1,2, &hellip;, n). Find the
 sum
@@ -170,6 +174,10 @@ RTN
 Vector dot product
 ------------------
 
+_Note:_
+
+The HP 35s cannot handle vectors with more than 3 dimensions.
+
 _Formulas:_
 
 Given two vectors x&#8407; , y&#8407; an n-dimensional vector space
@@ -200,7 +208,7 @@ LINE  | DATA              | OPERATIONS            | DISPLAY | REMARKS
 ----- | ----------------- | --------------------- | ------- | ------------------------------------
 1     |                   | ![\+>] `CLEAR` `4'Σ`  |         |
 **2** | **y<sub>i</sub>** | `ENTER`               |         | **Perform 2-3 for i=1,2,&hellip;,n**
-**3** | **x<sub>i</sub>** | `Σ+`                  | i       |
+**3** | **x<sub>i</sub>** | `Σ+`                  | **i**   |
 4     |                   | ![\+>] `SUMS` `6'Σxy` |         |
 
 

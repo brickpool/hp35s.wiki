@@ -2,10 +2,11 @@ Number Theory and Algebra
 =========================
 
 - [Vector Commands](#1)
-  - [Building a two-dimensional vector](#2)
-  - [Building a three-dimensional vector](#3)
-  - [Decomposing a two-dimensional vector](#4)
-  - [Decomposing a three-dimensional vector](#5)
+  - [Absolute value of the vector](#2)
+  - [Building a two-dimensional vector](#3)
+  - [Building a three-dimensional vector](#4)
+  - [Decomposing a two-dimensional vector](#5)
+  - [Decomposing a three-dimensional vector](#6)
 
 >Source: HP 35s User's Guide HP part number F2215AA-90001  
 >Source: HP 49g+ Advanced User's Reference Manual HP part number F2228-90010
@@ -23,6 +24,39 @@ v<sub>2</sub> = [a,b] = [1.5,-2.2]
 v<sub>3</sub> = [a,b,x] = [-1,3,6]
 
 <a name="2"></a>
+Absolute value of the vector
+----------------------------
+
+_Note:_
+
+The HP 35s cannot handle vectors with more than 3 dimensions.
+
+For a vector
+
+<div align="center">
+x&#8407; = (x<sub>1</sub>, x<sub>2</sub>, &hellip;, x<sub>n</sub>)
+</div>
+
+the magnitude is defined as
+
+<div align="center">
+| x&#8407; | = &radic;( x<sub>1</sub><sup>2</sup> +
+x<sub>2</sub><sup>2</sup> + &hellip; + x<sub>n</sub><sup>2</sup> )
+</div>
+
+
+_Example:_
+
+Absolute value of vector [1,-2,6] = 6.40
+
+LINE  | DATA              | OPERATIONS                | DISPLAY | REMARKS
+----- | ----------------- | ------------------------- | ------- | ------------------------------------
+1     |                   | ![\+>] `CLEAR` `4'Σ`      |         |
+**2** | **x<sub>i</sub>** | `Σ+`                      | **i**   | **Perform 2-3 for i=1,2,&hellip;,n**
+3     |                   | ![\+>] `SUMS` `4'Σx²` `x` |         |
+
+
+<a name="3"></a>
 Building a two-dimensional vector
 ---------------------------------
 
@@ -40,8 +74,8 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY       | REMARKS
 4     |       | `MODE` `5'RPN`                  | v<sub>2</sub> | back to RPN mode
 
 ```assembly
-; XEQ 2 ENTER
-LBL Y
+; XEQ 3 ENTER
+LBL Z
   ABS
   CLx
   eqn '[LASTx,REGY]'
@@ -49,7 +83,7 @@ RTN
 ```
 
 
-<a name="3"></a>
+<a name="4"></a>
 Building a three-dimensional vector
 -----------------------------------
 
@@ -69,8 +103,8 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY       | REMARKS
 6     |       | `MODE` `5'RPN`                  | v<sub>3</sub> | back to RPN mode
 
 ```assembly
-; XEQ 3 ENTER
-LBL Z
+; XEQ 4 ENTER
+LBL U
   ABS
   CLx
   eqn '[LASTx,REGY,REGZ]'
@@ -78,7 +112,7 @@ RTN
 ```
 
 
-<a name="4"></a>
+<a name="5"></a>
 Decomposing a two-dimensional vector
 ------------------------------------
 
@@ -96,8 +130,8 @@ LINE  | DATA          | OPERATIONS                      | DISPLAY | REMARKS
 4     |               | `,` `0` `×`                     | a       | 
 
 ```assembly
-; XEQ 4 ENTER
-LBL U
+; XEQ 5 ENTER
+LBL V
   ABS
   CLx
   eqn 'LASTx*[0,1]'
@@ -106,7 +140,7 @@ RTN
 ```
 
 
-<a name="5"></a>
+<a name="6"></a>
 Decomposing a three-dimensional vector
 --------------------------------------
 
@@ -129,8 +163,8 @@ LINE  | DATA          | OPERATIONS                      | DISPLAY | REMARKS
 9     |               | `0` `×`                         | a       | 
 
 ```assembly
-; XEQ 5 ENTER
-LBL V
+; XEQ 6 ENTER
+LBL W
   ABS
   CLx
   eqn 'LASTx*[0,0,1]'
