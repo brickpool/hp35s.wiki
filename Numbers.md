@@ -50,6 +50,7 @@ LINE  | DATA          | OPERATIONS                    | DISPLAY       | REMARKS
 **3** |               | `ENTER` `ENTER` `R↓` `R↓` `+` | f<sub>i</sub> | **Perform 3 for i=3,4,&hellip;**
 
 ```assembly
+; XEQ F ENTER
         LBL     F
         CLx
         ENTER
@@ -60,6 +61,31 @@ LINE  | DATA          | OPERATIONS                    | DISPLAY       | REMARKS
 ```
 
 >Source: Morten Nygaard Åsnes ([208623](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv020.cgi?read=208623))
+
+
+<a name="113-2"></a>
+Finding the n<sup>th</sup> Fibonacci number
+-------------------------------------------
+
+_Formula:_
+
+<!-- https://www.codecogs.com/latex/eqneditor.php -->
+![f_{n}=\left\lfloor\frac{1}{\sqrt{5}}\left(\frac{1+\sqrt{5}}{2}\right)^{n}+\frac{1}{2}\right\rfloor](https://latex.codecogs.com/gif.latex?f_%7Bn%7D%3D%5Cleft%5Clfloor%5Cfrac%7B1%7D%7B%5Csqrt%7B5%7D%7D%5Cleft%28%5Cfrac%7B1&plus;%5Csqrt%7B5%7D%7D%7B2%7D%5Cright%29%5E%7Bn%7D&plus;%5Cfrac%7B1%7D%7B2%7D%5Cright%5Crfloor)
+
+_Example:_
+
+Find the 12<sup>th</sup> Fibonacci number in the sequence 1, 1, 2, 3, 5, 8 &hellip;
+
+_Answer:_
+
+144
+
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     | n     | `ENTER` `5` `√x` ![\+>] `STO`     |         | 
+2     |       | `A` `ENTER` `1` `+` `2`           |         | 
+3     |       | `÷` `x<>y` `y˟` `RCL` `A`         |         | 
+4     |       | `÷` ![\<+] `DISPLAY` `1'FIX` `0`  |         | 
 
 
 <a name="121-1"></a>
@@ -104,7 +130,7 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY           | REMARKS
 **4** |       | `H` `+` ![\+>] `STO` `H`        | **H<sub>i</sub>** | 
 
 
-<a name="#121-2"></a>
+<a name="121-2"></a>
 n<sup>th</sup> harmonic number
 ------------------------------
 
@@ -123,7 +149,7 @@ _Answer:_
 
 _Note:_
 
-E = 0.5772156649 is Euler's constant, usually denoted by the lowercase Greek letter &gamma;
+E = 0.5772156649 is Euler's constant (usually denoted by the lowercase Greek letter &gamma;).
 
 LINE  | DATA  | OPERATIONS                      | DISPLAY           | REMARKS
 ----- | ----- | ------------------------------- | ----------------- | -------
@@ -276,6 +302,39 @@ ZETA:
 ```
 
 >Source: Jean-Marc Baillard ([41bernu](https://www.hpmuseum.org/software/41/41bernu.htm))
+
+
+<a name="104"></a>
+Euler Numbers
+-------------
+
+**Compute the n<sub>th</sub> Euler number**
+
+_Note:_
+
+The Euler numbers are 1, 5, 61, 1385, 50521, &hellip;
+
+_Formula:_
+
+The Euler numbers E<sup>1</sup>, E<sup>2</sup>, E<sup>3</sup>, &hellip; are
+defined by
+
+<!-- https://www.codecogs.com/latex/eqneditor.php -->
+![E_{n}=\frac{2^{2n+2}\,(2n)!}{\pi^{2n+1}}\left[1-\frac{1}{3^{2n+1}}+\frac{1}{5^{2n+1}}-\frac{1}{7^{2n+1}}+\cdots\right]](https://latex.codecogs.com/gif.latex?E_%7Bn%7D%3D%5Cfrac%7B2%5E%7B2n&plus;2%7D%5C%2C%282n%29%21%7D%7B%5Cpi%5E%7B2n&plus;1%7D%7D%5Cleft%5B1-%5Cfrac%7B1%7D%7B3%5E%7B2n&plus;1%7D%7D&plus;%5Cfrac%7B1%7D%7B5%5E%7B2n&plus;1%7D%7D-%5Cfrac%7B1%7D%7B7%5E%7B2n&plus;1%7D%7D&plus;%5Ccdots%5Cright%5D)
+
+_Example:_
+
+The 5<sup>th</sup> Euler number = 50521.
+
+LINE  | DATA  | OPERATIONS                        | DISPLAY | REMARKS
+----- | ----- | --------------------------------- | ------- | -------
+1     | n     | `ENTER` `2` `×` `ENTER` `ENTER`   |         | 
+2     |       | `ENTER` ![\+>] `!` `x<>y` `2`     |         | 
+3     |       | `+` `2` `x<>y` `y˟` `×`           |         | 
+4     |       | `x<>y` `1` `÷` ![\<+] `π`         |         | 
+5     |       | `x<>y` `y˟` `÷` ![\<+] `DISPLAY`  |         | 
+6     |       | `1'FIX` `0`                       |         | 
+
 
 [\<+]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/lsh.png
 [\+>]: https://github.com/brickpool/hp35s/blob/master/extras/doc-images/rsh.png
