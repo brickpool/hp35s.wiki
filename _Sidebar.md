@@ -19,6 +19,7 @@
     * [Stack Register Operations](Register-Operations)
     * [Umgang mit dem Stapel (de)](Kapitel-7)
   * Number Theory and Algebra
+    * [Numbers](Numbers)
     * [Base Conversions](Base-Conversions)
     * [Complex Number Commands](Complex-Number-Commands)
     * [Complex Number Operations](Complex-Number-Operations)
