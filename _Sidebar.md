@@ -19,13 +19,13 @@
     * [Stack Register Operations](Register-Operations)
     * [Umgang mit dem Stapel (de)](Kapitel-7)
   * Number Theory and Algebra
-    * [Base Conversations](Base-Conversations)
+    * [Base Conversions](Base-Conversions)
     * [Complex Number Commands](Complex-Number-Commands)
     * [Complex Number Operations](Complex-Number-Operations)
     * [Vector Commands](Vector-Commands)
     * [Vector Operations](Vector-Operations)
   * Geometry and Trigonometry
-    * [Angle Conversation](Angle-Conversation)
+    * [Angle Conversions](Angle-Conversions)
     * [Complex Hyperbolic Functions](Complex-Hyperbolic-Functions)
     * [Complex Trigonometric Functions](Complex-Trigonometric-Functions)
     * [Trigonometric Functions](Trigonometric-Functions)

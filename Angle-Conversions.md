@@ -1,7 +1,7 @@
 Geometry and Trigonometry
 =========================
 
-- [Angle Conversation](#17-20)
+- [Angle Conversions](#17-20)
   - [Bearing to azimuth](#18)
   - [Azimuth to bearing](#19-1)
   - [Radians to degrees](#19-2)
@@ -18,8 +18,8 @@ Dec 1974)
 ---
 
 <a name="17-20"></a>
-Angle Conversation
-==================
+Angle Conversions
+=================
 
 <a name="18"></a>
 Bearing to azimuth

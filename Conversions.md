@@ -20,8 +20,8 @@ Dec 1974)
 ---
 
 <a name="65-70"></a>
-Conversations
-=============
+Conversions
+===========
 
 ***Repetitive use of formulas with two constants***
 

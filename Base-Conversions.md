@@ -1,7 +1,7 @@
 Number Theory and Algebra
 =========================
 
-- [Base Conversations](#21-25)
+- [Base Conversions](#21-25)
   - [Decimal integer to any base](#21)
   - [Integer without exponent in base b to decimal](#23)
   - Integer with exponent in base b to decimal
@@ -15,8 +15,8 @@ Dec 1974)
 ---
 
 <a name="21-25"></a>
-Base Conversations
-==================
+Base Conversions
+================
 
 _Note:_  
 Base conversation algorithms are given for positive values only. To convert a
