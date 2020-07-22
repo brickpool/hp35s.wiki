@@ -20,8 +20,8 @@ The **:** operator defines a code label, and has the syntax:
 
 where _name_ is a symbol that you haven't previously defined in the source file. You can place a near code label on a line by itself or at the start of a line before an instruction. You usually would use a code label as the destination of a `GOTO` or `XEQ` instruction.
 
-### TIME
-The **TIME** symbol defines a text equate that represents the current time. The exact format of the time string is determined by the operating system and the country code.
+### ??time
+The **??time** symbol defines a text equate that represents the current time. The exact format of the time string is determined by the POSIX `strftime` format "%H,%M %S".
 
-### DATE
-The **DATE** symbol defines a text equate that represents today's date. The exact format of the date string is determined by the operating system and the country code
+### ??date
+The **??date** symbol defines a text equate that represents today's date. The exact format of the date string is determined by the POSIX `strftime` format "%Y-%m-%d".

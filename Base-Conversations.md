@@ -38,7 +38,7 @@ J<sub>b</sub>, counting from left to right, i.e.
 J<sub>b</sub> = (d<sub>1</sub>d<sub>2</sub> --- d<sub>f+1</sub>)<sub>b</sub>
 </div>
 
-For lage numbers, J<sub>b</sub> = (d<sub>1</sub>&middot;d<sub>2</sub> ---
+For large numbers, J<sub>b</sub> = (d<sub>1</sub>&middot;d<sub>2</sub> ---
 d<sub>f+1</sub>)<sub>b</sub> * b<sup>f</sup>, see example 3.
 
 LINE  | DATA              | OPERATIONS                        | DISPLAY             | REMARKS

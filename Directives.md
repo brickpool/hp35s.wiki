@@ -49,6 +49,9 @@ Directives | Meaning
 P35S       | Enables assembly of the polish instructions available only on the HP 35s calculator (RPN mode)
 >Table language directives
 
+### LOCALS
+Turbo Assebler uses a two-character code prep ended to symbols, which determines whether a symbol in a procedure has block scope. This local-symbol prefix is denoted with "@@". You can use the **LOCALS** directive to enable block-scoped symbols, and to set the local symbol prefix.
+
 ### MODEL
 The **MODEL** directive lets you specify a language for the procedures in your program. Here's the syntax for the **MODEL** directive:
 

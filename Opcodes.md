@@ -4,9 +4,9 @@ Opcodes used by the HP-35s (Emulation) software.
 
 Each instruction is stored in a block of 3 bytes.
 
-On the simulator, if you save the state and check the produced \*.ep file,
-the programs are stored at the very end of the file, in reverse order
-(last 3 bytes are the 1st op code).
+On the simulator, if you save the state and check the produced \*.ep file, the
+programs are stored at the very end of the file, in reverse order (last 3 bytes
+are the 1st hex representation of an instruction).
 
 Example:
 
@@ -14,7 +14,7 @@ Byte | Description
 ---- | ---------------------------------------------------------------
   01 | is apparently a multi purposes bitset of flags
   01 | is a parameter, here it means `A` (`LBL B` would be `01 02 7B`)
-  7B | is the op code of `LBL`
+  7B | is the opcode of `LBL`
 
 
 ## Instruction `01`
@@ -22,14 +22,14 @@ Byte | Description
 ### Single Instructions
 
 ```
-01 00 op
+01 00 oc
 
 01: instruction
-00: zero byte
-op: operation
+00: zero byte (no operands)
+oc: opcode
 ```
 
-Instruction | Opcode (hex)
+Instruction | Hexcode
 ----------- | ------------
 `+/-`       | `01 00 2f`
 `+`         | `01 00 32`
@@ -71,7 +71,7 @@ Instruction | Opcode (hex)
 `CLZ`       | `01 00 19`
 `CLx`       | `01 00 17`
 `CLVARS`    | `01 00 18`
-`CLSTK`     | `01 00 19`
+`CLSTK`     | `01 00 1A`
 `->CM`      | `01 00 67`
 `COS`       | `01 00 44`
 `DEC`       | `01 00 05`
@@ -161,12 +161,12 @@ Instruction | Opcode (hex)
 01 no oc
 
 01: instruction
-no: number 00..0Bh
-op: operation
+no: number 00..0Bh = 0..12
+oc: opcode
 ```
 
-Instruction | Opcode (hex)
------------ | ------------
+Instruction | Hexcode
+----------- | ----------
 `CF`        | `01 no 91`
 `ENG`       | `01 no 12`
 `FIX`       | `01 no 10`
@@ -174,17 +174,18 @@ Instruction | Opcode (hex)
 `SCI`       | `01 no 11`
 `SF`        | `01 no 90`
 
+
 ### Instructions with an variable
 
 ```
-01 no oc
+01 va oc
 
 01: instruction
 va: variable 00..1Ah, 1Bh, 1Ch = A..Z, (I), (J)
-op: operation
+oc: opcode
 ```
 
-Instruction | Opcode (hex)
+Instruction | Hexcode
 ----------- | -------------
 `LBL`       | `01 va 7b` \*
 `INPUT`     | `01 va 7c` \*
@@ -210,26 +211,26 @@ Instruction | Opcode (hex)
 
 ## Jump Commands
 
-Instruction | Opcode (hex)
------------ | ------------
+Instruction | Hexcode
+----------- | ----------
 `GTO`       | `90 lo hi`
 `XEQ`       | `91 lo hi`
 
 ### Command `GTO`
 
-The jump command `GTO` has the opcode `90` in the first byte. The two following bytes (little endian) contain the absolute jump address starting at `0001` for `A001`.
+The jump command `GTO` has the hexcode `90` in the first byte. The two following bytes (little endian) contain the absolute jump address starting at `0001` for `A001`.
 
 Example
 
-Instruction | Opcode (hex)
------------ | ------------
+Instruction | Hexcode
+----------- | ----------
 `GTO A010`  | `90 0a 00`
 `GTO F001`  | `90 a9 13`
 
 
 ### Command `XEQ`
 
-The jump command `XEQ` has the opcode `91` in the first byte. The two following bytes contain the absolute jump address.
+The jump command `XEQ` has the hexcode `91` in the first byte. The two following bytes contain the absolute jump address.
 
 ```
 91 lo hi
@@ -241,8 +242,8 @@ hi: high byte
 
 Example
 
-Instruction | Opcode (hex)
------------ | ------------
+Instruction | Hexcode
+----------- | ----------
 `XEQ A001`  | `91 01 00`
 `XEQ B003`  | `91 eb 03`
 
@@ -258,52 +259,52 @@ The 41 constants are stored in a separate Data segment.
 
 80: instruction
 co: constant 00..28h
-00: always 00
+00: zero byte (no opcode)
 ```
 
-Instruction   | Opcode (hex) | Description
-------------- | ------------ | -----------------------------------
-`\016`        | `80 00 00`   | Speed of light in vacuum
-`\^g`         | `80 01 00`   | Standard acceleration of gravity
-`\018`        | `80 02 00`   | Gravitation constant
-`\^V\^m`      | `80 03 00`   | Molar volume of ideal gas
-`\^N\015`     | `80 04 00`   | Avogadro constant
-`\^R\oo`      | `80 05 00`   | Rydberg constant
-`\^e\^V`      | `80 06 00`   | Elementary charge
-`\^m\^e`      | `80 07 00`   | Electron mass
-`\^m\^p`      | `80 08 00`   | Proton mass
-`\^m\^n`      | `80 09 00`   | Neutron mass
-`\^m\Gm`      | `80 0a 00`   | Muon mass
-`\^k`         | `80 0b 00`   | Boltzmann constant
-`\^h`         | `80 0c 00`   | Planck constant
-`\023`        | `80 0d 00`   | Planck constant over 2 pi
-`\O/\021`     | `80 0e 00`   | Magnetic flux quantum
-`\^a\021`     | `80 0f 00`   | Bohr radius
-`\Ge\021`     | `80 10 00`   | Electric constant
-`\020`        | `80 11 00`   | Molar gas constant
-`\017`        | `80 12 00`   | Faraday constant
-`\^u`         | `80 13 00`   | Atomic mass constant
-`\Gm\021`     | `80 14 00`   | Magnetic constant
-`\Gm\^B`      | `80 15 00`   | Bohr magneton
-`\Gm\^N`      | `80 16 00`   | Nuclear magneton
-`\Gm\^p`      | `80 17 00`   | Proton magnetic moment
-`\Gm\^e`      | `80 18 00`   | Electron magnetic moment
-`\Gm\^n`      | `80 19 00`   | Neutron magnetic moment
-`\Gm\Gm`      | `80 1a 00`   | Muon magnetic moment
-`\^r\^e`      | `80 1b 00`   | Classical electron radius
-`\^Z\021`     | `80 1c 00`   | Characteristic impendence of vacuum
-`\Gl\^c`      | `80 1d 00`   | Compton wavelength
-`\Gl\^c\^n`   | `80 1e 00`   | Neutron Compton wavelength
-`\Gl\^c\^p`   | `80 1f 00`   | Proton Compton wavelength
-`\Ga`         | `80 20 00`   | Fine structure constant
-`\157`        | `80 21 00`   | Stefan–Boltzmann constant
-`\024`        | `80 22 00`   | Celsius temperature
-`\167\^t\^m`  | `80 23 00`   | Standard atmosphere
-`\Gg\^p`      | `80 24 00`   | Proton gyromagnetic ratio
-`\^C\^1`      | `80 25 00`   | First radiation constant
-`\^C\^2`      | `80 26 00`   | Second radiation constant
-`\^G\021`     | `80 27 00`   | Conductance quantum
-`\^e`         | `80 28 00`   | Natural constant
+Instruction   | Hexcode     | Description
+------------- | ----------- | -----------------------------------
+`\016`        | `80 00 00`  | Speed of light in vacuum
+`\^g`         | `80 01 00`  | Standard acceleration of gravity
+`\018`        | `80 02 00`  | Gravitation constant
+`\^V\^m`      | `80 03 00`  | Molar volume of ideal gas
+`\^N\015`     | `80 04 00`  | Avogadro constant
+`\^R\oo`      | `80 05 00`  | Rydberg constant
+`\^e\^V`      | `80 06 00`  | Elementary charge
+`\^m\^e`      | `80 07 00`  | Electron mass
+`\^m\^p`      | `80 08 00`  | Proton mass
+`\^m\^n`      | `80 09 00`  | Neutron mass
+`\^m\Gm`      | `80 0a 00`  | Muon mass
+`\^k`         | `80 0b 00`  | Boltzmann constant
+`\^h`         | `80 0c 00`  | Planck constant
+`\023`        | `80 0d 00`  | Planck constant over 2 pi
+`\O/\021`     | `80 0e 00`  | Magnetic flux quantum
+`\^a\021`     | `80 0f 00`  | Bohr radius
+`\Ge\021`     | `80 10 00`  | Electric constant
+`\020`        | `80 11 00`  | Molar gas constant
+`\017`        | `80 12 00`  | Faraday constant
+`\^u`         | `80 13 00`  | Atomic mass constant
+`\Gm\021`     | `80 14 00`  | Magnetic constant
+`\Gm\^B`      | `80 15 00`  | Bohr magneton
+`\Gm\^N`      | `80 16 00`  | Nuclear magneton
+`\Gm\^p`      | `80 17 00`  | Proton magnetic moment
+`\Gm\^e`      | `80 18 00`  | Electron magnetic moment
+`\Gm\^n`      | `80 19 00`  | Neutron magnetic moment
+`\Gm\Gm`      | `80 1a 00`  | Muon magnetic moment
+`\^r\^e`      | `80 1b 00`  | Classical electron radius
+`\^Z\021`     | `80 1c 00`  | Characteristic impendence of vacuum
+`\Gl\^c`      | `80 1d 00`  | Compton wavelength
+`\Gl\^c\^n`   | `80 1e 00`  | Neutron Compton wavelength
+`\Gl\^c\^p`   | `80 1f 00`  | Proton Compton wavelength
+`\Ga`         | `80 20 00`  | Fine structure constant
+`\157`        | `80 21 00`  | Stefan–Boltzmann constant
+`\024`        | `80 22 00`  | Celsius temperature
+`\167\^t\^m`  | `80 23 00`  | Standard atmosphere
+`\Gg\^p`      | `80 24 00`  | Proton gyromagnetic ratio
+`\^C\^1`      | `80 25 00`  | First radiation constant
+`\^C\^2`      | `80 26 00`  | Second radiation constant
+`\^G\021`     | `80 27 00`  | Conductance quantum
+`\^e`         | `80 28 00`  | Natural constant
 
 ### Equation
 
@@ -317,8 +318,8 @@ lo: low offset
 hi: high offset
 ```
 
-Instruction | Opcode (hex)
------------ | ------------
+Instruction | Hexcode
+----------- | ----------
 `EQN`       | `81 lo hi`
 
 ### Expressions
@@ -333,10 +334,9 @@ lo: low offset
 hi: high offset
 ```
 
-Instruction | Opcode (hex)
+Instruction | Hexcode
 ----------- | -------------
 _expr_      | `83 lo hi` \*
-`INV`       | `83 lo hi`
 `ALOG`      | `83 lo hi`
 `EXP`       | `83 lo hi`
 `IDIV`      | `83 lo hi`
