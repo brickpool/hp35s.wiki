@@ -12,7 +12,7 @@ Elementare Funktionen und Operationen
   - [1-9 Totallöschunq](#1-9)
   - [1-10 Bytes](#1-10)
   - [1-20 Eintasten von Exponenten](#1-20)
-  - [1-23 GAUs](#1-23)
+  - [1-23 GAU](#1-23)
   - [1-25 SGN](#1-25)
 
 
@@ -125,7 +125,7 @@ nicht mehr als einmal zugewiesen werden. Beim Versuch verursacht eine Meldung
 1-6 Fehlende bedingte Verzweigungen
 -----------------------------------
 Im Gegensatz zum HP-41 stehen auf dem HP-35s die Befehle `x>=0?` bzw. `x>=y?`
-und `x<=0?` bzw. `x<=y?` zur Verfügung. Für `x>0?` kann man trotzdem `x!=0?`,
+und `x<=0?` bzw. `x<=y?` zur Verfügung. Für `x>=0?` kann man trotzdem `x!=0?`,
 `x>0?` aufeinanderfolgend; und für `x>=y?` alternativ `x!=y?`, `x>y?` weiterhin
 nutzen. Es werden aber jeweils 3 Bytes mehr benötigt.
 
@@ -138,7 +138,7 @@ Pfeiltasten kann auch eine mehrstellige Exponenten angezeigt werden.
 
 
 <a name="1-9"></a>
-1-9 Totallöschunq
+1-9 Totallöschung
 -----------------
 Um den gesamten Speicher zu löschen, halten Sie die Taste Löschen/Abbrechen
 (![\CC]) gedrückt, anschließend halten Sie die `R/S`-Taste gedrückt und
@@ -170,8 +170,8 @@ Ziffer einzugeben.
 
 
 <a name="1-23"></a>
-1-23 GAUs
----------
+1-23 GAU
+--------
 Sofern Tasten funktionsunfähig sind, wirkt dies für den Nutzer wie ein GAU
 (größter anzunehmende Unfall). Bevor der Rechner zurückgesetzt wird, sollte
 geprüft werden, ob nur eine bzw. wenige Taste gestorben sind, da der HP-35s nur
@@ -218,8 +218,8 @@ Rettung für den Rechner. Die Beschreibung für die lautet wie folgt:
 1-25 SGN
 --------
 Die Funktion `SGN` ist beim HP-35 im Gegensatz zum HP-41 funktionell. Für das
-Argument 0 liefert es den korrekten Wert 0, für negative Zahlen den Wert -1 und
-für positive Zahlen den Wert 1.
+Argument 0 liefert es den korrekten Wert 0 (nicht 1, wie beim HP-41), für
+negative Zahlen den Wert -1 und für positive Zahlen den Wert 1.
 
 >Quelle: HP 35s Benutzeranleitung HP Artikel-Nr F2215AA-90002
 

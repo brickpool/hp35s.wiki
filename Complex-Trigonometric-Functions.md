@@ -17,7 +17,7 @@ Geometry and Trigonometry
 
 
 >Source: HP-45 Applications Book (HP 00045-90320 Rev. B Reorder 00045-66001,
-Dec 1974)
+Dec 1974)  
 >Source: [Wikipedia, Inverse trigonometric functions](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions#Logarithmic_forms)
 
 ---
