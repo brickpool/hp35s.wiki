@@ -173,7 +173,7 @@ Ziffer einzugeben.
 1-23 GAU
 --------
 Sofern Tasten funktionsunfähig sind, wirkt dies für den Nutzer wie ein GAU
-(größter anzunehmende Unfall). Bevor der Rechner zurückgesetzt wird, sollte
+(größter anzunehmende Unfall). Bevor der Rechner zerlegt wird, sollte
 geprüft werden, ob nur eine bzw. wenige Taste gestorben sind, da der HP-35s nur
 über Tastatur programmierbar ist.
 
@@ -183,9 +183,9 @@ Flüssigkeit einige Male mit einer Spritze zwischen Kappe und Frontplatte
 gebracht, anchliessend den überschüssige Alkohol abschütteln und trocknen
 lassen.
 
-Wenn dies kein Erfolg hat und die einzige Alternative darin besteht, einen neue
+Wenn dies kein Erfolg hat und die einzige Alternative darin besteht, einen neuen
 Rechner zu kaufen, ist der folgende Reperaturversuch möglicherweise die letzte
-Rettung für den Rechner. Die Beschreibung für die lautet wie folgt:
+Rettung für den Rechner. Die Beschreibung dafür lautet wie folgt:
 
 1. Entfernen Sie die Gummistopfen in den vier Ecken des Batteriefachs, ziehen
   Sie dann den Gummistreifen an der Unterseite des Rechners ab und entfernen Sie
@@ -200,15 +200,15 @@ Rettung für den Rechner. Die Beschreibung für die lautet wie folgt:
   werden, in die die Schrauben eingeschraubt wurden. Schneiden Sie die Pfosten
   bündig mit der Leiterplatte ab, und mit ein wenig vorsichtigem Aufhebeln wird
   die Leiterplatte freigegeben. Sobald die Platine herausgenommen wurde, kommt
-  als nächstes eine dünne Gummimembran zu Vorschein und dann die Tasten selbst.
-  Die Tasten sind in zwei Gruppen mit einem Kunststoffrahmen verbunden sind,
+  als nächstes eine dünne Gummimembran zum Vorschein und dann die Tasten selbst.
+  Die Tasten sind in zwei Gruppen mit einem Kunststoffrahmen verbunden,
   wobei die vier Pfeiltasten an einer separaten Gummimembran befestigt sind.
 3. Die Vorderseite der Hauptplatine ist mit einer dünnen Folie aus weißem
   Kunststoff bedeckt. Durch den Kunststoff sind kleine Unebenheiten sichtbar,
   die als Kontakte erscheinen. Die weiße Plastikfolie klebt flächig an der
   Leiterplatte und die Metallkuppeln kleben zwischen der Folie und der
   Leiterplatte. Die Folie muss abgezogen werden, damit störende Unebenheiten auf
-  Leiterplatte gereinigt werdenkönnen. Der Zusammenbau erfolgt in umgekehrter
+  der Leiterplatte gereinigt werden können. Der Zusammenbau erfolgt in umgekehrter
   Reihenfolge. Die Plastikfolie muss hierzu wieder aufgeklebt sein.
 
 >Quelle [MoHPC - (HP-35s) Are bad keys fixable?](https://www.hpmuseum.org/forum/thread-6722.html)
