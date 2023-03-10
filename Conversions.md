@@ -219,7 +219,7 @@ LINE  | DATA  | OPERATIONS    | DISPLAY | REMARKS
 
 
 <a name="69-1"></a>
-Miles to kilometers
+Kilometers to miles
 -------------------
 
 _Notation:_
