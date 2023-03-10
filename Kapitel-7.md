@@ -17,7 +17,7 @@ Umgang mit dem Stapel
   - [7-12 REGX*REGY oder REGX+REGY ohne Veränderung von REGX, REGZ, REGT](#7-12)
 
 
->Quelle: Tricks, Tips und Routinen für Taschenrechenr der Serie HP-41,
+>Quelle: Tricks, Tips und Routinen für Taschenrechner der Serie HP-41,
 Heldermann Verlag Berlin, ISBN 3-88538-801-4
 
 ---
@@ -61,7 +61,7 @@ HP-35s 32 Bytes weniger.
 
 ```assembly
 STO X
-STO/ X
+RCL/ X
 ```
 
 >Quelle: Valentin Albillo (4747).
