@@ -427,7 +427,7 @@ Die folgende Tabelle gibt Ihnen einige Möglichkeiten an die Hand, den Stapel
 nach Wunsch umzuordnen. Die Funktionen, die zur Umordnung benutzt werden können,
 sind: `R^`, `Rv`, `ENTER`, `x<>y`. In den meisten Fällen gibt es mehrere
 gangbare Wege, eine bestimmte Neuordnung zu erreichen. Gewöhnlich wählt man den
-_Tastenärmsten_ Weg, also z.B. `Rv`, `Rv` (2 Taste) statt `R^`, `R^` (4 Tasten).
+_Tastenärmsten_ Weg, also z.B. `Rv`, `Rv` (2 Tasten) statt `R^`, `R^` (4 Tasten).
 
 ```
 XYZT  (Ausgangsordnung)
