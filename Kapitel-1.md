@@ -180,7 +180,7 @@ geprüft werden, ob nur eine bzw. wenige Taste gestorben sind, da der HP-35s nur
 Es gibt Erfolge (zumindest ist es ein Versuch wert) beim "Reparieren" einer
 Taste mit einer Spülung Alkohol (reines Isopropanol). Hierzu wird die
 Flüssigkeit einige Male mit einer Spritze zwischen Kappe und Frontplatte
-gebracht, anchliessend den überschüssige Alkohol abschütteln und trocknen
+gebracht, anschließend den überschüssige Alkohol abschütteln und trocknen
 lassen.
 
 Wenn dies kein Erfolg hat und die einzige Alternative darin besteht, einen neuen
