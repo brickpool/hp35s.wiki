@@ -60,7 +60,7 @@ genügend Speicher vorhanden ist.
 
 ### 'R/S' verglichen mit 'STOP'
 Ein laufendes Programm kann mit `R/S` angehalten werden. Wenn kein Programm
-läuft, startet ein `R/S` das Programm auf der Zeile, auf die der Rechner
+läuft, startet ein `R/S` das Programm an der Zeile, auf die der Programmzeiger
 positioniert ist.
 
 >Quelle: HP 35s Benutzeranleitung HP Artikel-Nr F2215AA-90002  
@@ -71,7 +71,7 @@ positioniert ist.
 <a name="1-3"></a>
 1-3 Symbolbezeichnungen
 -----------------------
-Die beim HP-41 typischen Symbole sind auf dem HP-35s nicht verfügbar.
+Die folgenden beim HP-41 typischen Symbole sind auf dem HP-35s nicht verfügbar.
 
 ```assembly
 LBL A
@@ -115,7 +115,7 @@ Programme oder Routinen sollten mit einer Beschriftung beginnen. Um eine
 Programm-Marke aufzunehmen, ist der Befehl `LBL` mit einer Bezeichnung bestehend
 aus einem Alpha-Zeichen zu versehen (Eine Programm-Marke nutzt 3 Bytes). Das
 Alpha-Zeichen ist ein einzelner Buchstabe von A bis Z. Einer Prgramm-Marke kann
-nicht mehr als einmal zugewiesen werden. Beim Versuch verursacht eine Meldung
+nicht mehr als einmal zugewiesen werden. Der Versuch erzeigt die Meldung
 `DUPLICAT.LBL`. Dardurch ist der HP-35s auf maximal 26 Marken beschränkt.
 
 >Quelle: [Program boundaries](https://support.hp.com/us-en/document/c01747644#boundary)
@@ -127,7 +127,7 @@ nicht mehr als einmal zugewiesen werden. Beim Versuch verursacht eine Meldung
 Im Gegensatz zum HP-41 stehen auf dem HP-35s die Befehle `x>=0?` bzw. `x>=y?`
 und `x<=0?` bzw. `x<=y?` nicht zur Verfügung. Für `x>=0?` kann man aufeinanderfolgend `x!=0?` und 
 `x>0?`; und für `x>=y?` alternativ `x!=y?` und folgend `x>y?` nutzen. 
-Es werden aber jeweils 3 Bytes mehr benötigt.
+Es werden jeweils 3 Bytes mehr benötigt.
 
 
 <a name="1-7"></a>
@@ -153,18 +153,18 @@ war.
 1-10 Bytes
 ----------
 Die HP-35s Befehle benötigen jeweils nur 3 Bytes, während Zahlen (z.B. `0`) und
-Gleichungen (`EQN`) mindestens 38 Bytes (35 + 3 für den Befehl) verbrauchen.
+Gleichungen (`EQN`) mindestens 38 Bytes (35 + 3 für den Befehl) belegen.
 Sind in einem Programm gleiche Zahlen (oder Gleichungen bzw. Texte) enthalten,
 erspart man sich jeweils 33 Bytes, wenn man dies über ein Unterprogramm aufruft.
 Bei dieser Betrachtung ist vorausgesetzt, dass das Unterprogramm aus einer Zeile
-mit einem abschliessden `RTN` besteht.
+mit einem abschließenden `RTN` besteht.
 
 
 <a name="1-20"></a>
 1-20 Eintasten von Exponenten
 -----------------------------
-Es ist überflüssig, im Anschluss an `E` mehr als die notwendigen Anzahl von
-Ziffer einzugeben.
+Es ist überflüssig im Anschluss an `E` mehr als die notwendigen Anzahl von
+Ziffern einzugeben.
 
 >Quelle: Bill Kolb (265).
 
