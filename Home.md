@@ -17,8 +17,8 @@ Please select the relevant pages on the right to obtain inside information.
 ## Usefull links
 
 - [HP 35s Scientific RPN Calculator](https://www.educalc.net/1190482.page)
-- [HP 35s Writing a Simple Program](https://www.derekenwinkel.nl/lanotattachments/download/file/id/100/store/1/35_32_simple_program.pdf)
+- [HP 35s Writing a Simple Program](https://h20331.www2.hp.com/Hpsub/downloads/35_32_Simple_Program.pdf)
 - [HP 35s Training Aids](http://sliderule.mraiow.com/w/images/0/0e/Hewlett_Packard_HP-35s_Training_Aids.pdf)
 - [HP 35s Wikipedia](https://en.wikipedia.org/wiki/HP_35s)
-- [Two Nifty Programs - The American Surveyor](http://archive.amerisurv.com/PDF/Foose_HP35s.pdf)
+- [Two Nifty Programs - The American Surveyor](https://cdn.ymaws.com/www.mnsurveyor.com/resource/resmgr/2020-annual-meeting/hp_35s_calculator_article_co.pdf)
 - [RPN Tutorial](https://hansklav.home.xs4all.nl/rpn/)
