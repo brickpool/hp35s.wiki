@@ -99,7 +99,7 @@ LINE  | DATA  | OPERATIONS                      | DISPLAY       | REMARKS
 2     | b     | `ENTER`                         |               | 
 3     | a     | `MODE` `4'ALG` ![\+>] `[]` `R↓` |               | set ALG mode
 4     |       | `1'X` ![\<+] `,` `R↓` `2'Y`     |               | 
-5     |       | ![\<+] `,` `R↓` `3'Y`           |               | 
+5     |       | ![\<+] `,` `R↓` `3'Z`           |               | 
 6     |       | `MODE` `5'RPN`                  | v<sub>3</sub> | back to RPN mode
 
 ```assembly
