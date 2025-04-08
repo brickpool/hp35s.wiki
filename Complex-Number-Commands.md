@@ -319,7 +319,7 @@ LINE  | DATA      | OPERATIONS    | DISPLAY | REMARKS
 1     | a+&iscr;b | ![\<+] `ARG`  | Ang     | Angle
 
 
-<a name="#3-109"></a>
+<a name="3-109"></a>
 Change sign of a complex number
 -------------------------------
 
