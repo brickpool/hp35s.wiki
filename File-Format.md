@@ -124,7 +124,7 @@ Offset | Data Type | Size   | Name        | Content
 - [HP 35s not very impressive](https://www.hpmuseum.org/cgi-sys/cgiwrap/hpmuseum/archv021.cgi?read=230075)
 - [SunPlus 8502](http://forum.6502.org/viewtopic.php?f=3&t=2230)
 - [SunPlus Functional desciption](http://forum.6502.org/download/file.php?id=4638&mode=view)
-- [Datasheet GPLB31A](http://www.generalplus.com/doc/ds/GPLB31AV14_ds.pdf)
+- [Datasheet GPLB31A](https://web.archive.org/web/20191122044901/https://www.generalplus.com/doc/ds/GPLB31AV14_ds.pdf)
 - [Generalplus FortisIDE](http://www.generalplus.com/1LVlangLNxxSVyySNservice_n_support_d)
 - [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 - [HP35S Disassembling ROM](https://www.hpmuseum.org/forum/archive/index.php?thread-3157.html)
