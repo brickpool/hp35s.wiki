@@ -901,3 +901,4 @@ Char      | RPL       | Unicode             | (Markdown inline) HTML    | Plain
 - [How to find the unicode of the subscript alphabet?](https://stackoverflow.com/a/44473979)
 - [Small caps in Unicode](https://en.wikipedia.org/wiki/Small_caps#Unicode)
 - [Romanization of Greek](https://en.wikipedia.org/wiki/Romanization_of_Greek)
+- [HP trigraphs](https://en.wikipedia.org/wiki/Digraphs_and_trigraphs_(programming)#RPL)
