@@ -52,6 +52,48 @@ P35S       | Enables assembly of the polish instructions available only on the H
 ### LOCALS
 The Assembler use a two-character code prep ended to symbols, which determines whether a symbol in a procedure has block scope. This local-symbol prefix is denoted with "@@". You can use the **LOCALS** directive to enable block-scoped symbols, and to set the local symbol prefix.
 
+### MACRO and ENDM
+Use **MACRO** and **ENDM** to define and end an multiline macro. The syntax is:
+
+    MACRO name [arg1 [, arg2, ...]]
+        macro body
+    ENDM
+
+Where _name_ is the macro identifier. It must not conflict with a reserved vocabulary name, such as an instruction or directive. Each optional argument is a simple identifier; arguments are substituted as plain text in the body.
+
+Invoke a macro by placing its name, followed by any arguments, on its own line. The assembler inserts the expanded body at that point:
+
+    MACRO CALL target
+        XEQ target
+    ENDM
+
+    MODEL P35S
+    SEGMENT CODE
+    start:
+        RTN
+    CALL start
+    ENDS
+    END start
+
+A macro may be redefined. Invocations before the redefinition retain their earlier expansion; later invocations use the replacement definition.
+
+### LOCAL
+
+Use **LOCAL** in a macro body to declare one or more internal labels. These declarations should be inserted at the beginning of the macro body, although later declarations are also possible. The parser accepts them elsewhere in the body and applies the declared names to the entire body:
+
+    MACRO TEST target
+        LOCAL again, done
+        GTO target
+    again:
+        GTO done
+    done:
+        GTO again
+    ENDM
+
+Each declared name is replaced by a different internal `??xxxx` symbol for every expansion. This is separate from **LOCALS**, which enables source-level `@@name` labels. A macro may also reference ordinary external labels, as `target` does above.
+
+Nested macro definitions, macro invocations inside another macro body, and special macro-argument operators are not supported. Macro names and arguments use the assembler's simple identifier syntax only.
+
 ### MODEL
 The **MODEL** directive lets you specify a language for the procedures in your program. Here's the syntax for the **MODEL** directive:
 
