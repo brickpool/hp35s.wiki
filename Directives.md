@@ -1,85 +1,423 @@
 ## Directives
-In programming, a directive is a language construct that specifies how the Assembler should process its input. Directives are not part of the grammar of a programming language.
 
-The Assembler directives, also referred to as pseudo-operations, generally specify such information as the target plattform, mark separations between code sections, invoke macros, define reserved memory areas, and so on. Assemblers use a specific syntax to differentiate pseudo-operations from instructions, such as the pseudo-operations **END**, which might direct the assembler to stop assembling code.
+A directive is a language construct that controls how the assembler processes
+its input. Directives are interpreted during assembly and are not emitted as
+calculator instructions.
 
-### DISPLAY
-The Assembler provides the **DISPLAY** directives that let you display a string on the console during assembly. You can use these directive to report on the progress of an assembly, either to let you know how far the assembly has progressed, or to let you know that a certain part of the code has been reached. The syntax for **DISPLAY** is
+The assembler uses a syntax inspired by Borland TASM IDEAL mode where this maps
+naturally to the HP calculator programming model. A source file selects the
+syntax mode, target language, and memory model before declaring its stack,
+data, and code sections:
 
-    DISPLAY "text"
+    IDEAL
+    P35S
+    MODEL TINY
 
-where _text_ is a quoted string, that display a message on screen.
+    STACK
+        ; SET assignments
 
-### END
-Use the **END** directive to mark the end of your source file. The syntax looks like this:
+    DATASEG
+        ; EQU definitions
 
-    END [ startaddress ]
+    CODESEG
+        ; calculator instructions
 
-_startaddress_ is an optional symbol or expression that specifies the address in your program where you want execution to begin. _startaddress_ can be an address within the current program; it can also be an external symbol defined in another program. The Assembler ignores any text after the **END** directive in the source file.
+    END
+
+`STACK`, `DATASEG`, and `CODESEG` are section selectors. A new section
+directive implicitly ends the preceding section. The sections organize source
+constructs but do not represent separate HP-35s address spaces.
+
+`SET` assignments are accepted only in `STACK`, `EQU` definitions only in
+`DATASEG`, and executable calculator statements only in `CODESEG`.
+
+Explicit `SEGMENT ... ENDS` syntax is not supported.
+
+
+### %TITLE
+
+The **%TITLE** directive sets the title in the listing file. The syntax is:
+
+    %TITLE "text"
+
+The title text appears at the top of each listing page after the source file
+name.
+
+**%TITLE** is optional and, when present, must appear before **IDEAL**. It may
+be used only once per source file.
 
 Example:
 
-    MODEL P35S
-    SEGMENT CODE
+    %TITLE "Connect Four for the HP-35s"
+    IDEAL
+    P35S
+    MODEL TINY
+
+    CODESEG
     start:
-    ; Body of program goes here
-    ENDS
-    END start   ; program entry point is 'start'
-    this line is ignored
+        RTN
 
-### ENDS
-You use the **ENDS** directive to close a segment. You must use the **ENDS** directive to close any segments opened with the **SEGMENT** directive. Here's the syntax of the ENDS directive:
+    END start
 
-    ENDS [name]
 
-_name_ specifies the name of the segment to be closed. The Assembler will report an error message if name doesn't agree with the segment currently open. If the segment has no names, it is an unnamed segment. In this case, the Assembler assumes the currently open segment.
+### IDEAL
+
+The **IDEAL** directive selects the assembler syntax mode.
+
+    IDEAL
+
+Only IDEAL mode is supported. **IDEAL** is required and must be the first
+assembler configuration directive, apart from an optional preceding
+**%TITLE** directive.
+
+The target language directive must follow **IDEAL**.
+
+Example:
+
+    IDEAL
+    P35S
+    MODEL TINY
+
+
+### language directives
+
+Language directives select the calculator instruction set accepted by the
+assembler.
+
+The assembler currently supports:
+
+Directive | Meaning
+--------- | -------
+P35S | Selects the HP 35s calculator instruction set.
+
+The language directive is required after **IDEAL** and before **MODEL**.
+
+Example:
+
+    IDEAL
+    P35S
+    MODEL TINY
+
+The language directive selects the target calculator language. It is separate
+from the memory model selected by **MODEL**.
+
+
+### MODEL
+
+The **MODEL** directive selects the memory model used by the assembler.
+
+The syntax is:
+
+    MODEL TINY
+
+Only the **TINY** model is supported.
+
+The directive is required and must follow the language directive:
+
+    IDEAL
+    P35S
+    MODEL TINY
+
+For the HP-35s target, **MODEL TINY** represents the common target memory
+model. The **STACK**, **DATASEG**, and **CODESEG** directives organize the
+source into parsing contexts; they do not introduce independent target address
+spaces.
+
+The former syntax
+
+    MODEL P35S
+
+is not supported. **P35S** selects the target language, while **MODEL TINY**
+selects the memory model.
+
+
+### STACK
+
+The **STACK** directive selects the section containing register **SET**
+assignments.
+
+The syntax is:
+
+    STACK
+
+Unlike the TASM `STACK size` form, **STACK** takes no size argument in this
+assembler. Stack storage is described by the **SET** assignments in the
+section.
+
+Example:
+
+    STACK
+        REGX SET 4
+        REGY SET 10
+
+The section continues until another **STACK**, **DATASEG**, or **CODESEG**
+directive, or **END**, is encountered.
+
+**SET** assignments are accepted only while **STACK** is active.
+
+Repeated **STACK** sections are permitted. Assignments to the same register
+are combined, with a later assignment replacing the earlier value.
+
+
+### DATASEG
+
+The **DATASEG** directive selects the data section.
+
+The syntax is:
+
+    DATASEG
+
+The section contains **EQU** definitions used by the target program.
+
+Example:
+
+    DATASEG
+        FORMULA EQU 'A+B'
+        MAXCOL  EQU 7
+
+The section continues until another **STACK**, **DATASEG**, or **CODESEG**
+directive, or **END**, is encountered.
+
+**EQU** definitions are accepted only while **DATASEG** is active.
+
+Repeated **DATASEG** sections are permitted and their definitions are combined
+in source order.
+
+
+### CODESEG
+
+The **CODESEG** directive selects the executable code section.
+
+The syntax is:
+
+    CODESEG
+
+Labels, calculator instructions, and calculator literals are accepted in this
+section.
+
+Example:
+
+    CODESEG
+
+    start:
+        LBL A
+        RPN
+        RTN
+
+    END start
+
+The section continues until another **STACK**, **DATASEG**, or **CODESEG**
+directive, or **END**, is encountered.
+
+**EQU** definitions and **SET** assignments are not accepted in **CODESEG**.
+They belong to **DATASEG** and **STACK**, respectively.
+
+Repeated **CODESEG** sections are permitted and their statements are combined
+in source order.
+
+
+### DISPLAY
+
+The **DISPLAY** directive writes a quoted message to standard error (STDERR)
+during assembly. It can be used to report assembly progress without adding
+text to the generated listing on standard output (STDOUT).
+
+The syntax is:
+
+    DISPLAY "text"
+
+_text_ may use single or double quotes. Each message is followed by a newline,
+and messages are written in source order.
+
+**DISPLAY** may appear after **MODEL**, between sections, or inside a
+**CODESEG** section. It does not emit a calculator instruction or change label
+addresses.
+
+The unquoted **%OUT** directive is not supported.
+
+
+### END
+
+The **END** directive marks the end of the source file.
+
+The syntax is:
+
+    END [startaddress]
+
+_startaddress_ is optional. When present, it must identify a previously
+defined code label and specifies the program entry point.
+
+Example:
+
+    IDEAL
+    P35S
+    MODEL TINY
+
+    CODESEG
+
+    start:
+        LBL A
+        RPN
+        RTN
+
+    END start
+
+Input following **END** is ignored.
+
+**END** also implicitly terminates the currently active section. No **ENDS**
+directive is required or supported.
+
 
 ### EQU
-The **EQU** directive defines a string, or number. To use it, specify the following syntax,
+
+The **EQU** directive defines a numeric value or quoted string.
+
+The syntax is:
 
     name EQU expression
 
-where name is assigned the  _expression_. _name_ must be a new symbol name that you haven't previously defined in a different manner.
+_name_ must be a new symbol name.
 
-### language directives
-The Assembler provides directives and predefined symbols that let you use the instructions included for particular calculator language. The HP calculator family provides a variety of programming language for you to use. The assembler supports the following directives:
+Examples:
 
-Directives | Meaning
----------- | ----------------------------------------------------------------------------------------------
-P35S       | Enables assembly of the polish instructions available only on the HP 35s calculator (RPN mode)
->Table language directives
+    DATASEG
+
+        MAXCOL  EQU 7
+        FORMULA EQU 'A+B'
+
+**EQU** definitions are accepted only in **DATASEG**. They represent data used
+by the target program rather than assembler-only constants detached from the
+target memory model.
+
+A numeric _expression_ is interpreted using the currently selected
+**RADIX**, unless the literal has an explicit radix suffix.
+
 
 ### LOCALS
-The Assembler use a two-character code prep ended to symbols, which determines whether a symbol in a procedure has block scope. This local-symbol prefix is denoted with "@@". You can use the **LOCALS** directive to enable block-scoped symbols, and to set the local symbol prefix.
+
+Local code labels normally begin with the fixed prefix `@@` and are enabled
+automatically.
+
+The **LOCALS** directive explicitly enables local-label handling, for example
+after **NOLOCALS**. It takes no parameters.
+
+    LOCALS
+
+Each nonlocal code label starts a local scope. A local label may be reused in
+another scope, but not defined twice in the same scope. Definitions and
+references are case-insensitive and belong to the current scope. A reference
+does not search earlier scopes.
+
+Labels before the first nonlocal label belong to an initial scope.
+
+Example:
+
+    IDEAL
+    P35S
+    MODEL TINY
+
+    CODESEG
+
+    start:
+        LBL A
+        GTO @@loop
+
+    @@loop:
+        RPN
+        GTO @@loop
+
+    next:
+        GTO @@loop
+
+    @@loop:
+        RTN
+
+    END start
+
+The two `@@loop` labels above are distinct.
+
+Section boundaries do not start or end a local scope.
+
+**LOCALS** and **NOLOCALS** may appear after **MODEL**, between sections, or
+inside **STACK**, **DATASEG**, or **CODESEG**. Neither directive emits
+instructions or changes label addresses.
+
+Their setting and the current scope persist on the same parser instance.
+Switching local-label handling does not itself create a scope.
+
+**PROC** and **ENDP** are not supported, so there are no procedure scopes.
+
+
+### NOLOCALS
+
+The **NOLOCALS** directive disables special handling of `@@` names.
+
+It takes no parameters:
+
+    NOLOCALS
+
+Local handling is enabled by default for a new parser instance.
+
+While local handling is disabled, `@@` labels and references are ordinary
+global names. A new nonlocal label therefore does not allow the same `@@` name
+to be redefined.
+
+Existing scoped labels remain distinct from these global names.
+
+Use **LOCALS** to enable local-label handling again.
+
 
 ### MACRO and ENDM
-Use **MACRO** and **ENDM** to define and end an multiline macro. The syntax is:
 
-    MACRO name [arg1 [, arg2, ...]]
-        macro body
+Use **MACRO** and **ENDM** to define a multiline macro.
+
+The syntax is:
+
+    MACRO name [parameter [, parameter]...]
+        ; macro body
     ENDM
 
-Where _name_ is the macro identifier. It must not conflict with a reserved vocabulary name, such as an instruction or directive. Each optional argument is a simple identifier; arguments are substituted as plain text in the body.
+_name_ is the macro identifier. It must not conflict with a reserved vocabulary
+name, such as an instruction or directive.
 
-Invoke a macro by placing its name, followed by any arguments, on its own line. The assembler inserts the expanded body at that point:
+Each optional argument is a simple identifier. Parameters are substituted as
+plain text in the macro body.
+
+Invoke a macro by placing its name followed by any arguments on its own line.
+The assembler inserts the expanded body at that point.
+
+Example:
 
     MACRO CALL target
         XEQ target
     ENDM
 
-    MODEL P35S
-    SEGMENT CODE
+    IDEAL
+    P35S
+    MODEL TINY
+
+    CODESEG
+
     start:
         RTN
+
     CALL start
-    ENDS
+
     END start
 
-A macro may be redefined. Invocations before the redefinition retain their earlier expansion; later invocations use the replacement definition.
+A macro may be redefined. Invocations before the redefinition retain their
+earlier expansion; later invocations use the replacement definition.
+
 
 ### LOCAL
 
-Use **LOCAL** in a macro body to declare one or more internal labels. These declarations should be inserted at the beginning of the macro body, although later declarations are also possible. The parser accepts them elsewhere in the body and applies the declared names to the entire body:
+Use **LOCAL** in a macro body to declare one or more internal labels.
+
+These declarations should normally appear near the beginning of the macro
+body, although later declarations are also accepted. Declared names apply to
+the entire macro body.
+
+Example:
 
     MACRO TEST target
         LOCAL again, done
@@ -90,52 +428,185 @@ Use **LOCAL** in a macro body to declare one or more internal labels. These decl
         GTO again
     ENDM
 
-Each declared name is replaced by a different internal `??xxxx` symbol for every expansion. This is separate from **LOCALS**, which enables source-level `@@name` labels. A macro may also reference ordinary external labels, as `target` does above.
+Each declared name is replaced by a different internal `??xxxx` symbol for
+every macro expansion.
 
-Nested macro definitions, macro invocations inside another macro body, and special macro-argument operators are not supported. Macro names and arguments use the assembler's simple identifier syntax only.
+This mechanism is separate from **LOCALS**, which controls source-level
+`@@name` labels. A macro may also reference ordinary external labels, as
+`target` does above.
 
-### MODEL
-The **MODEL** directive lets you specify a language for the procedures in your program. Here's the syntax for the **MODEL** directive:
+Nested macro definitions, macro invocations inside another macro body, and
+special macro-argument operators are not supported. Macro names and arguments
+use the assembler's simple identifier syntax only.
 
-    MODEL language
-
-_language_ specify the default procedure calling conventions/and the default syntax of your program code. You must specify the language otherwise the Assembler generate an error. You can additionally override the default language by using the language directive.
 
 ### RADIX
-You can use the **RADIX** directives to change the current default radix and the decimal seperator. Use the following syntax:
 
-    RADIX expression
+The **RADIX** directive selects the default base for subsequent integer
+literals without a suffix. It does not change the calculator's decimal
+separator.
 
-expression must have a value of either `2` (binary), `8` (octal), `10` (decimal), `16` (hexadecimal). The Assembler assumes that the current default radix is decimal.
+Use the TASM IDEAL-mode spelling **RADIX**, not **.RADIX**.
 
-### SEGMENT
-The **SEGMENT** directive opens a segment. All code or data following it will be included in the segment, until a corresponding **ENDS** directive closes the segment. The syntax for the **SEGMENT** directive is:
+The syntax is:
 
-    SEGMENT [name] type
+    RADIX base
 
-_name_ is the name of the segment. You should name segments according to their usages. The segment name is a string that helps you to identify your segments. 
+_base_ must be the decimal integer `2`, `8`, `10`, or `16`:
 
-_type_ tells the Assembler how to handle the segment. A program needs at least a code segment (type `CODE`). Data and stack are using an extra segment with is own type attribute. The following table lists the legal values of the segment type. The type attribute for the segment directive is mandatory. If you don't specify the type, the Assembler generate an error.
+Value | Meaning
+----- | -------
+2 | binary
+8 | octal
+10 | decimal
+16 | hexadecimal
 
-Type value | Meaning
----------- | ------------------------------------------------------------------
-CODE       | Begins or continues the module's code segment. 
-DATA       | Begins or continues the module's default initialized data segment.
-STACK      | Begins or continues a module's stack segment.
-> Table segment types
+The operand of **RADIX** itself is always interpreted as decimal, regardless of
+the currently selected base.
 
-Note that you can generate more than one segment per module in this way.
+Each new parser instance starts with radix 10.
+
+**RADIX** may appear after **MODEL**, between sections, or inside **STACK**,
+**DATASEG**, or **CODESEG**. Its setting is assembler-wide and persists across
+section boundaries until another **RADIX** directive changes it.
+
+The directive does not emit a calculator instruction or change label
+addresses.
+
+Do not confuse **RADIX** with the calculator instructions **RADIX.** and
+**RADIX,**. Those instructions select the calculator's decimal-point or
+decimal-comma display mode and emit code statements. They do not change the
+assembler's numeric base.
+
+Explicit suffixes override the current default radix:
+
+Suffix | Meaning
+------ | -------
+`b` | binary
+`o` | octal
+`d` | decimal
+`h` | hexadecimal
+
+Suffixes and hexadecimal digits are case-insensitive.
+
+For example, under **RADIX 16**:
+
+    100      ; hexadecimal 100h, decimal 256
+    129D     ; decimal 129
+    101B     ; binary 101, decimal 5
+
+Use:
+
+    129Dh
+    101Bh
+
+when the final `D` or `B` is intended as a hexadecimal digit.
+
+Unsuffixed integers must start with a digit. Hexadecimal values starting with
+a letter require an `h` suffix.
+
+Example:
+
+    IDEAL
+    P35S
+    MODEL TINY
+
+    CODESEG
+
+        RADIX 16
+        100         ; hexadecimal 100h, decimal 256
+
+        RADIX 10
+        100         ; decimal 100
+
+        RADIX 2
+        100         ; binary 100b, decimal 4
+
+    END
+
+The selected base applies to code literals, numeric instruction operands,
+numeric **EQU** definitions, and **SET** assignments.
+
+Unsuffixed non-decimal code literals retain their effective base so the
+frontend can generate the corresponding calculator keystrokes. Numeric
+instruction operands, **EQU** definitions, and **SET** assignments are
+converted to numeric values; instruction operand ranges still apply after
+conversion.
+
+Numbers containing a decimal point or a negative exponent remain decimal, as
+do vector and complex components.
+
+Under **RADIX 16**, `1E7` is hexadecimal `1E7h`. Use an explicitly decimal
+form when decimal interpretation is required.
+
 
 ### SET
-The Assembler provides the **SET** directives that let you assign a values to a registers. The **SET** directive defines only a numeric equate. To use it, specify
 
-    name SET expression
+The **SET** directive assigns a numeric value to a stack register.
 
-Where _name_ is assigned the result of evaluating expression, which must evaluate a register within a stack segment. _name_ can either be a new symbol name, or a symbol that you previously defined with **SET**. 
+The syntax is:
 
-### %TITLE
-The **%TITLE** directive sets the title in the listing file. **%TITLE** has the following syntax:
+    register SET expression
 
-    %TITLE "text"
+**SET** assignments are accepted only while **STACK** is active.
 
-The title text appears at the top of each page, after the name of the source file. You can use **%TITLE** as many times as you want. 
+Example:
+
+    STACK
+
+        REGX SET 4
+        REGY SET 10
+
+_expression_ is interpreted using the active **RADIX**.
+
+The register must be one of the registers accepted by the target language. The
+same register may be assigned more than once. A later assignment replaces the
+earlier value.
+
+**SET** describes stack-register state and does not define **DATASEG** data.
+
+
+### Section summary
+
+The three simplified section directives have distinct purposes:
+
+Directive | Accepted source constructs
+--------- | --------------------------
+`STACK` | register `SET` assignments
+`DATASEG` | `EQU` definitions
+`CODESEG` | labels, calculator instructions, and literals
+
+A section ends implicitly when another section directive or **END** is
+encountered.
+
+The assembler does not support explicit:
+
+    SEGMENT ...
+    ENDS
+
+syntax.
+
+
+### Complete example
+
+    %TITLE "Example"
+    IDEAL
+    P35S
+    MODEL TINY
+
+    STACK
+        REGX SET 4
+
+    DATASEG
+        FORMULA EQU 'A+B'
+
+    CODESEG
+
+    start:
+        LBL A
+        0
+        EQN FORMULA
+        GTO start
+        RTN
+
+    END start
