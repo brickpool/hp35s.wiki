@@ -4,16 +4,16 @@ Flags
 
 - [6 Flags](#6)
   - [6-1 Flagschaltungen "FT"](#6-1)
-  - [6-2 Flag setzen oder löschen in Abhängigkeit vom Wert in X](#6-2)
-  - [6-3 Massenlöschung von Flags ("CFX" & "CFA")](#6-3)
+  - [6-2 Flag setzen oder lÃ¶schen in AbhÃ¤ngigkeit vom Wert in X](#6-2)
+  - [6-3 MassenlÃ¶schung von Flags ("CFX" & "CFA")](#6-3)
   - [6-5 Blick auf die Flags ("VF")](#6-5)
-  - [6-7 Rücksetzen der Flags ("RF")](#6-7)
+  - [6-7 RÃ¼cksetzen der Flags ("RF")](#6-7)
   - [6-8 Massensteuerung von Flags](#6-8)
-  - [6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen](#6-17)
-  - [6-18 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen](#6-18)
+  - [6-17 'Logisches Und' und 'logisches Oder' fÃ¼r bedingte Verzweigungen](#6-17)
+  - [6-18 Flag-Abfragen, welche als HP-35s Befehl nicht zur VerfÃ¼gung stehen](#6-18)
 
 
->Quelle: Tricks, Tips und Routinen für Taschenrechenr der Serie HP-41,
+>Quelle: Tricks, Tips und Routinen fÃ¼r Taschenrechenr der Serie HP-41,
 Heldermann Verlag Berlin, ISBN 3-88538-801-4
 
 ---
@@ -23,13 +23,13 @@ Heldermann Verlag Berlin, ISBN 3-88538-801-4
 6-1 Flagschaltungen "FT"
 ------------------------
 
-Die Befehlsfolge `FC?C <nm>, SF <nm>` setzt ein Flag, wenn es gelöscht war und
-löscht es, wenn es gesetzt war. Sie kann auf einem HP-35s nicht gewinnbringend
+Die Befehlsfolge `FC?C <nm>, SF <nm>` setzt ein Flag, wenn es gelÃ¶scht war und
+lÃ¶scht es, wenn es gesetzt war. Sie kann auf einem HP-35s nicht gewinnbringend
 eingesetzt werden.
 
 Die Umsetzung erfolgt mit `GTO` (Methode 4) in Zusammenhang mit den
 Flag-Befehlen `FS?`, `SF`, `CF`, bewahrt andere Flags, Stapel und Register,
-benötigt 5 Schritte auf dem HP-35s.
+benÃ¶tigt 5 Schritte auf dem HP-35s.
 
 ```assembly
 @IF:
@@ -46,8 +46,8 @@ benötigt 5 Schritte auf dem HP-35s.
 "FT" (Aufruf `XEQ T`) schaltet das Flag, dessen Nummer (0-4) in X Register
 liegt, um: `LBL "FT", FC?C IND X, SF IND X, RTN`.
 
-Eine _direkte_ Übersetzung ist nicht möglich, da die Flag-Befehle vom HP-35s
-keine indirekte Adressierung unterstützen. Die "FT" Umsetzung nutzt den Stapel
+Eine _direkte_ Ãœbersetzung ist nicht mÃ¶glich, da die Flag-Befehle vom HP-35s
+keine indirekte Adressierung unterstÃ¼tzen. Die "FT" Umsetzung nutzt den Stapel
 (Methode 2), die Statistikregister (Kontrollzahl `n`), und die Variable `T` zur
 Sicherung von Register T.
 
@@ -116,7 +116,7 @@ RTN
 
 
 <a name="6-2"></a>
-6-2 Flag setzen oder löschen in Abhängigkeit vom Wert in X
+6-2 Flag setzen oder lÃ¶schen in AbhÃ¤ngigkeit vom Wert in X
 ----------------------------------------------------------
 
 ```assembly
@@ -129,18 +129,18 @@ CF 1
 
 
 <a name="6-3"></a>
-6-3 Massenlöschung von Flags ("CFX" & "CFA")
+6-3 MassenlÃ¶schung von Flags ("CFX" & "CFA")
 --------------------------------------------
 
-"CFX" löscht den durch die im X Regsiter liegende Kontrollzahl 'abc.lmn'
+"CFX" lÃ¶scht den durch die im X Regsiter liegende Kontrollzahl 'abc.lmn'
 bestimmten 'Block' von Flags, z.B. die Flags 1-3 durch `1.003`, `XEQ X`.  
-"CFA" (Aufruf mit `XEQ A`) stellt 0.011 voran, um die Flags 0-11 zu löschen. Der
+"CFA" (Aufruf mit `XEQ A`) stellt 0.011 voran, um die Flags 0-11 zu lÃ¶schen. Der
 Inhalt von Variable `X` und Register T (sowie das Z Regsiter bei "CFA") gehen
 verloren.
 
-Eine einfache Übersetzung der HP-41 Befehlsfolge
-`LBL "CFA", .025, LBL "CFX", CF IND X, ISG X, GTO "CFX", RDN, RTN` ist für den
-HP-35s nicht möglich, der direkte Einsatz von `CF` ist oft effizienter (Vgl.
+Eine einfache Ãœbersetzung der HP-41 Befehlsfolge
+`LBL "CFA", .025, LBL "CFX", CF IND X, ISG X, GTO "CFX", RDN, RTN` ist fÃ¼r den
+HP-35s nicht mÃ¶glich, der direkte Einsatz von `CF` ist oft effizienter (Vgl.
 auch [6-7](6-7)).
 
 ```assembly
@@ -291,12 +291,12 @@ RTN
 
 
 <a name="6-7"></a>
-6-7 Rücksetzen der Flags ("RF")
+6-7 RÃ¼cksetzen der Flags ("RF")
 -------------------------------
 
-Diese Routine versetzt die Flags in den Zustand, den sie nach einer Löschung
-(`MEMORY CLEAR`) hätten. Der Standardstatus aller 12 Flags ist beim HP-35s
-gelöscht.
+Diese Routine versetzt die Flags in den Zustand, den sie nach einer LÃ¶schung
+(`MEMORY CLEAR`) hÃ¤tten. Der Standardstatus aller 12 Flags ist beim HP-35s
+gelÃ¶scht.
  
 ```assembly
 RF:
@@ -323,26 +323,26 @@ CF 11
 -----------------------------
 
 Eine wichtige Anwendung ist die Massensteuerung von Flags, so dass alle 12 Flags
-auf einen Schlag in den gewünschten Zustand versetzt werden können. Die
+auf einen Schlag in den gewÃ¼nschten Zustand versetzt werden kÃ¶nnen. Die
 zugrundeliegende Befehlsfolge lautet _"XXXXXXX"_, `XEQ E003`, worin _"XXXXXXX"_
-die binäre Zeile zur Herstellung der Flags bedeuten soll. Diese Befehlsfolge
-benutzt im Hauptprogramm 40 Bytes, also ebensoviele! wie für 1 Zahl und 1 Befehl
-nötig sind; mithin werden Bytes eingespart, sobald die binäre Zahl _"XXXXXXX"_
+die binÃ¤re Zeile zur Herstellung der Flags bedeuten soll. Diese Befehlsfolge
+benutzt im Hauptprogramm 40 Bytes, also ebensoviele! wie fÃ¼r 1 Zahl und 1 Befehl
+nÃ¶tig sind; mithin werden Bytes eingespart, sobald die binÃ¤re Zahl _"XXXXXXX"_
 im X-Register (3 Bytes) oder in einer Variablen (6 Bytes) vorliegt.
 
-Um die den gewünschten Flagzustand herstellende binäre Zahl festzulegen,
-schreibt man die Standorte aller 12 Flags als binäre 12-Bit-Zahl auf, mit Einsen
-für gesetzte und Nullen für gelöschte Flags, und gruppiert dann die Bits in
+Um die den gewÃ¼nschten Flagzustand herstellende binÃ¤re Zahl festzulegen,
+schreibt man die Standorte aller 12 Flags als binÃ¤re 12-Bit-Zahl auf, mit Einsen
+fÃ¼r gesetzte und Nullen fÃ¼r gelÃ¶schte Flags, und gruppiert dann die Bits in
 Bytes zu je 8 Bits. Das folgende Beispiel setzt die Flags `1`, `2`, `3`, `10`
-(Textzeile); alle anderen Flags werden gelöscht. Flag 12 ist das äusserste
-linke, Flag `0` das äußerste rechte Bit.
+(Textzeile); alle anderen Flags werden gelÃ¶scht. Flag 12 ist das Ã¤usserste
+linke, Flag `0` das Ã¤uÃŸerste rechte Bit.
 
 ```
 0000 0100 | 0000 1110
   0    4  |   0    E
 ```
 
-Die benötigte Zahl lautet also **040Eh**, das ist dezimal 1038.
+Die benÃ¶tigte Zahl lautet also **040Eh**, das ist dezimal 1038.
 
 ### Hauptprogramm
 
@@ -359,11 +359,11 @@ XEQ STOFLAGS  ; XEQ E061
 ### Unterprogramme "RCLFLAG" und "STOFLAG"
 
 Man ruft einfach `XEQ RCLFLAG` auf, um den Zustand der Flags in Form einer
-binären Zahl geliefert zu bekommen. Die Variable `M` wird für das Auslesen der
+binÃ¤ren Zahl geliefert zu bekommen. Die Variable `M` wird fÃ¼r das Auslesen der
 Flags und `Z` zur Sicherung von Register Z genutzt.
 
-Mit `XEQ STOFLAG` können Sie den Zustand der Flags wiederherstellen. Die
-Variable `M` wird für das Setzen der Flags und `Y`, `Z` und `T` zur Sicherung
+Mit `XEQ STOFLAG` kÃ¶nnen Sie den Zustand der Flags wiederherstellen. Die
+Variable `M` wird fÃ¼r das Setzen der Flags und `Y`, `Z` und `T` zur Sicherung
 der Register Y, Z und T genutzt.
 
 ```assembly
@@ -572,18 +572,18 @@ RTN
 
 
 <a name="6-17"></a>
-6-17 'Logisches Und' und 'logisches Oder' für bedingte Verzweigungen
+6-17 'Logisches Und' und 'logisches Oder' fÃ¼r bedingte Verzweigungen
 --------------------------------------------------------------------
 
 1. Sollen zwei Bedingungen, die durch logisches Und verbunden sind, abgefragt
 werden, muss die zweite Abfrage invertiert werden. Beispiel: Soll "SUB" genau
-dann ausgeführt werden, wenn `x=0?` gilt und _gleichzeitig_ Flag 0 gesetzt ist,
+dann ausgefÃ¼hrt werden, wenn `x=0?` gilt und _gleichzeitig_ Flag 0 gesetzt ist,
 kann dies mit der Befehlsfolge
 
 ```assembly
 ;...
 ; x=0?
-;   FC? 0       ; nicht unterstützt vom HP-35s
+;   FC? 0       ; nicht unterstÃ¼tzt vom HP-35s
 ;     GTO @50
 ; XEQ SUB
 ; @50:
@@ -615,8 +615,8 @@ erreicht werden.
 _nichtausschliessendes Oder_, nicht zu verwechseln mit dem umgangssprachlichen
 _entweder-oder_, bei dem eine Bedingung die andere ausschliesst) verbunden sind,
 abgefragt werden, muss die erste Abfrage invertiert werden. Beispiel: Soll "SUB"
-genau dann ausgeführt werden, wenn _mindestens eine_ der beiden Bedingungen
-`x=0?` oder _Flag 0 gesetzt_ ist erfüllt ist (logisches Oder), kann dies mit der
+genau dann ausgefÃ¼hrt werden, wenn _mindestens eine_ der beiden Bedingungen
+`x=0?` oder _Flag 0 gesetzt_ ist erfÃ¼llt ist (logisches Oder), kann dies mit der
 Befehlsfolge
 
 ```assembly
@@ -631,7 +631,7 @@ oder mit der logisch gleichwertigen Befehlsfolge (Vgl. auch 2-8)
 
 ```assembly
 ;...
-; FC? 0         ; nicht unterstützt vom HP-35s
+; FC? 0         ; nicht unterstÃ¼tzt vom HP-35s
 ;   x=0?
 ;     XEQ SUB
   FS? 0
@@ -647,24 +647,24 @@ erreicht werden.
 
 
 <a name="6-18"></a>
-6-18 Flag-Abfragen, welche als HP-35s Befehl nicht zur Verfügung stehen
+6-18 Flag-Abfragen, welche als HP-35s Befehl nicht zur VerfÃ¼gung stehen
 -----------------------------------------------------------------------
 
-Die drei folgenden Flag-Funktion sind auf dem HP-35s nicht verfügbar, können
+Die drei folgenden Flag-Funktion sind auf dem HP-35s nicht verfÃ¼gbar, kÃ¶nnen
 aber mit weiteren Befehlen nachgebildet werden. Diese Flag-Funktionen sind:
 
-- `FC?` Flag prüfen, ob es gelöscht ist
-- `FS?C` Flag prüfen, ob es gesetzt ist, und anschließend löschen.
-- `FC?C` Flag prüfen, ob es gelöscht ist, und anschließend löschen.
+- `FC?` Flag prÃ¼fen, ob es gelÃ¶scht ist
+- `FS?C` Flag prÃ¼fen, ob es gesetzt ist, und anschlieÃŸend lÃ¶schen.
+- `FC?C` Flag prÃ¼fen, ob es gelÃ¶scht ist, und anschlieÃŸend lÃ¶schen.
 
-Die beiden letzten Befehle `FS?C` und `FC?C` enthalten neben der Prüffunktion
-noch eine zusätzliche Funktion. Diese löscht das bezeichnete Flag im Anschluss
-an die Prüfung.
+Die beiden letzten Befehle `FS?C` und `FC?C` enthalten neben der PrÃ¼ffunktion
+noch eine zusÃ¤tzliche Funktion. Diese lÃ¶scht das bezeichnete Flag im Anschluss
+an die PrÃ¼fung.
 
 Beispiele:
 
 ```assembly
-; FC? 1         ; nicht unterstützt vom HP-35s
+; FC? 1         ; nicht unterstÃ¼tzt vom HP-35s
 ;   WAHR
 ; FALSCH
 
@@ -676,7 +676,7 @@ FS? 1
 ```
 
 ```assembly
-; FS?C 2        ; nicht unterstützt vom HP-35s
+; FS?C 2        ; nicht unterstÃ¼tzt vom HP-35s
 ;   WAHR
 ; FALSCH
 
@@ -691,7 +691,7 @@ FS? 2
 ```
 
 ```assembly
-; FC?C 3        ; nicht unterstützt vom HP-35s
+; FC?C 3        ; nicht unterstÃ¼tzt vom HP-35s
 ;   WAHR
 ; FALSCH
 
