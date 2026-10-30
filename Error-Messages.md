@@ -44,16 +44,6 @@ Each dummy parameter in a macro definition must have a different name.
 
 The parser expected one of the supported section directives **STACK**, **DATASEG**, or **CODESEG**. The error text retains the TASM-style term SEGMENT even though explicit **SEGMENT ... ENDS** syntax is not supported.
 
-## Expecting segment or group quantity
-
-A statement inside a section does not use the declaration form required for that section. For example:
-
-  DATASEG
-    AA EQU 0
-    BB FOO 1      ; error, FOO is not EQU
-
-For stack assignments, **SET** is required in a **STACK** section.
-
 ## Extra characters on line
 
 A valid expression was encountered, but there are still characters left on the line. For example,
@@ -61,65 +51,6 @@ A valid expression was encountered, but there are still characters left on the l
   MACRO a b       ; missing ',' between a and b
 
 This error often happens in conjunction with another error that caused the expression parser to lose track of what you intended to do.
-
-## Labels can't start with numeric characters
-
-You have entered a symbol that is neither a valid number nor a valid symbol name, such as _123XYZ_.
-
-## Missing end quote
-
-A string or character constant did not end with a quote character. For example,
-
-  %TITLE 'X       ; missing ' after X
-  DISPLAY "abc    ; missing " at end of ABC
-
-You should always end a character or string constant with a quote character matching the one that started it.
-
-## Missing macro ID
-
-A macro defined with the **MACRO** directive has not been given a name. For example,
-
-  MACRO           ; error, no name
-    RTN
-  ENDM
-
-Macros must always be given a name when they are defined.
-
-## Missing or illegal language ID
-
-You have entered something other than one of the allowed language identifiers after the required **IDEAL** directive. The supported header uses the following order:
-
-  IDEAL
-  P35S
-  MODEL TINY
-
-## Model must be specified first
-
-You used one of the simplified section directives without first specifying a memory model. For example:
-
-  IDEAL
-  P35S
-  CODESEG         ; error, no MODEL first
-
-You must specify the memory model using **MODEL TINY** before using **STACK**, **DATASEG**, or **CODESEG**.
-
-## Need expression
-
-An expression has an operator that is missing an operand. For example,
-
-  STACK
-    REGT SET      ; missing expression
-
-or:
-
-  DATASEG
-    BB EQU        ; missing expression
-
-## Need quoted string
-
-You have entered something other than a string of characters between quotes where it is required. Several directives require their argument to be a quoted string. For example,
-
-  DISPLAY "ALL DONE"
 
 ## Illegal instruction
 
@@ -176,17 +107,75 @@ This error appears if an label specified as a constant segment address; for exam
   A001:           ; error, label looks like an address
     LBL A
 
+## Invalid model type 
+
+The model directive has an invalid memory model keyword. For example, 
+
+  MODEL GIGANTIC 
+
+Valid memory models are tiny, small, compact, medium, large, and huge. 
+
 ## Labels can't start with numeric characters
 
-You have entered a symbol that is neither a valid number nor a valid symbol name, such as **123ABC**.
+You have entered a symbol that is neither a valid number nor a valid symbol name, such as _123XYZ_.
+
+## Missing end quote
+
+A string or character constant did not end with a quote character. For example,
+
+  %TITLE 'X       ; missing ' after X
+  DISPLAY "abc    ; missing " at end of ABC
+
+You should always end a character or string constant with a quote character matching the one that started it.
+
+## Missing macro ID
+
+A macro defined with the **MACRO** directive has not been given a name. For example,
+
+  MACRO           ; error, no name
+    RTN
+  ENDM
+
+Macros must always be given a name when they are defined.
+
+## Missing or illegal language ID
+
+You have entered something other than one of the allowed language identifiers after the required **IDEAL** directive. The supported header uses the following order:
+
+  IDEAL
+  P35S
+  MODEL TINY
+
+## Model must be specified first
+
+You used one of the simplified section directives without first specifying a memory model. For example:
+
+  IDEAL
+  P35S
+  CODESEG         ; error, no MODEL first
+
+You must specify the memory model using **MODEL TINY** before using **STACK**, **DATASEG**, or **CODESEG**.
 
 ## Need expression
+
+An expression has an operator that is missing an operand. For example,
+
+  STACK
+    REGT SET      ; missing expression
+
+or:
 
 An statement is missing the expression after the type specifier. For example:
 
   DATASEG
     AA EQU 'a'
     BB EQU        ; error, BB has no expression after EQU
+
+## Need quoted string
+
+You have entered something other than a string of characters between quotes where it is required. Several directives require their argument to be a quoted string. For example,
+
+  DISPLAY "ALL DONE"
 
 ## Open segment
 
