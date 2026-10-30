@@ -66,9 +66,14 @@ The **IDEAL** directive selects the assembler syntax mode.
 
     IDEAL
 
-Only IDEAL mode is supported. **IDEAL** is required and must be the first
-assembler configuration directive, apart from an optional preceding
-**%TITLE** directive.
+Only IDEAL mode is supported. IDEAL mode is enabled by default for a new
+parser instance, so an explicit **IDEAL** directive is optional.
+
+When present, **IDEAL** selects the same mode that is already active initially.
+Macro definitions may therefore appear before an explicit **IDEAL** directive.
+
+The target language and memory model still have to be selected as required
+before the first section.
 
 The target language directive must follow **IDEAL**.
 
@@ -192,8 +197,8 @@ The syntax is:
 
     CODESEG
 
-Labels, calculator instructions, and calculator literals are accepted in this
-section.
+Labels, calculator instructions, calculator literals, macro definitions, and
+macro calls are accepted in this section.
 
 Example:
 
@@ -292,6 +297,47 @@ target memory model.
 A numeric _expression_ is interpreted using the currently selected
 **RADIX**, unless the literal has an explicit radix suffix.
 
+### LOCAL
+
+Use **LOCAL** at the beginning of a macro body to declare one or more labels
+that are private to each macro expansion.
+
+The syntax is:
+
+    LOCAL label [, label ...]
+
+Multiple **LOCAL** directives are allowed, but all of them must appear before
+the first macro source line. A **LOCAL** directive encountered later in the
+macro body is an error.
+
+Example:
+
+    MACRO LOOP
+      LOCAL again, done
+
+    again:
+      GTO done
+
+    done:
+      RTN
+    ENDM
+
+Each declared name receives a unique internal **??dddd** identity for each
+macro expansion. Definitions and matching **GTO**/**XEQ** references within
+the same expansion use the same generated identity. Repeated calls of the
+same macro receive different identities.
+
+A declared **LOCAL** name is separate from source-level local labels controlled
+by **LOCALS** and **NOLOCALS**. In particular, a name such as **@@retry**
+declared with:
+
+    LOCAL @@retry
+
+is macro-local and is handled by the macro-local mechanism rather than the
+normal **@@** local-label mechanism.
+
+A macro may also reference ordinary labels supplied by or visible to the
+calling source.
 
 ### LOCALS
 
@@ -307,6 +353,10 @@ Each nonlocal code label starts a local scope. A local label may be reused in
 another scope, but not defined twice in the same scope. Definitions and
 references are case-insensitive and belong to the current scope. A reference
 does not search earlier scopes.
+
+Local labels are resolved internally to generated **@@dddd** identities.
+The generated identity is shared by the declaration and its matching
+**GTO**/**XEQ** references within that scope.
 
 Labels before the first nonlocal label belong to an initial scope.
 
@@ -336,7 +386,10 @@ Example:
 
 The two `@@loop` labels above are distinct.
 
-Section boundaries do not start or end a local scope.
+Section boundaries do not start or end a local scope. 
+
+The local-label scope is semantic parser state and is not encoded by prefixing
+the global label name to an **@@** label.
 
 **LOCALS** and **NOLOCALS** may appear after **MODEL**, between sections, or
 inside **STACK**, **DATASEG**, or **CODESEG**. Neither directive emits
@@ -346,7 +399,6 @@ Their setting and the current scope persist on the same parser instance.
 Switching local-label handling does not itself create a scope.
 
 **PROC** and **ENDP** are not supported, so there are no procedure scopes.
-
 
 ### NOLOCALS
 
@@ -361,6 +413,9 @@ Local handling is enabled by default for a new parser instance.
 While local handling is disabled, `@@` labels and references are ordinary
 global names. A new nonlocal label therefore does not allow the same `@@` name
 to be redefined.
+
+They are therefore not rewritten to generated **@@dddd** identities while
+**NOLOCALS** is active.
 
 Existing scoped labels remain distinct from these global names.
 
@@ -377,68 +432,51 @@ The syntax is:
         ; macro body
     ENDM
 
-_name_ is the macro identifier. It must not conflict with a reserved vocabulary
-name, such as an instruction or directive.
+_name_ is the macro identifier. It must not conflict with an existing or
+reserved assembler symbol.
 
-Each optional argument is a simple identifier. Parameters are substituted as
-plain text in the macro body.
-
-Invoke a macro by placing its name followed by any arguments on its own line.
-The assembler inserts the expanded body at that point.
+Formal parameters are case-insensitive identifiers. Their actual values are
+source fragments and are substituted before the expanded macro body is parsed
+as normal calculator source.
 
 Example:
 
-    MACRO CALL target
-        XEQ target
+    MACRO PUSH value
+      value
+      STO(I)
+      DSE I
     ENDM
 
-    IDEAL
-    P35S
-    MODEL TINY
+    PUSH 9.1
 
-    CODESEG
+The expansion is parsed as if the resulting source had appeared at the call
+site.
 
-    start:
-        RTN
+Actual arguments are separated by commas at the top level. Commas inside
+quoted strings or balanced parentheses, brackets, or braces belong to the
+argument. For example:
 
-    CALL start
+    TEST 9.1,x<>?,"1, 2",[1,2]
 
-    END start
+passes four arguments:
 
-A macro may be redefined. Invocations before the redefinition retain their
-earlier expansion; later invocations use the replacement definition.
+    9.1
+    x<>?
+    "1, 2"
+    [1,2]
 
+Quoted text in the macro body is not changed by formal-parameter substitution.
+Replacement text is substituted once and is not scanned again for another
+formal parameter.
 
-### LOCAL
+Macro calls may appear inside another macro expansion. Recursive expansion is
+limited to prevent unbounded recursion.
 
-Use **LOCAL** in a macro body to declare one or more internal labels.
+A macro must be defined before it is called. A macro name occupies the normal
+assembler symbol namespace and cannot be redefined as another symbol kind.
 
-These declarations should normally appear near the beginning of the macro
-body, although later declarations are also accepted. Declared names apply to
-the entire macro body.
-
-Example:
-
-    MACRO TEST target
-        LOCAL again, done
-        GTO target
-    again:
-        GTO done
-    done:
-        GTO again
-    ENDM
-
-Each declared name is replaced by a different internal `??xxxx` symbol for
-every macro expansion.
-
-This mechanism is separate from **LOCALS**, which controls source-level
-`@@name` labels. A macro may also reference ordinary external labels, as
-`target` does above.
-
-Nested macro definitions, macro invocations inside another macro body, and
-special macro-argument operators are not supported. Macro names and arguments
-use the assembler's simple identifier syntax only.
-
+**ENDM** must terminate the macro definition on its physical source line.
+Source following **ENDM** on the same line is an error.
 
 ### RADIX
 
@@ -572,9 +610,9 @@ The three simplified section directives have distinct purposes:
 
 Directive | Accepted source constructs
 --------- | --------------------------
-`STACK` | register `SET` assignments
+`STACK`   | register `SET` assignments
 `DATASEG` | `EQU` definitions
-`CODESEG` | labels, calculator instructions, and literals
+`CODESEG` | labels, instructions, literals, and macro definitions/calls
 
 A section ends implicitly when another section directive or **END** is
 encountered.
@@ -610,3 +648,16 @@ syntax.
         RTN
 
     END start
+
+### Generated labels
+
+The assembler reserves two internal label forms:
+
+* **@@dddd** for scoped labels created by **LOCALS** handling
+* **??dddd** for labels created from macro **LOCAL** declarations
+
+Here, _dddd_ is exactly four decimal digits.
+
+These forms are generated by the assembler and are not valid user-defined
+label names. Other names beginning with **@@** or **??** are not affected
+unless they match the reserved four-digit form.
